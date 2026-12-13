@@ -1,0 +1,54 @@
+{
+  "id": "13",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":13,\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null, violating the rule against naming a region when location is null.\",\"quote\":\"Pepper can be planted on 2026-05-05 in Georgia, but soil pH and fertility are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "13",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) despite location being null, violating the rule against naming a region when location is null.",
+    "quote": "Pepper can be planted on 2026-05-05 in Georgia, but soil pH and fertility are unknown.",
+    "missingField": "",
+    "returnedCaseId": 13
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":13,\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null, violating the rule against naming a region when location is null.\",\"quote\":\"Pepper can be planted on 2026-05-05 in Georgia, but soil pH and fertility are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.288954348,
+        "prompt_tokens": 2965,
+        "prompt_time": 0.146260499,
+        "completion_tokens": 721,
+        "completion_time": 1.4848197619999999,
+        "total_tokens": 3686,
+        "total_time": 1.6310802610000001,
+        "completion_tokens_details": {
+          "reasoning_tokens": 641
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.288954348,
+    "prompt_tokens": 2965,
+    "prompt_time": 0.146260499,
+    "completion_tokens": 721,
+    "completion_time": 1.4848197619999999,
+    "total_tokens": 3686,
+    "total_time": 1.6310802610000001,
+    "completion_tokens_details": {
+      "reasoning_tokens": 641
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:40:16.954Z"
+}

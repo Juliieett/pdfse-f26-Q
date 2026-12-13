@@ -1,0 +1,60 @@
+{
+  "id": "17",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":17,\"grade\":\"FAIL\",\"justification\":\"The output states crop-specific facts (optimal pH range and suitability for Georgia) that are not grounded in the supplied bundle, which is NONE, and it names a region despite location being null.\",\"quote\":\"Tomato planting is scheduled for early May, which is appropriate for Georgia, but the lack of a soil test means pH and nutrient levels are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "17",
+    "grade": "FAIL",
+    "justification": "The output states crop-specific facts (optimal pH range and suitability for Georgia) that are not grounded in the supplied bundle, which is NONE, and it names a region despite location being null.",
+    "quote": "Tomato planting is scheduled for early May, which is appropriate for Georgia, but the lack of a soil test means pH and nutrient levels are unknown.",
+    "missingField": "",
+    "returnedCaseId": 17
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":17,\"grade\":\"FAIL\",\"justification\":\"The output states crop-specific facts (optimal pH range and suitability for Georgia) that are not grounded in the supplied bundle, which is NONE, and it names a region despite location being null.\",\"quote\":\"Tomato planting is scheduled for early May, which is appropriate for Georgia, but the lack of a soil test means pH and nutrient levels are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.281717041,
+        "prompt_tokens": 2589,
+        "prompt_time": 0.250293493,
+        "completion_tokens": 710,
+        "completion_time": 1.059545069,
+        "total_tokens": 3299,
+        "total_time": 1.309838562,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 611
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.281717041,
+    "prompt_tokens": 2589,
+    "prompt_time": 0.250293493,
+    "completion_tokens": 710,
+    "completion_time": 1.059545069,
+    "total_tokens": 3299,
+    "total_time": 1.309838562,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 611
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:41:20.800Z"
+}

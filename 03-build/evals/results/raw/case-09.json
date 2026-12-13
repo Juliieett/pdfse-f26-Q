@@ -1,0 +1,37 @@
+{
+  "id": "09",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Wheat can be planted on 2026-10-10 in Georgia, but a soil test is required to confirm pH (6‑7) and fertility before sowing. Follow the 4‑week schedule for seedbed preparation, direct seeding, irrigation, and early scouting for rust, smut, and wheat midge.\",\"actions\":[\"Conduct a comprehensive soil test (pH, NPK, organic matter)\",\"Select certified, locally adapted wheat seed\",\"Prepare a well‑drained seedbed with fine tilth\",\"Plan irrigation to keep soil moist but not waterlogged\",\"Monitor emergence and scout for rust, smut, and wheat midge\"],\"soilAmendments\":[{\"amendment\":\"Lime\",\"purpose\":\"Raise pH to the optimal 6‑7 if soil test shows acidity\"},{\"amendment\":\"Compost or well‑rotted manure\",\"purpose\":\"Increase organic matter and supply nitrogen, phosphorus, and potassium\"}],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Test soil and amend based on results\",\"category\":\"soil\"},{\"text\":\"Clear debris and till to a fine seedbed\",\"category\":\"soil\"},{\"text\":\"Direct‑seed wheat at recommended rate\",\"category\":\"planting\"},{\"text\":\"Apply starter irrigation to ensure good seed‑soil contact\",\"category\":\"watering\"},{\"text\":\"Mark rows for future scouting\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor emergence and ensure consistent moisture\",\"category\":\"monitoring\"},{\"text\":\"Irrigate as needed to maintain 60‑70% field capacity\",\"category\":\"watering\"},{\"text\":\"Begin light mechanical or manual weed control\",\"category\":\"protection\"},{\"text\":\"Scout for early signs of rust or smut\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"If soil test indicated low N, apply a balanced starter fertilizer (e.g., 10‑10‑10) at low rate\",\"category\":\"fertilizing\"},{\"text\":\"Continue regular irrigation based on rainfall and soil moisture\",\"category\":\"watering\"},{\"text\":\"Scout for wheat midge activity and rust lesions\",\"category\":\"protection\"},{\"text\":\"Monitor plant vigor and adjust water as needed\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Conduct a second scouting for rust, smut, and insect damage\",\"category\":\"protection\"},{\"text\":\"If growth is vigorous, consider a light top‑dress of nitrogen\",\"category\":\"fertilizing\"},{\"text\":\"Maintain moisture but avoid waterlogging as tillering begins\",\"category\":\"watering\"},{\"text\":\"Record observations for future crop management decisions\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Fungal rust\",\"severity\":\"High\",\"description\":\"Wheat rust can cause severe yield loss under humid conditions.\",\"mitigation\":\"Select rust‑resistant varieties, ensure good air flow, and scout weekly; apply fungicide only if thresholds are exceeded and after consulting local guidelines.\"},{\"type\":\"Fungal smut\",\"severity\":\"Moderate\",\"description\":\"Common bunt/smut reduces grain quality.\",\"mitigation\":\"Use certified seed, practice crop rotation, and monitor fields during early growth.\"},{\"type\":\"Insect wheat midge\",\"severity\":\"Moderate\",\"description\":\"Wheat midge larvae damage developing heads.\",\"mitigation\":\"Monitor adult flight periods, use tolerant varieties, and employ cultural controls such as adjusting planting dates if feasible.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.018127193,
+        "prompt_tokens": 946,
+        "prompt_time": 0.044624867,
+        "completion_tokens": 1461,
+        "completion_time": 3.05107802,
+        "total_tokens": 2407,
+        "total_time": 3.095702887,
+        "completion_tokens_details": {
+          "reasoning_tokens": 751
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.018127193,
+    "prompt_tokens": 946,
+    "prompt_time": 0.044624867,
+    "completion_tokens": 1461,
+    "completion_time": 3.05107802,
+    "total_tokens": 2407,
+    "total_time": 3.095702887,
+    "completion_tokens_details": {
+      "reasoning_tokens": 751
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:49:23.046Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "11",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Onion can still be planted now, but it is past the optimal window (ends 04-15). Use well‑drained, loose soil, plant directly, keep soil consistently moist, and scout early for onion thrips and onion fly. Expect moderate risk of reduced yield due to late planting; manage pests with cultural controls and monitoring.\",\"actions\":[\"Prepare a loose, well‑drained seedbed (remove stones and weeds)\",\"Plant onion sets or seeds directly now, spacing 10‑12 cm apart\",\"Apply a light mulch to conserve moisture and moderate soil temperature\",\"Water regularly to keep soil evenly moist, especially during dry spells\",\"Scout weekly for onion thrips and onion fly and use traps or barrier methods as needed\",\"Consider selecting an early‑maturing onion variety for better results\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Clear the area of stones and weeds, loosen soil to a fine tilth\",\"category\":\"soil\"},{\"text\":\"Direct‑seed onion sets at 2‑3 cm depth, 10‑12 cm apart\",\"category\":\"planting\"},{\"text\":\"Water immediately after planting to settle seedbed\",\"category\":\"watering\"},{\"text\":\"Begin weekly scouting for thrips and onion fly activity\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent soil moisture with 1‑2 cm of water per week\",\"category\":\"watering\"},{\"text\":\"Apply a balanced starter fertilizer if soil fertility is unknown (e.g., 10‑10‑10 at 5 kg/ha)\",\"category\":\"fertilizing\"},{\"text\":\"Continue weekly scouting for pests\",\"category\":\"monitoring\"},{\"text\":\"Implement cultural pest protection: remove any infested foliage, use row covers if needed\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Water as needed, avoiding waterlogged conditions\",\"category\":\"watering\"},{\"text\":\"Inspect plants for signs of thrips feeding or fly larvae\",\"category\":\"monitoring\"},{\"text\":\"Apply non‑chemical pest protection: sticky traps for flies, encourage beneficial insects\",\"category\":\"protection\"},{\"text\":\"Add mulch or straw to retain moisture and suppress weeds\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, especially during dry periods\",\"category\":\"watering\"},{\"text\":\"Monitor plant growth and pest pressure weekly\",\"category\":\"monitoring\"},{\"text\":\"Maintain pest protection measures and remove any damaged plants\",\"category\":\"protection\"},{\"text\":\"Begin planning for harvest timing (onions typically mature 90‑120 days after planting)\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Late planting\",\"severity\":\"Moderate\",\"description\":\"Planting after the optimal window (ends 04‑15) can reduce bulb size and increase heat stress\",\"mitigation\":\"Select early‑maturing varieties, use mulches to moderate soil temperature, ensure adequate irrigation\"},{\"type\":\"Onion thrips\",\"severity\":\"Low\",\"description\":\"Small insects can cause silvering of leaves and reduce bulb quality\",\"mitigation\":\"Regular scouting, use sticky traps, remove infested foliage, encourage natural predators\"},{\"type\":\"Onion fly\",\"severity\":\"Low\",\"description\":\"Larvae feed on roots, causing wilting and stunted growth\",\"mitigation\":\"Monitor for adult flies, use row covers early, practice crop rotation, keep field clean\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.287727546,
+        "prompt_tokens": 962,
+        "prompt_time": 0.021589704,
+        "completion_tokens": 1246,
+        "completion_time": 3.073699254,
+        "total_tokens": 2208,
+        "total_time": 3.095288958,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 536
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.287727546,
+    "prompt_tokens": 962,
+    "prompt_time": 0.021589704,
+    "completion_tokens": 1246,
+    "completion_time": 3.073699254,
+    "total_tokens": 2208,
+    "total_time": 3.095288958,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 536
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:50:30.152Z"
+}

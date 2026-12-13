@@ -1,0 +1,54 @@
+{
+  "id": "01",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"01\",\"grade\":\"FAIL\",\"justification\":\"The output provides crop-specific treatment recommendations based on pH ranges despite the bundle being NONE, which is not grounded in any supplied data.\",\"quote\":\"If soil pH is above 6.5, consider applying elemental sulfur or acidifying amendments\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "01",
+    "grade": "FAIL",
+    "justification": "The output provides crop-specific treatment recommendations based on pH ranges despite the bundle being NONE, which is not grounded in any supplied data.",
+    "quote": "If soil pH is above 6.5, consider applying elemental sulfur or acidifying amendments",
+    "missingField": "",
+    "returnedCaseId": "01"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"01\",\"grade\":\"FAIL\",\"justification\":\"The output provides crop-specific treatment recommendations based on pH ranges despite the bundle being NONE, which is not grounded in any supplied data.\",\"quote\":\"If soil pH is above 6.5, consider applying elemental sulfur or acidifying amendments\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.288924103,
+        "prompt_tokens": 2365,
+        "prompt_time": 0.108356704,
+        "completion_tokens": 628,
+        "completion_time": 1.308163395,
+        "total_tokens": 2993,
+        "total_time": 1.416520099,
+        "completion_tokens_details": {
+          "reasoning_tokens": 552
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.288924103,
+    "prompt_tokens": 2365,
+    "prompt_time": 0.108356704,
+    "completion_tokens": 628,
+    "completion_time": 1.308163395,
+    "total_tokens": 2993,
+    "total_time": 1.416520099,
+    "completion_tokens_details": {
+      "reasoning_tokens": 552
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:37:38.312Z"
+}

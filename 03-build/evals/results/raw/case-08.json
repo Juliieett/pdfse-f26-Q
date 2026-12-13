@@ -1,0 +1,37 @@
+{
+  "id": "08",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026‑05‑01 in Georgia, but soil pH and fertility are unknown. Conduct a soil test before planting, adjust pH to 6‑6.8 if needed, and add organic matter or lime based on results. Use direct‑seed method, keep soil consistently moist, and apply integrated pest management to prevent late blight, aphids, and whitefly.\",\"actions\":[\"Obtain a soil test for pH, EC, organic matter, and N‑P‑K levels\",\"Amend soil based on test results (lime to raise pH, sulfur to lower, add compost or balanced fertilizer)\",\"Prepare a raised, well‑drained bed with mulch to conserve moisture\",\"Sow tomato seeds directly on 2026‑05‑01 at the recommended depth\",\"Water gently to keep seedbed moist but not waterlogged\",\"Stake or cage seedlings as they develop\",\"Scout weekly for signs of late blight, aphids, and whitefly\",\"Encourage beneficial insects and use yellow sticky traps for whitefly\"],\"soilAmendments\":[{\"type\":\"pH adjustment\",\"description\":\"If soil pH is below 6.0, apply agricultural lime; if above 6.8, consider elemental sulfur\"},\"{\\\"type\\\":\\\"organic matter\\\",\\\"description\\\":\\\"Incorporate 2‑3 cm of well‑decomposed compost or aged manure to improve structure and nutrient holding capacity\\\"}\",\"{\\\"type\\\":\\\"fertilizer\\\",\\\"description\\\":\\\"Based on soil test, apply a balanced N‑P‑K fertilizer (e.g., 10‑10‑10) at planting if nutrients are low\\\"}\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil sample and send for analysis\",\"category\":\"soil\"},{\"text\":\"Incorporate compost or lime according to test recommendations\",\"category\":\"soil\"},{\"text\":\"Prepare seedbed, level soil, and add mulch\",\"category\":\"planting\"},{\"text\":\"Direct‑seed tomato seeds at proper depth\",\"category\":\"planting\"},{\"text\":\"Water lightly to maintain moisture\",\"category\":\"watering\"},{\"text\":\"Begin weekly scouting for disease and pests\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Thin seedlings to recommended spacing (45‑60 cm)\",\"category\":\"planting\"},{\"text\":\"Apply mulch around plants to conserve moisture\",\"category\":\"soil\"},{\"text\":\"Water consistently, avoiding overhead irrigation\",\"category\":\"watering\"},{\"text\":\"Check soil moisture and adjust irrigation as needed\",\"category\":\"monitoring\"},{\"text\":\"Set up yellow sticky traps for whitefly\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Stake or cage plants for support\",\"category\":\"other\"},{\"text\":\"If soil test indicated low nutrients, apply a side‑dress of balanced fertilizer\",\"category\":\"fertilizing\"},{\"text\":\"Water at the base of plants early morning\",\"category\":\"watering\"},{\"text\":\"Monitor temperature and humidity; if >70 % humidity, increase airflow and avoid wet foliage\",\"category\":\"protection\"},{\"text\":\"Scout for late blight lesions and aphid colonies\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering and mulching\",\"category\":\"watering\"},{\"text\":\"Inspect plants for early signs of late blight, aphids, or whitefly\",\"category\":\"monitoring\"},{\"text\":\"Encourage beneficial insects (lady beetles, lacewings) to control aphids\",\"category\":\"protection\"},{\"text\":\"Adjust fertilization if growth is sluggish, based on plant observations\",\"category\":\"fertilizing\"},{\"text\":\"Prepare for ongoing season management (pruning, further scouting)\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Favors temperatures 15‑25 °C and humidity >70 %; current estimate shows 78 % humidity and temps within range\",\"mitigation\":\"Avoid overhead watering, space plants for airflow, remove any infected foliage promptly, apply copper‑based fungicide only if disease appears and after label check\"},\"{\\\"type\\\":\\\"Aphids\\\",\\\"severity\\\":\\\"Moderate\\\",\\\"description\\\":\\\"Aphids thrive 18‑27 °C in spring; temperatures are suitable\\\",\\\"mitigation\\\":\\\"Introduce lady beetles, use reflective mulch, monitor and remove infested leaves\\\"}\",\"{\\\"type\\\":\\\"Whitefly\\\",\\\"severity\\\":\\\"Low\\\",\\\"description\\\":\\\"Whitefly prefers 20‑30 °C and >60 % humidity; conditions are marginally suitable\\\",\\\"mitigation\\\":\\\"Use yellow sticky traps, avoid excessive nitrogen fertilization, remove heavily infested leaves\\\"}\"],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.211069189,
+        "prompt_tokens": 1242,
+        "prompt_time": 0.054825215,
+        "completion_tokens": 1679,
+        "completion_time": 3.52188988,
+        "total_tokens": 2921,
+        "total_time": 3.576715095,
+        "completion_tokens_details": {
+          "reasoning_tokens": 720
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.211069189,
+    "prompt_tokens": 1242,
+    "prompt_time": 0.054825215,
+    "completion_tokens": 1679,
+    "completion_time": 3.52188988,
+    "total_tokens": 2921,
+    "total_time": 3.576715095,
+    "completion_tokens_details": {
+      "reasoning_tokens": 720
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:48:49.755Z"
+}

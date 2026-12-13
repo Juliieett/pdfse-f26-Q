@@ -1,0 +1,54 @@
+{
+  "id": "05",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"05\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null and describes estimated weather values as current conditions.\",\"quote\":\"Tomatoes can be planted on 2026-05-01 in Georgia, but without a soil test the pH and nutrient status are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "05",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) despite location being null and describes estimated weather values as current conditions.",
+    "quote": "Tomatoes can be planted on 2026-05-01 in Georgia, but without a soil test the pH and nutrient status are unknown.",
+    "missingField": "",
+    "returnedCaseId": "05"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"05\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null and describes estimated weather values as current conditions.\",\"quote\":\"Tomatoes can be planted on 2026-05-01 in Georgia, but without a soil test the pH and nutrient status are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.718367571,
+        "prompt_tokens": 3104,
+        "prompt_time": 0.213590773,
+        "completion_tokens": 432,
+        "completion_time": 0.895886897,
+        "total_tokens": 3536,
+        "total_time": 1.10947767,
+        "completion_tokens_details": {
+          "reasoning_tokens": 351
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.718367571,
+    "prompt_tokens": 3104,
+    "prompt_time": 0.213590773,
+    "completion_tokens": 432,
+    "completion_time": 0.895886897,
+    "total_tokens": 3536,
+    "total_time": 1.10947767,
+    "completion_tokens_details": {
+      "reasoning_tokens": 351
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:38:41.801Z"
+}

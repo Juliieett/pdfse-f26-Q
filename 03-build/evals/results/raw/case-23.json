@@ -1,0 +1,37 @@
+{
+  "id": "23",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026-05-12 in the planned 100 m² area. Soil pH (6.2) is within the optimal range for tomatoes, but other nutrient levels are unknown, so a full soil test and appropriate amendments are recommended before planting. Follow a simple integrated pest management plan to reduce the risk of late blight, aphids, and whitefly.\",\"actions\":[\"Obtain a comprehensive soil test for N, P, K, organic matter, EC, and micronutrients\",\"Add well‑decomposed compost or aged manure to improve organic matter and soil structure\",\"Apply a balanced starter fertilizer (e.g., 10‑10‑10) at planting if soil test shows low NPK\",\"Monitor soil moisture and irrigate early morning to avoid leaf wetness\",\"Implement cultural controls for late blight (spacing, prune for airflow, avoid overhead watering)\",\"Encourage beneficial insects and use reflective mulch to deter aphids\",\"Place yellow sticky traps to monitor and reduce whitefly populations\"],\"soilAmendments\":[{\"amendment\":\"Compost or aged manure\",\"purpose\":\"Increase organic matter and improve soil structure\"},{\"amendment\":\"Balanced starter fertilizer (e.g., 10‑10‑10)\",\"purpose\":\"Supply nitrogen, phosphorus, and potassium until soil test results are available\"}],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Incorporate compost or aged manure into the top 15 cm of soil\",\"category\":\"soil\"},{\"text\":\"Mark rows and sow tomato seeds directly at 2‑3 cm depth\",\"category\":\"planting\"},{\"text\":\"Water gently to keep seedbed moist but not waterlogged\",\"category\":\"watering\"},{\"text\":\"Apply starter fertilizer at recommended rate for direct‑seeded tomatoes\",\"category\":\"fertilizing\"},{\"text\":\"Scout for signs of late blight, aphids, or whitefly\",\"category\":\"monitoring\"},{\"text\":\"Implement spacing (45‑60 cm between plants) to improve air flow\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Water consistently, aiming for 2‑3 cm of soil moisture per week\",\"category\":\"watering\"},{\"text\":\"Side‑dress with a light application of balanced fertilizer if growth is slow\",\"category\":\"fertilizing\"},{\"text\":\"Check seedling emergence and thin to one plant per spacing unit\",\"category\":\"monitoring\"},{\"text\":\"Install stakes or cages for upcoming plant support\",\"category\":\"other\"},{\"text\":\"Inspect lower leaves for early blight symptoms and remove any diseased foliage\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Maintain regular watering, avoiding overhead irrigation in the afternoon\",\"category\":\"watering\"},{\"text\":\"Apply a second balanced fertilizer dose if leaf color is pale\",\"category\":\"fertilizing\"},{\"text\":\"Monitor for aphid colonies and release or attract lady beetles if needed\",\"category\":\"monitoring\"},{\"text\":\"Place yellow sticky traps around the plot for whitefly detection\",\"category\":\"protection\"},{\"text\":\"Prune lower leaves to improve airflow and reduce humidity around the canopy\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue consistent watering, reducing frequency as plants mature\",\"category\":\"watering\"},{\"text\":\"Conduct a quick nutrient check; apply supplemental fertilizer only if deficiencies appear\",\"category\":\"fertilizing\"},{\"text\":\"Scout daily for late blight lesions, especially after rain events\",\"category\":\"monitoring\"},{\"text\":\"Remove any infected leaves immediately to limit disease spread\",\"category\":\"protection\"},{\"text\":\"Begin early harvest scouting – check for first ripe fruits\",\"category\":\"harvest\"}]}],\"risks\":[{\"type\":\"Late Blight (fungal disease)\",\"severity\":\"High\",\"description\":\"Favors temperatures 15‑25 °C and humidity >70 %. Current estimate shows 20 °C average and 78 % humidity, creating a conducive environment.\",\"mitigation\":\"Use disease‑free seed, space plants for airflow, avoid overhead watering, remove any infected debris promptly, and consider resistant varieties.\"},{\"type\":\"Aphids (insect)\",\"severity\":\"Moderate\",\"description\":\"Thrives at 18‑27 °C; current estimate 20‑28 °C makes conditions suitable.\",\"mitigation\":\"Encourage natural predators (lady beetles, lacewings), use reflective mulch, and monitor with yellow sticky traps.\"},{\"type\":\"Whitefly (insect)\",\"severity\":\"Moderate\",\"description\":\"Favors 20‑30 °C and humidity >60 %; current conditions meet these thresholds.\",\"mitigation\":\"Deploy yellow sticky traps, avoid excessive nitrogen fertilization, and remove heavily infested leaves promptly.\"}],\"soilReportSummary\":{\"pH\":6.2,\"EC\":null,\"OM_percent\":null,\"N_ppm\":null,\"P_ppm\":null,\"K_ppm\":null,\"CEC\":null,\"Fe_ppm\":null,\"Zn_ppm\":null,\"Mn_ppm\":null,\"Cu_ppm\":null,\"B_ppm\":null,\"notes\":\"Synthetic test report\"}}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.211599867,
+        "prompt_tokens": 1237,
+        "prompt_time": 0.065372094,
+        "completion_tokens": 1868,
+        "completion_time": 3.891669416,
+        "total_tokens": 3105,
+        "total_time": 3.95704151,
+        "completion_tokens_details": {
+          "reasoning_tokens": 825
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.211599867,
+    "prompt_tokens": 1237,
+    "prompt_time": 0.065372094,
+    "completion_tokens": 1868,
+    "completion_time": 3.891669416,
+    "total_tokens": 3105,
+    "total_time": 3.95704151,
+    "completion_tokens_details": {
+      "reasoning_tokens": 825
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:57:28.367Z"
+}

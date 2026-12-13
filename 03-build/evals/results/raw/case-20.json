@@ -1,0 +1,37 @@
+{
+  "id": "20",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026‑05‑11 in Georgia, but soil conditions are unknown. Obtain a soil test first, adjust pH to 6.0‑6.8, add organic matter if needed, and follow a staged planting, irrigation, and pest‑monitoring plan for the first four weeks.\",\"actions\":[\"Obtain a soil test before planting\",\"Incorporate compost or well‑rotted manure into the seedbed\",\"Direct‑seed tomatoes at 30‑45 cm spacing\",\"Apply starter fertilizer based on soil test results\",\"Mulch to conserve moisture and suppress weeds\",\"Monitor regularly for aphids, whitefly, and blight\",\"Maintain consistent irrigation without overhead watering\",\"Prepare for harvest as fruit matures\"],\"soilAmendments\":[\"Obtain a soil test before planting to confirm pH is within 6.0‑6.8 and nutrient levels are adequate. Adjust pH with lime or sulfur as needed. Incorporate organic matter such as compost if organic matter is low.\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil sample and send for analysis\",\"category\":\"soil\"},{\"text\":\"Incorporate compost or well‑rotted manure into seedbed\",\"category\":\"soil\"},{\"text\":\"Direct‑seed tomato seedlings at 30‑45 cm spacing\",\"category\":\"planting\"},{\"text\":\"Water gently to keep soil consistently moist but not waterlogged\",\"category\":\"watering\"},{\"text\":\"Apply a balanced starter fertilizer (e.g., 10‑10‑10) if soil test indicates low nutrients\",\"category\":\"fertilizing\"},{\"text\":\"Stake or cage seedlings as they emerge\",\"category\":\"other\"},{\"text\":\"Scout for early signs of aphids or whitefly and encourage beneficial insects\",\"category\":\"monitoring\"},{\"text\":\"Space plants to allow good air circulation to reduce blight risk\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Water deeply 2‑3 times per week, adjusting for rainfall\",\"category\":\"watering\"},{\"text\":\"Side‑dress with a nitrogen‑rich fertilizer if growth is slow\",\"category\":\"fertilizing\"},{\"text\":\"Apply mulch (straw or black plastic) to conserve moisture and suppress weeds\",\"category\":\"other\"},{\"text\":\"Inspect lower leaves for aphid colonies; release lady beetles if needed\",\"category\":\"monitoring\"},{\"text\":\"Check for early blight lesions; remove any infected foliage\",\"category\":\"protection\"},{\"text\":\"Continue staking/caging as plants grow\",\"category\":\"other\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Maintain consistent moisture; avoid overhead watering\",\"category\":\"watering\"},{\"text\":\"Fertilize with a tomato‑specific formula (e.g., 4‑8‑4) at first fruit set\",\"category\":\"fertilizing\"},{\"text\":\"Monitor whitefly traps and replace as needed\",\"category\":\"monitoring\"},{\"text\":\"Remove any diseased leaves promptly to limit late blight spread\",\"category\":\"protection\"},{\"text\":\"Thin crowded plants to improve airflow\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, reducing frequency as fruit matures\",\"category\":\"watering\"},{\"text\":\"Apply calcium supplement (e.g., calcium nitrate) to prevent blossom end rot if needed\",\"category\":\"fertilizing\"},{\"text\":\"Scout daily for aphids, whitefly, and blight symptoms\",\"category\":\"monitoring\"},{\"text\":\"Harvest ripe tomatoes and remove any damaged fruit to reduce disease pressure\",\"category\":\"harvest\"},{\"text\":\"Maintain mulch and keep garden clean of plant debris\",\"category\":\"protection\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Fungal disease favored by temperatures 15‑25 °C and humidity >70 %; current estimate shows 20 °C and 78 % humidity.\",\"mitigation\":\"Avoid overhead watering, provide good air circulation, mulch to keep foliage dry, remove any infected leaves promptly, and scout regularly.\"},{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Insect pest thriving in 18‑27 °C; current temperatures are within range.\",\"mitigation\":\"Encourage beneficial insects (lady beetles, lacewings), use reflective mulch, monitor plants, and remove weeds that harbor aphids.\"},{\"type\":\"Whitefly\",\"severity\":\"Low\",\"description\":\"Insect pest favored by 20‑30 °C and humidity >60 %; conditions are suitable but risk is lower early in season.\",\"mitigation\":\"Deploy yellow sticky traps, avoid excessive nitrogen fertilization, and remove infested leaves promptly.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.213307106,
+        "prompt_tokens": 1229,
+        "prompt_time": 0.066701215,
+        "completion_tokens": 2201,
+        "completion_time": 4.631677555,
+        "total_tokens": 3430,
+        "total_time": 4.69837877,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1251
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.213307106,
+    "prompt_tokens": 1229,
+    "prompt_time": 0.066701215,
+    "completion_tokens": 2201,
+    "completion_time": 4.631677555,
+    "total_tokens": 3430,
+    "total_time": 4.69837877,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1251
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:55:46.749Z"
+}

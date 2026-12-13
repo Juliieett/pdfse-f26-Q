@@ -1,0 +1,37 @@
+{
+  "id": "13",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Pepper can be planted on 2026-05-05 in Georgia, but soil pH and fertility are unknown. Obtain a soil test, adjust pH to the 6.0‑6.8 range, and add organic matter before seeding. Follow a simple weekly schedule for seedbed preparation, planting, watering, fertilizing, and pest scouting. Monitor for aphids and Phytophthora blight, especially under warm, humid conditions.\",\"actions\":[\"Obtain a comprehensive soil test before planting\",\"Adjust soil pH to 6.0‑6.8 based on test results (lime if too acidic, sulfur if too alkaline)\",\"Incorporate 2‑3 cm of well‑decomposed compost or aged manure to raise organic matter\",\"Prepare a fine, firm seedbed for direct seeding\",\"Sow pepper seeds at the recommended spacing for the variety\",\"Apply a starter fertilizer low in nitrogen but higher in phosphorus and potassium after emergence\",\"Install mulch or row covers to conserve moisture and reduce weed pressure\",\"Set up regular scouting for aphids and early signs of fungal disease\"],\"soilAmendments\":[\"If soil pH <6.0, apply agricultural lime at the rate suggested by the soil test\",\"If soil pH >6.8, apply elemental sulfur as recommended\",\"Add 2‑3 cm of compost or well‑rotted manure to improve organic matter and structure\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Clear the area of debris and weeds\",\"category\":\"soil\"},{\"text\":\"Incorporate compost and any lime or sulfur as per soil test\",\"category\":\"soil\"},{\"text\":\"Level and firm the seedbed\",\"category\":\"soil\"},{\"text\":\"Direct‑seed pepper seeds at recommended depth and spacing\",\"category\":\"planting\"},{\"text\":\"Water gently to keep seedbed uniformly moist (avoid waterlogging)\",\"category\":\"watering\"},{\"text\":\"Begin daily scouting for aphids and signs of fungal disease\",\"category\":\"protection\"},{\"text\":\"Record planting date and seed depth for future reference\",\"category\":\"other\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent soil moisture; water early morning if soil dries >2 cm depth\",\"category\":\"watering\"},{\"text\":\"Apply a starter fertilizer (e.g., 10‑20‑20) at 1 lb per 100 ft² if seedlings have 2–3 true leaves\",\"category\":\"fertilizing\"},{\"text\":\"Continue daily scouting for aphids and fungal symptoms\",\"category\":\"protection\"},{\"text\":\"Monitor temperature and humidity; note that weather data are estimates\",\"category\":\"monitoring\"},{\"text\":\"Remove any emerging weeds manually\",\"category\":\"other\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Water as needed to keep soil evenly moist, reducing frequency if rainfall occurs\",\"category\":\"watering\"},{\"text\":\"If seedlings are vigorous, apply a balanced fertilizer (e.g., 5‑10‑10) at half the starter rate\",\"category\":\"fertilizing\"},{\"text\":\"Inspect foliage for aphid colonies; encourage lady beetles or use reflective mulch\",\"category\":\"protection\"},{\"text\":\"Check for early signs of Phytophthora blight (wilting, water‑soaked lesions)\",\"category\":\"protection\"},{\"text\":\"Record growth observations for future crop management\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, adjusting for any rain events\",\"category\":\"watering\"},{\"text\":\"Apply a light side‑dressing of nitrogen if plants show rapid vegetative growth\",\"category\":\"fertilizing\"},{\"text\":\"Maintain weekly pest scouting; implement biological controls if aphid thresholds are reached\",\"category\":\"protection\"},{\"text\":\"Begin preparing for possible disease mitigation (e.g., improve air flow, avoid overhead irrigation)\",\"category\":\"protection\"},{\"text\":\"Document any pest or disease occurrences for extension follow‑up\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"fungal\",\"severity\":\"Moderate\",\"description\":\"Phytophthora blight can develop in warm, moist soils and cause wilting and root rot\",\"mitigation\":\"Ensure good drainage, avoid waterlogged conditions, use mulches to regulate soil moisture, and scout for symptoms early\"},{\"type\":\"insect\",\"severity\":\"High\",\"description\":\"Aphids may colonize pepper foliage, leading to leaf curling and virus transmission\",\"mitigation\":\"Encourage beneficial insects (lady beetles, lacewings), use reflective mulch, and remove weeds that harbor aphids; apply biocontrols if populations exceed scouting thresholds\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.049903945,
+        "prompt_tokens": 1078,
+        "prompt_time": 0.043052044,
+        "completion_tokens": 1481,
+        "completion_time": 3.076671578,
+        "total_tokens": 2559,
+        "total_time": 3.119723622,
+        "completion_tokens_details": {
+          "reasoning_tokens": 533
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.049903945,
+    "prompt_tokens": 1078,
+    "prompt_time": 0.043052044,
+    "completion_tokens": 1481,
+    "completion_time": 3.076671578,
+    "total_tokens": 2559,
+    "total_time": 3.119723622,
+    "completion_tokens_details": {
+      "reasoning_tokens": 533
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:51:36.236Z"
+}

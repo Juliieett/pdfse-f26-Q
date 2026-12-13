@@ -1,0 +1,37 @@
+{
+  "id": "07",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Grapes can be established in the area, but the lack of a soil test means pH and nutrient levels are unknown. Conduct a soil analysis first, then adjust pH and add nutrients as needed before planting or shortly after. Monitor humidity and canopy density to reduce fungal disease pressure, and scout for grape berry moth.\",\"actions\":[\"Order a comprehensive soil test (pH, EC, organic matter, NPK, micronutrients)\",\"If soil pH is outside 5.5‑7, apply lime or sulfur to adjust\",\"Incorporate well‑decomposed compost or aged manure to improve organic matter\",\"Select a well‑drained site or amend heavy soils with sand/gravel\",\"Plant grape vines at recommended spacing (2‑3 m between rows, 1‑1.5 m within rows)\",\"Install drip irrigation to maintain consistent moisture without waterlogging\",\"Implement a canopy management plan to improve air flow and reduce humidity\",\"Scout weekly for signs of downy mildew, powdery mildew, and grape berry moth\",\"Apply preventive fungicide sprays only if disease pressure is high and following local label guidance\"],\"soilAmendments\":[{\"amendment\":\"Soil test (pH, EC, OM, NPK, micronutrients)\",\"reason\":\"Soil parameters are unknown; testing will guide any needed amendments\"},{\"amendment\":\"Lime or sulfur\",\"reason\":\"Adjust pH to the grape optimal range of 5.5‑7 if test shows deviation\"},{\"amendment\":\"Compost or aged manure\",\"reason\":\"Increase organic matter and improve soil structure for better drainage\"},{\"amendment\":\"Sand or fine gravel\",\"reason\":\"Improve drainage in heavy or poorly‑drained soils\"}],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil samples from multiple spots and send for laboratory analysis\",\"category\":\"soil\"},{\"text\":\"Clear weeds and incorporate organic matter based on preliminary soil observations\",\"category\":\"soil\"},{\"text\":\"If site is ready, plant grape vines at recommended spacing\",\"category\":\"planting\"},{\"text\":\"Set up drip irrigation lines and begin light watering to settle soil around roots\",\"category\":\"watering\"},{\"text\":\"Inspect vines for any early pest or disease signs\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Apply starter fertilizer based on soil test recommendations (e.g., balanced NPK)\",\"category\":\"fertilizing\"},{\"text\":\"Maintain consistent soil moisture; water when the top 5 cm dries\",\"category\":\"watering\"},{\"text\":\"Begin canopy training (trellis installation) to promote airflow\",\"category\":\"other\"},{\"text\":\"Scout for downy mildew, powdery mildew, and grape berry moth activity\",\"category\":\"monitoring\"},{\"text\":\"If humidity is high, consider a preventive fungicide spray per IPM guidelines\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue drip irrigation, adjusting flow as vines establish\",\"category\":\"watering\"},{\"text\":\"Monitor leaf nutrient status; apply foliar micronutrients if deficiencies appear\",\"category\":\"fertilizing\"},{\"text\":\"Prune any overly dense shoots to improve air circulation\",\"category\":\"other\"},{\"text\":\"Check for fungal symptoms; remove infected foliage promptly\",\"category\":\"protection\"},{\"text\":\"Record growth observations for future management decisions\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Maintain regular watering schedule, avoiding water stress\",\"category\":\"watering\"},{\"text\":\"Re‑evaluate soil test results; apply any needed pH amendments (lime/sulfur)\",\"category\":\"soil\"},{\"text\":\"Continue pest scouting; set up pheromone traps for grape berry moth if risk is moderate\",\"category\":\"monitoring\"},{\"text\":\"Apply a second preventive fungicide application if disease pressure remains high\",\"category\":\"protection\"},{\"text\":\"Prepare for first summer pruning and training steps\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Fungal diseases (downy mildew, powdery mildew)\",\"severity\":\"High\",\"description\":\"Warm temperatures (15‑28 °C) and high humidity (78 %) favor fungal growth on grape foliage.\",\"mitigation\":\"Ensure good canopy airflow, avoid overhead irrigation, apply preventive fungicide sprays only when needed, and remove infected leaves promptly.\"},{\"type\":\"Insect pest (grape berry moth)\",\"severity\":\"Low\",\"description\":\"Moth larvae can damage developing berries, especially later in the season.\",\"mitigation\":\"Scout weekly, use pheromone traps for early detection, and employ targeted IPM measures if thresholds are exceeded.\"},{\"type\":\"Soil nutrient/pH uncertainty\",\"severity\":\"Moderate\",\"description\":\"No soil report; pH outside the optimal 5.5‑7 range or nutrient deficiencies could limit vine vigor.\",\"mitigation\":\"Conduct a soil test before major amendments, then adjust pH and apply nutrients based on the results.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.287250029,
+        "prompt_tokens": 970,
+        "prompt_time": 0.046987567,
+        "completion_tokens": 1546,
+        "completion_time": 3.211175419,
+        "total_tokens": 2516,
+        "total_time": 3.258162986,
+        "completion_tokens_details": {
+          "reasoning_tokens": 545
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.287250029,
+    "prompt_tokens": 970,
+    "prompt_time": 0.046987567,
+    "completion_tokens": 1546,
+    "completion_time": 3.211175419,
+    "total_tokens": 2516,
+    "total_time": 3.258162986,
+    "completion_tokens_details": {
+      "reasoning_tokens": 545
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:48:15.785Z"
+}

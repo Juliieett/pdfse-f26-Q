@@ -1,0 +1,37 @@
+{
+  "id": "05",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026-05-01 in Georgia, but without a soil test the pH and nutrient status are unknown. Proceed with basic soil preparation, monitor moisture, and watch closely for late blight and aphids, which are favored by the current temperature (20 °C) and humidity (78%).\",\"actions\":[\"Conduct a soil pH and nutrient test before planting\",\"Incorporate organic matter or compost to improve soil structure\",\"Plant seeds directly on 2026-05-01 at recommended spacing\",\"Water consistently while avoiding wet foliage\",\"Scout daily for signs of late blight and aphids\",\"Use cultural controls (mulch, spacing, beneficial insects) for pest/disease prevention\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Test soil pH and nutrient levels if possible\",\"category\":\"soil\"},{\"text\":\"Prepare seedbed and incorporate organic matter or compost\",\"category\":\"soil\"},{\"text\":\"Sow tomato seeds directly at 0.5 cm depth, spacing ~45 cm between plants\",\"category\":\"planting\"},{\"text\":\"Water gently to keep soil evenly moist\",\"category\":\"watering\"},{\"text\":\"Apply a starter organic fertilizer (balanced N‑P‑K) since soil fertility is unknown\",\"category\":\"fertilizing\"},{\"text\":\"Lay mulch to conserve moisture and suppress weeds\",\"category\":\"other\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Water consistently, avoiding water on foliage to reduce blight risk\",\"category\":\"watering\"},{\"text\":\"Side‑dress with a light organic nitrogen source if growth appears slow\",\"category\":\"fertilizing\"},{\"text\":\"Scout for early signs of late blight and aphid activity\",\"category\":\"monitoring\"},{\"text\":\"Implement pest prevention: reflective mulch, encourage lady beetles and parasitic wasps\",\"category\":\"protection\"},{\"text\":\"Maintain mulch and perform weed control\",\"category\":\"other\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue regular watering, checking soil moisture daily\",\"category\":\"watering\"},{\"text\":\"Consider a foliar organic potassium amendment if fruit set looks weak\",\"category\":\"fertilizing\"},{\"text\":\"Remove any leaves showing blight symptoms and destroy them\",\"category\":\"protection\"},{\"text\":\"Monitor aphid colonies; release additional beneficial insects if needed\",\"category\":\"protection\"},{\"text\":\"Thin seedlings if overcrowded to improve air flow\",\"category\":\"planting\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Monitor fruit set and prepare for first harvest observations\",\"category\":\"monitoring\"},{\"text\":\"Maintain watering schedule, continue to avoid overhead irrigation\",\"category\":\"watering\"},{\"text\":\"Add a second layer of compost mulch to retain moisture and suppress weeds\",\"category\":\"soil\"},{\"text\":\"Inspect plants daily for pest or disease signs and act promptly\",\"category\":\"protection\"},{\"text\":\"Record growth data and any observations for future season planning\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Fungal disease favored by 15‑25 °C temperatures and >70 % humidity; current conditions (20 °C, 78 % humidity) are ideal\",\"mitigation\":\"Space plants for good air circulation, avoid overhead watering, remove infected debris promptly, scout daily for lesions\"},\"\",{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Insect pest thriving in 18‑27 °C spring conditions; current temperature fits the range\",\"mitigation\":\"Encourage beneficial insects, use reflective mulch, monitor leaves for honeydew and curled growth, control weeds that host aphids\"},\"\",{\"type\":\"Whitefly\",\"severity\":\"Low\",\"description\":\"Favored by 20‑30 °C and >60 % humidity, but primarily a summer issue; early season risk is low\",\"mitigation\":\"Use yellow sticky traps if populations appear, avoid excessive nitrogen fertilization, remove infested leaves\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.211528838,
+        "prompt_tokens": 1229,
+        "prompt_time": 0.04793891,
+        "completion_tokens": 1673,
+        "completion_time": 3.471356879,
+        "total_tokens": 2902,
+        "total_time": 3.519295789,
+        "completion_tokens_details": {
+          "reasoning_tokens": 862
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.211528838,
+    "prompt_tokens": 1229,
+    "prompt_time": 0.04793891,
+    "completion_tokens": 1673,
+    "completion_time": 3.471356879,
+    "total_tokens": 2902,
+    "total_time": 3.519295789,
+    "completion_tokens_details": {
+      "reasoning_tokens": 862
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:47:41.989Z"
+}
