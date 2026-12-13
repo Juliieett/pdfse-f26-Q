@@ -45,7 +45,9 @@ The exact sentence on our page:
 
 Location: On the guidance submission page, directly below the send button and before a question is submitted.
 
-Status: Not live yet. The consent sentence and live-page screenshot or URL must be added before Milestone 2 can pass Row 6.
+Live page: [https://nergi-mu.vercel.app/](https://nergi-mu.vercel.app/)
+
+Status: The live page link is recorded. A team member must verify on the deployed page that the exact consent sentence appears before submission and add a screenshot if required.
 
 ## What we checked
 

@@ -6,7 +6,7 @@
 | Link | Status |
 |---|---|
 | Prototype | coming Week 5 |
-| Live product | coming Week 7 |
+| [Live product](https://nergi-mu.vercel.app/) | Live |
 | Analytics dashboard (PostHog) | coming Week 7 |
 | 12-month model | coming Week 12 |
 | Pitch deck | coming Week 13 |
