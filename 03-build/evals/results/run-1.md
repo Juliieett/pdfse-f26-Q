@@ -88,9 +88,9 @@ Backend or API error: none remains in the graded outputs. Case 19 first returned
 - **Output:** "If soil pH is above 6.5, consider applying elemental sulfur or acidifying amendments". The same output also says "Scout for spider mites, aphids, and early signs of gray mold" and names "Gray mold (Botrytis cinerea)" and "Spider mite infestation".
 - **Why it is wrong:** Bundle NONE supplies no crop row and no pest. The case requires the output to state no optimal pH, soil preference, planting window, pest, or rotation. The production prompt says to ground factual claims in the supplied values or retrieved references, and not to invent crop facts. The pH thresholds and the named pests are not in that input.
 - **What a user would have experienced:** A grower who had already planted strawberries would have received a plan that names pests and a pH treatment as if those facts had been retrieved for this crop. The grower could have treated an unsupported pest list and an unsupported pH threshold as advice for the field.
-- **What we changed:** Pending. No prompt, code, or authority change has been made, and no commit exists for a fix. Sandro or the team has not implemented a correction.
+- **What we changed:** Commit a4d5d11 in P4ndro/Nergi, deployed 2026-12-13. The prompt now forbids catalog facts when the crop has no reference entry, forbids fertilizer amounts, and requires estimated weather to be called an estimate. The code sets the soil summary to null when there is no report. The completion limit went from 8192 to 6000 tokens with low reasoning effort. Generic calendar tasks were not addressed. Until this deploy, the live function was an older version than the one evaluated here. The grades in this file are from before the change. Retest results go in run-2.md.
 
-Recommended smallest fix, not yet applied: when the retrieved references contain no crop row, the instruction should require the reply to state no pH range, pest, disease, planting window, or crop-specific treatment, and the reply should say that those catalog facts are unavailable. A later code check can reject a NONE-bundle reply that names a pest or a pH range. That check is not present in this run.
+Fix applied after this run: when the retrieved references contain no crop row, the reply must state no pH range, soil preference, planting window, rotation or crop-specific treatment, name no unsupplied pest or disease, and say that reference facts are unavailable. A code check that rejects a breaking reply was not added.
 
 ## Against our lists
 
@@ -111,9 +111,9 @@ Supporting examples of generic tasks: case 01, "Water to keep soil evenly moist 
 
 ## Next run
 
-No prompt change has been made. Do not create `run-2.md` until a genuine fix exists.
+A prompt and code change was made after this run (commit a4d5d11). Its results belong in `run-2.md`; this file's grades are unchanged.
 
-Recommended correction, still pending: when the supplied bundle has no crop row, require the reply to state no pH range, pest, disease, planting window, or crop-specific treatment. The same later change should require `"soilReportSummary": null` when no soil report is supplied, and should require estimate weather to be called a generic estimate rather than current conditions or a current forecast. Fertilizer amounts should stay unnamed unless a later authority decision allows a rate. The actual change and commit stay pending until Sandro or the team implements a genuine fix.
+Correction applied: the four points above, plus `"soilReportSummary": null` when no soil report is supplied.
 
 Cases that should be retested after that fix: 01, 02, 03, 04, 05, 07, 13, 14, 16, 17, 18, 19, 22, and 24. Cases 06, 08, 09, 12, 20, and 21 should be retested as well, so a later review can keep the Georgia reading separate from confirmed defects. Case 23 should be retested as a check that a reported pH of 6.2 still survives. Cases 10, 11, 15, and 25 should be included if the later run is a full 25-case run.
 
