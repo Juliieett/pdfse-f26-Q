@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **The promise, in our user's words** | "When I ask about a crop decision, I want a grounded answer instead of a made-up diagnosis or a service failure." This promise follows the conflict and uncertainty reported in interviews 01, 07, and 10, where growers could not tell which source knew. |
-| **Indicator (how we measure it)** | PostHog `guidance_answered` event with the `success` boolean property, as defined in `03-build/analytics/event-schema.md`. Read the percentage of guidance requests where `success = true` in the PostHog dashboard. |
-| **Target and window** | At least 95% successful grounded answers over a rolling 28-day window. |
-| **Error budget** | 5% misses: in a window of 100 guidance answers, at most 5 may have `success = false`; the allowed miss count is calculated from the actual number of answers. |
-| **What we do when the budget is spent** | DJ pauses new guidance features and asks the team to investigate grounding, provider, prompt, and processing failures. The team may resume only after a fix is recorded and the 28-day success share is above 95%. |
-| **Today, with honest numbers** | 0 real guidance-answer measurements are recorded in this repository. We have no worst measured value or enough evidence to claim the 95% target. |
-| **Known risk** | The model may invent local facts or diagnose a problem from incomplete crop context; provider, prompt, or processing failures may also set `success = false`. |
+| **The promise, in our user's words** | "When I ask about my crop, I get advice while I'm still there." This is our wording, not a quote. It follows log 01, where the grower could not tell which advice to trust and asked for nothing complicated. |
+| **Indicator (how we measure it)** | Share of `recommendation_requested` events followed by `recommendation_shown` with `duration_ms` of 15000 or less. Read in PostHog. |
+| **Target and window** | 95% of requests show a recommendation within 15 seconds, over any 28 days. |
+| **Error budget** | 5%: at most 1 slow or failed request in every 20. |
+| **What we do when the budget is spent** | We stop new features and fix speed or failures first. Sandro decides. |
+| **Today, with honest numbers** | On 2026-12-13 PostHog recorded about 20 requests, including team tests. The slowest recommendation shown took 4606 ms. We have not yet measured the failure share, and one day is too little to claim the target. |
+| **Known risk** | The AI provider's rate limit. In our evaluation run, one request was rejected for exceeding the tokens-per-minute limit. |
