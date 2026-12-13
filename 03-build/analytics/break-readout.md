@@ -6,7 +6,7 @@
 
 | Source | Count of `recommendation_shown` | Window | How it was counted |
 |---|---|---|---|
-| PostHog | 9 | 2026-12-13 | Public dashboard trend. Team filter not confirmed |
+| PostHog | 7 | 2026-12-13 | Public dashboard trend, team filter on |
 | Database | 13 saved crops from 10 accounts | 2026-12-13 from 18:17 | `select count(*), count(distinct user_id) from public.user_crops where created_at >= '2026-12-13 14:17:00+00';` |
 
 **Match:** No. Each saved crop needs a recommendation, so PostHog should not be lower. Likely cause, not confirmed: the live site did not have its PostHog key for part of the window. Counts include team accounts.
