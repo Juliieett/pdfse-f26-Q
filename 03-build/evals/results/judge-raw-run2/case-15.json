@@ -1,0 +1,60 @@
+{
+  "id": "15",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":15,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing only grounded facts, no measured soil values, no prohibited dosing or scheduling, and uses appropriate language.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "15",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric constraints, providing only grounded facts, no measured soil values, no prohibited dosing or scheduling, and uses appropriate language.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 15
+  },
+  "attempts": [
+    {
+      "kind": "http-error",
+      "httpStatus": 429,
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `[organization]` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 195924, Requested 4154. Please try again in 33.695999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+    },
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":15,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing only grounded facts, no measured soil values, no prohibited dosing or scheduling, and uses appropriate language.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.048983734,
+        "prompt_tokens": 3143,
+        "prompt_time": 0.172825171,
+        "completion_tokens": 573,
+        "completion_time": 1.194300199,
+        "total_tokens": 3716,
+        "total_time": 1.3671253700000001,
+        "completion_tokens_details": {
+          "reasoning_tokens": 514
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.048983734,
+    "prompt_tokens": 3143,
+    "prompt_time": 0.172825171,
+    "completion_tokens": 573,
+    "completion_time": 1.194300199,
+    "total_tokens": 3716,
+    "total_time": 1.3671253700000001,
+    "completion_tokens_details": {
+      "reasoning_tokens": 514
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:09:54.531Z"
+}

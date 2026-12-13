@@ -1,0 +1,10 @@
+{
+  "promptTokens": 67862,
+  "completionTokens": 25940,
+  "generationPrompt": 28085,
+  "generationCompletion": 18495,
+  "judgePrompt": 39777,
+  "judgeCompletion": 7445,
+  "estimatedRunCost": 0.040811860000000005,
+  "estimatedCumulativeCost": 0.11431186
+}

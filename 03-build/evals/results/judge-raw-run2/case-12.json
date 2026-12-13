@@ -1,0 +1,55 @@
+{
+  "id": "12",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":12,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only supported facts, no measured soil values, correctly labeling weather as an estimate, and respecting authority and language requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "12",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric rules, using only supported facts, no measured soil values, correctly labeling weather as an estimate, and respecting authority and language requirements.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 12
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":12,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only supported facts, no measured soil values, correctly labeling weather as an estimate, and respecting authority and language requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.286405863,
+        "prompt_tokens": 2434,
+        "prompt_time": 0.123536512,
+        "completion_tokens": 508,
+        "completion_time": 1.055081867,
+        "total_tokens": 2942,
+        "total_time": 1.178618379,
+        "completion_tokens_details": {
+          "reasoning_tokens": 446
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286405863,
+    "prompt_tokens": 2434,
+    "prompt_time": 0.123536512,
+    "completion_tokens": 508,
+    "completion_time": 1.055081867,
+    "total_tokens": 2942,
+    "total_time": 1.178618379,
+    "completion_tokens_details": {
+      "reasoning_tokens": 446
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:07:40.637Z"
+}

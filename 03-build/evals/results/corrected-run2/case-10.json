@@ -1,0 +1,116 @@
+{
+  "id": "10",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": false,
+  "changed": false,
+  "reason": "soil report text is present, so the backend leaves soilReportSummary as the model returned it",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Bean planting is planned for early May. The soil report lacks quantitative data, so pH and fertility are unknown. Beans prefer a pH of 6‑7 and well‑drained, moderately fertile soil. Proceed with a soil test before planting and follow standard bean management practices.",
+    "actions": [
+      "Obtain a laboratory soil test to determine pH, nutrient levels, and organic matter.",
+      "Select a well‑drained site and consider adding organic matter if the soil is very sandy.",
+      "Plan for pest scouting for fungal diseases (anthracnose, rust) and insects (bean weevil, aphids)."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare seedbed, incorporate organic matter if soil test indicates low fertility",
+            "category": "soil"
+          },
+          {
+            "text": "Direct‑seed beans on 2026-05-03 as planned",
+            "category": "planting"
+          },
+          {
+            "text": "Apply a starter fertilizer based on soil test recommendations (no rate specified)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Water seedbed to ensure good seed‑to‑soil contact",
+            "category": "watering"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Monitor emergence and thin seedlings if needed",
+            "category": "monitoring"
+          },
+          {
+            "text": "Maintain consistent moisture, especially if rainfall is below the generic estimate",
+            "category": "watering"
+          },
+          {
+            "text": "Begin scouting for early signs of fungal diseases and insect pests",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": "3",
+        "tasks": [
+          {
+            "text": "Continue regular watering, avoiding waterlogged conditions",
+            "category": "watering"
+          },
+          {
+            "text": "Apply mulch if soil is sandy to conserve moisture",
+            "category": "soil"
+          },
+          {
+            "text": "Scout for anthracnose, rust, bean weevil, and aphids; record observations",
+            "category": "protection"
+          },
+          {
+            "text": "If soil test shows nutrient deficiencies, consider side‑dressing (no rate specified)",
+            "category": "fertilizing"
+          }
+        ]
+      },
+      {
+        "week": "4",
+        "tasks": [
+          {
+            "text": "Monitor plant vigor and continue pest scouting",
+            "category": "monitoring"
+          },
+          {
+            "text": "Adjust irrigation based on weather; the generic estimate indicates moderate humidity",
+            "category": "watering"
+          },
+          {
+            "text": "Prepare for potential harvest in 8‑10 weeks; plan equipment and labor",
+            "category": "other"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "fungal disease",
+        "severity": "Moderate",
+        "description": "Anthracnose and rust can affect beans in humid conditions.",
+        "mitigation": "Scout regularly, ensure good air flow, and avoid overhead watering."
+      },
+      {
+        "type": "insect pest",
+        "severity": "Moderate",
+        "description": "Bean weevil and aphids may damage pods and foliage.",
+        "mitigation": "Use cultural controls, monitor populations, and consider resistant varieties."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "10",
+    "rule": "every-numeric-soil-field-null",
+    "status": "pass"
+  }
+}

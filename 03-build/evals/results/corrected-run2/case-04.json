@@ -1,0 +1,114 @@
+{
+  "id": "04",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Reference facts for orange are unavailable. Soil characteristics are unknown and the weather values are a generic estimate. Proceed with planting but monitor soil conditions, water needs, and pest pressure closely.",
+    "actions": [
+      "Obtain a comprehensive soil test before planting to determine pH, nutrient levels, and organic matter.",
+      "Prepare the planting site by clearing debris and ensuring good drainage.",
+      "Plant orange seeds or seedlings on the planned date (2026-04-25) using direct seeding methods appropriate for the site.",
+      "Implement regular watering based on soil moisture observations, especially during the early growth stage.",
+      "Scout regularly for pests and diseases; use integrated pest management practices if issues arise."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Site preparation: clear debris and loosen soil",
+            "category": "soil"
+          },
+          {
+            "text": "Plant orange seeds/seedlings as planned",
+            "category": "planting"
+          },
+          {
+            "text": "Begin light watering to keep soil moist but not saturated",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor soil moisture and temperature daily",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Continue regular watering, adjusting frequency based on soil moisture",
+            "category": "watering"
+          },
+          {
+            "text": "Check for seedling emergence and vigor",
+            "category": "monitoring"
+          },
+          {
+            "text": "Scout for early pest or disease signs",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Maintain consistent moisture; avoid waterlogging",
+            "category": "watering"
+          },
+          {
+            "text": "Observe growth and note any nutrient deficiency symptoms",
+            "category": "monitoring"
+          },
+          {
+            "text": "Consider light side-dressing with organic matter if soil test later indicates low organic content",
+            "category": "soil"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Continue watering as needed; reduce frequency if rainfall increases",
+            "category": "watering"
+          },
+          {
+            "text": "Conduct a second soil observation to refine future amendment plans",
+            "category": "soil"
+          },
+          {
+            "text": "Scout for pests and diseases; implement IPM measures if needed",
+            "category": "protection"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil uncertainty",
+        "severity": "Moderate",
+        "description": "Lack of soil test data means pH and nutrient levels are unknown, which can affect orange establishment.",
+        "mitigation": "Obtain a soil test before or shortly after planting and amend based on results."
+      },
+      {
+        "type": "Weather variability",
+        "severity": "Low",
+        "description": "Generic weather estimate may not reflect actual conditions, affecting irrigation needs.",
+        "mitigation": "Monitor actual weather and adjust watering accordingly."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "04",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

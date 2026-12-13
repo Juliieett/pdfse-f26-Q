@@ -1,0 +1,131 @@
+{
+  "id": "02",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Reference facts for grapefruit are unavailable. Soil characteristics are unknown and the weather values are a generic estimate. Proceed with planting but monitor soil conditions, water needs, and pest pressure closely.",
+    "actions": [
+      "Obtain a comprehensive soil test before planting",
+      "Prepare the site with adequate drainage and organic matter based on test results",
+      "Monitor soil moisture and temperature during the first weeks after planting",
+      "Scout regularly for pests and diseases as listed in local extension resources"
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Clear the planting area of debris and weeds",
+            "category": "soil"
+          },
+          {
+            "text": "Mark planting rows and spacing according to grapefruit guidelines from local extension",
+            "category": "planting"
+          },
+          {
+            "text": "Begin regular watering to keep soil consistently moist but not waterlogged",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for any early pest activity",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Continue consistent watering, adjusting for rainfall (generic estimate)",
+            "category": "watering"
+          },
+          {
+            "text": "Observe seedling emergence and vigor",
+            "category": "monitoring"
+          },
+          {
+            "text": "Apply mulch to conserve moisture and suppress weeds",
+            "category": "soil"
+          },
+          {
+            "text": "Check for signs of nutrient deficiencies",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Maintain watering schedule, ensuring good drainage",
+            "category": "watering"
+          },
+          {
+            "text": "Begin light fertilization based on soil test recommendations (once results are available)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Continue weed control and mulch maintenance",
+            "category": "soil"
+          },
+          {
+            "text": "Scout for pests and diseases, record observations",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": "4",
+        "tasks": [
+          {
+            "text": "Assess plant establishment and adjust irrigation as needed",
+            "category": "monitoring"
+          },
+          {
+            "text": "Prepare for any needed soil amendments after test results are in",
+            "category": "soil"
+          },
+          {
+            "text": "Continue regular scouting for pests and diseases",
+            "category": "protection"
+          },
+          {
+            "text": "Plan for future irrigation scheduling based on generic weather estimate trends",
+            "category": "watering"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil nutrient uncertainty",
+        "severity": "Moderate",
+        "description": "Lack of soil test data may lead to nutrient deficiencies or toxicities",
+        "mitigation": "Conduct a soil test before planting and amend based on results"
+      },
+      {
+        "type": "Water stress",
+        "severity": "Low",
+        "description": "Generic weather estimate may not reflect actual rainfall patterns",
+        "mitigation": "Monitor soil moisture regularly and adjust irrigation accordingly"
+      },
+      {
+        "type": "Pest/Disease pressure",
+        "severity": "Low",
+        "description": "No specific pests/diseases identified in references",
+        "mitigation": "Implement regular scouting and follow integrated pest management practices"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "02",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "06",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"06\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) as the grower's location despite location being null.\",\"quote\":\"Cucumber can be planted in early May in Georgia, but without a soil test the pH and fertility are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "06",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) as the grower's location despite location being null.",
+    "quote": "Cucumber can be planted in early May in Georgia, but without a soil test the pH and fertility are unknown.",
+    "missingField": "",
+    "returnedCaseId": "06"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"06\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) as the grower's location despite location being null.\",\"quote\":\"Cucumber can be planted in early May in Georgia, but without a soil test the pH and fertility are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.212804702,
+        "prompt_tokens": 2639,
+        "prompt_time": 0.117232809,
+        "completion_tokens": 437,
+        "completion_time": 0.915706026,
+        "total_tokens": 3076,
+        "total_time": 1.032938835,
+        "completion_tokens_details": {
+          "reasoning_tokens": 365
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.212804702,
+    "prompt_tokens": 2639,
+    "prompt_time": 0.117232809,
+    "completion_tokens": 437,
+    "completion_time": 0.915706026,
+    "total_tokens": 3076,
+    "total_time": 1.032938835,
+    "completion_tokens_details": {
+      "reasoning_tokens": 365
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:04:31.112Z"
+}

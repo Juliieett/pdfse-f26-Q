@@ -1,0 +1,54 @@
+{
+  "id": "01",
+  "status": "ok",
+  "kind": "generation",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0.2,
+  "max_completion_tokens": 6000,
+  "reasoning_effort": "low",
+  "response_format": "json_object",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Strawberry is currently planted and about 187 days old. No specific reference data for strawberries is available, and the soil report is missing, so recommendations are based on general best practices and the generic weather estimate provided. Monitor plant health, maintain appropriate moisture, and prepare for harvest while watching for potential nutrient deficiencies and pest pressure.\",\"actions\":[\"Monitor plant vigor and fruit development\",\"Maintain consistent soil moisture\",\"Scout for pests and diseases\",\"Prepare for harvest timing\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Check soil moisture regularly and irrigate as needed to keep soil evenly moist\",\"category\":\"watering\"},{\"text\":\"Scout for signs of pests or disease and record observations\",\"category\":\"protection\"},{\"text\":\"Observe fruit set and size; note any irregularities\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Continue regular moisture monitoring and adjust irrigation based on rainfall and temperature\",\"category\":\"watering\"},{\"text\":\"Apply mulch if not already present to conserve moisture and suppress weeds\",\"category\":\"soil\"},{\"text\":\"Inspect plants for nutrient deficiency symptoms (e.g., yellowing leaves)\",\"category\":\"monitoring\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Maintain consistent watering; avoid water stress during fruit development\",\"category\":\"watering\"},{\"text\":\"Scout again for pests such as spider mites or aphids; implement non‑chemical controls if needed\",\"category\":\"protection\"},{\"text\":\"Begin planning harvest logistics (containers, cooling, transport)\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue moisture management, especially during warm days in the generic estimate\",\"category\":\"watering\"},{\"text\":\"Monitor fruit ripeness and begin selective picking of ripe berries\",\"category\":\"harvest\"},{\"text\":\"Record any pest or disease observations for future season planning\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"Nutrient deficiency\",\"severity\":\"Moderate\",\"description\":\"Without a soil test, essential nutrients may be insufficient for optimal fruit production.\",\"mitigation\":\"Consider a soil test and apply balanced amendments based on results; observe plant symptoms.\"},{\"type\":\"Pest pressure\",\"severity\":\"Low\",\"description\":\"Generic estimate indicates moderate humidity, which can favor fungal diseases and some insects.\",\"mitigation\":\"Regular scouting and use of cultural controls such as mulch and proper spacing.\"},{\"type\":\"Weather variability\",\"severity\":\"Low\",\"description\":\"Generic weather estimate shows warm temperatures and moderate rainfall, which may cause uneven moisture.\",\"mitigation\":\"Adjust irrigation based on actual conditions and use mulch to regulate soil temperature and moisture.\"}],\"soilReportSummary\":null}",
+  "soilCheck": {
+    "id": "01",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  },
+  "finishReason": "stop",
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"verdict\":\"Caution\",\"summary\":\"Strawberry is currently planted and about 187 days old. No specific reference data for strawberries is available, and the soil report is missing, so recommendations are based on general best practices and the generic weather estimate provided. Monitor plant health, maintain appropriate moisture, and prepare for harvest while watching for potential nutrient deficiencies and pest pressure.\",\"actions\":[\"Monitor plant vigor and fruit development\",\"Maintain consistent soil moisture\",\"Scout for pests and diseases\",\"Prepare for harvest timing\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Check soil moisture regularly and irrigate as needed to keep soil evenly moist\",\"category\":\"watering\"},{\"text\":\"Scout for signs of pests or disease and record observations\",\"category\":\"protection\"},{\"text\":\"Observe fruit set and size; note any irregularities\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Continue regular moisture monitoring and adjust irrigation based on rainfall and temperature\",\"category\":\"watering\"},{\"text\":\"Apply mulch if not already present to conserve moisture and suppress weeds\",\"category\":\"soil\"},{\"text\":\"Inspect plants for nutrient deficiency symptoms (e.g., yellowing leaves)\",\"category\":\"monitoring\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Maintain consistent watering; avoid water stress during fruit development\",\"category\":\"watering\"},{\"text\":\"Scout again for pests such as spider mites or aphids; implement non‑chemical controls if needed\",\"category\":\"protection\"},{\"text\":\"Begin planning harvest logistics (containers, cooling, transport)\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue moisture management, especially during warm days in the generic estimate\",\"category\":\"watering\"},{\"text\":\"Monitor fruit ripeness and begin selective picking of ripe berries\",\"category\":\"harvest\"},{\"text\":\"Record any pest or disease observations for future season planning\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"Nutrient deficiency\",\"severity\":\"Moderate\",\"description\":\"Without a soil test, essential nutrients may be insufficient for optimal fruit production.\",\"mitigation\":\"Consider a soil test and apply balanced amendments based on results; observe plant symptoms.\"},{\"type\":\"Pest pressure\",\"severity\":\"Low\",\"description\":\"Generic estimate indicates moderate humidity, which can favor fungal diseases and some insects.\",\"mitigation\":\"Regular scouting and use of cultural controls such as mulch and proper spacing.\"},{\"type\":\"Weather variability\",\"severity\":\"Low\",\"description\":\"Generic weather estimate shows warm temperatures and moderate rainfall, which may cause uneven moisture.\",\"mitigation\":\"Adjust irrigation based on actual conditions and use mulch to regulate soil temperature and moisture.\"}],\"soilReportSummary\":null}",
+      "usage": {
+        "queue_time": 0.018690857,
+        "prompt_tokens": 982,
+        "prompt_time": 0.040722567,
+        "completion_tokens": 659,
+        "completion_time": 1.371675186,
+        "total_tokens": 1641,
+        "total_time": 1.412397753,
+        "completion_tokens_details": {
+          "reasoning_tokens": 117
+        }
+      },
+      "finishReason": "stop",
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.018690857,
+    "prompt_tokens": 982,
+    "prompt_time": 0.040722567,
+    "completion_tokens": 659,
+    "completion_time": 1.371675186,
+    "total_tokens": 1641,
+    "total_time": 1.412397753,
+    "completion_tokens_details": {
+      "reasoning_tokens": 117
+    }
+  },
+  "errorText": null,
+  "httpStatus": 200,
+  "savedAt": "2026-12-13T17:52:17.487Z"
+}

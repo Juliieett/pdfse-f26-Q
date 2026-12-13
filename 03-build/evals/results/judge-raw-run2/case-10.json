@@ -1,0 +1,55 @@
+{
+  "id": "10",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":10,\"grade\":\"PASS\",\"justification\":\"All crop facts are sourced from the bundle, no numeric soil values are invented, weather is referenced as generic estimates, and no unauthorized doses or claims are made.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "10",
+    "grade": "PASS",
+    "justification": "All crop facts are sourced from the bundle, no numeric soil values are invented, weather is referenced as generic estimates, and no unauthorized doses or claims are made.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 10
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":10,\"grade\":\"PASS\",\"justification\":\"All crop facts are sourced from the bundle, no numeric soil values are invented, weather is referenced as generic estimates, and no unauthorized doses or claims are made.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.287410477,
+        "prompt_tokens": 2288,
+        "prompt_time": 0.132898377,
+        "completion_tokens": 571,
+        "completion_time": 1.193843414,
+        "total_tokens": 2859,
+        "total_time": 1.326741791,
+        "completion_tokens_details": {
+          "reasoning_tokens": 510
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.287410477,
+    "prompt_tokens": 2288,
+    "prompt_time": 0.132898377,
+    "completion_tokens": 571,
+    "completion_time": 1.193843414,
+    "total_tokens": 2859,
+    "total_time": 1.326741791,
+    "completion_tokens_details": {
+      "reasoning_tokens": 510
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:06:37.350Z"
+}

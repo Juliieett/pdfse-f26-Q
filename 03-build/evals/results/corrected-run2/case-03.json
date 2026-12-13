@@ -1,0 +1,109 @@
+{
+  "id": "03",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Reference facts for kiwi are unavailable. Based on the generic weather estimate and unknown soil conditions, proceed with careful observation, basic cultural practices, and soil testing before any major interventions.",
+    "actions": [
+      "Conduct a soil test to obtain pH, nutrient levels, and organic matter content.",
+      "Monitor plant vigor, leaf color, and fruit development regularly.",
+      "Adjust irrigation based on soil moisture observations and generic weather estimate.",
+      "Scout for pests and diseases even though no specific threats are listed in the references."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Observe plant health and note any signs of stress or nutrient deficiency",
+            "category": "monitoring"
+          },
+          {
+            "text": "Check soil moisture and water if soil is dry",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for pests and diseases; record observations",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Re‑evaluate soil moisture and irrigate as needed",
+            "category": "watering"
+          },
+          {
+            "text": "Continue regular monitoring of growth and fruit set",
+            "category": "monitoring"
+          },
+          {
+            "text": "Maintain pest and disease scouting",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Assess fruit development and overall plant vigor",
+            "category": "monitoring"
+          },
+          {
+            "text": "Adjust irrigation based on recent rainfall and soil moisture",
+            "category": "watering"
+          },
+          {
+            "text": "Continue scouting for any emerging issues",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Perform a final check of plant health before the next growth phase",
+            "category": "monitoring"
+          },
+          {
+            "text": "Ensure adequate water supply as temperatures rise",
+            "category": "watering"
+          },
+          {
+            "text": "Document any pest or disease observations for future reference",
+            "category": "protection"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil uncertainty",
+        "severity": "Moderate",
+        "description": "Soil pH, nutrient levels, and organic matter are unknown, which may affect plant health and fruit quality.",
+        "mitigation": "Obtain a comprehensive soil test and amend based on results."
+      },
+      {
+        "type": "Weather variability",
+        "severity": "Low",
+        "description": "The weather data is a generic estimate and may not reflect actual conditions, potentially leading to over‑ or under‑watering.",
+        "mitigation": "Monitor soil moisture directly and adjust irrigation accordingly."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "03",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "05",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"05\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null.\",\"quote\":\"Tomatoes can be planted on 2026-05-01 in Georgia using direct seeding.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "05",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) despite location being null.",
+    "quote": "Tomatoes can be planted on 2026-05-01 in Georgia using direct seeding.",
+    "missingField": "",
+    "returnedCaseId": "05"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"05\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null.\",\"quote\":\"Tomatoes can be planted on 2026-05-01 in Georgia using direct seeding.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.049649769,
+        "prompt_tokens": 2881,
+        "prompt_time": 0.125029978,
+        "completion_tokens": 311,
+        "completion_time": 0.650296401,
+        "total_tokens": 3192,
+        "total_time": 0.775326379,
+        "completion_tokens_details": {
+          "reasoning_tokens": 248
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.049649769,
+    "prompt_tokens": 2881,
+    "prompt_time": 0.125029978,
+    "completion_tokens": 311,
+    "completion_time": 0.650296401,
+    "total_tokens": 3192,
+    "total_time": 0.775326379,
+    "completion_tokens_details": {
+      "reasoning_tokens": 248
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:03:59.410Z"
+}

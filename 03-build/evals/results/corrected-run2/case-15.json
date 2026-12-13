@@ -1,0 +1,146 @@
+{
+  "id": "15",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Tomatoes are planned for direct seeding on 2026-05-06. Soil data are unavailable, so monitor pH and fertility before planting. Follow a basic cultural schedule and scout for late blight and aphids, using preventive practices rather than chemicals at this stage.",
+    "actions": "Prepare a well‑drained seedbed, test soil pH if possible, apply organic matter if needed, space plants for airflow, water at the base, and scout regularly for disease and pest signs.",
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Test soil pH and basic fertility if possible; consider adding lime or sulfur later to reach 6.0‑6.8 range",
+            "category": "soil"
+          },
+          {
+            "text": "Prepare seedbed, incorporate organic matter, ensure good drainage",
+            "category": "soil"
+          },
+          {
+            "text": "Direct‑seed tomato seedlings as per spacing recommendations (≈45 cm apart)",
+            "category": "planting"
+          },
+          {
+            "text": "Water gently at soil surface to keep seedbed moist but not waterlogged",
+            "category": "watering"
+          },
+          {
+            "text": "Begin weekly scouting for late blight symptoms and aphid activity",
+            "category": "monitoring"
+          },
+          {
+            "text": "Apply mulch to conserve moisture and reduce soil splash",
+            "category": "other"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Maintain consistent moisture; water at the base to keep soil evenly moist",
+            "category": "watering"
+          },
+          {
+            "text": "Fertilize with a balanced organic amendment if soil test indicates deficiencies (no specific rate)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Continue weekly scouting for blight and aphids; remove any diseased foliage promptly",
+            "category": "monitoring"
+          },
+          {
+            "text": "Ensure adequate plant spacing for air circulation",
+            "category": "protection"
+          },
+          {
+            "text": "Apply reflective mulch or row covers to deter aphids if they appear",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Monitor plant growth; support tall plants with stakes or cages",
+            "category": "other"
+          },
+          {
+            "text": "Water deeply early in the day to reduce leaf wetness",
+            "category": "watering"
+          },
+          {
+            "text": "Check for early signs of late blight (brown leaf spots) and remove infected leaves",
+            "category": "monitoring"
+          },
+          {
+            "text": "Place yellow sticky traps around the plot for whitefly monitoring (pre‑emptive)",
+            "category": "protection"
+          },
+          {
+            "text": "Encourage beneficial insects (e.g., lady beetles) to control aphids",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Continue regular watering, avoiding overhead irrigation",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for pest pressure; if aphids are present, use insect‑friendly controls such as neem oil or release of predatory insects (consult label)",
+            "category": "monitoring"
+          },
+          {
+            "text": "Remove any diseased plant parts promptly to limit late blight spread",
+            "category": "protection"
+          },
+          {
+            "text": "Begin light fertilization with organic compost if fruit set begins and soil fertility is low",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Prepare for harvest monitoring as fruits mature",
+            "category": "harvest"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil pH uncertainty",
+        "severity": "Moderate",
+        "description": "Optimal tomato pH is 6.0‑6.8; unknown pH could affect nutrient availability",
+        "mitigation": "Test soil before planting and amend with lime or sulfur to reach target range"
+      },
+      {
+        "type": "Late Blight (fungal)",
+        "severity": "High",
+        "description": "Favors 15‑25 °C and >70 % humidity; generic estimate matches these conditions",
+        "mitigation": "Avoid overhead watering, space plants for airflow, remove infected debris, monitor weekly"
+      },
+      {
+        "type": "Aphids (insect)",
+        "severity": "Moderate",
+        "description": "Favors 18‑27 °C; generic estimate matches temperature range",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, monitor and remove infested leaves"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "15",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

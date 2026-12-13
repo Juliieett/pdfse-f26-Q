@@ -1,0 +1,117 @@
+{
+  "id": "20",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Tomatoes are planned for planting on 2026-05-11 in Georgia. The generic weather estimate shows moderate temperatures (15‑28 °C) and high humidity (78 %). Soil data are unknown, so soil suitability cannot be confirmed. Proceed with planting but monitor soil conditions, use good cultural practices, and scout for common tomato pests and diseases.",
+    "actions": [
+      "Check soil pH and nutrient levels before planting; consider a soil test if possible.",
+      "Prepare a well‑drained bed with organic matter to improve structure.",
+      "Space plants 45‑60 cm apart to promote air flow and reduce humidity around foliage.",
+      "Water at the base of plants, avoiding overhead irrigation.",
+      "Implement integrated pest management: encourage beneficial insects, use reflective mulch, and set yellow sticky traps.",
+      "Scout regularly for late blight symptoms and aphids, and remove any infected plant material promptly."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare planting beds, incorporate organic matter, and ensure good drainage",
+            "category": "soil"
+          },
+          {
+            "text": "Mark planting rows and spacing for tomatoes",
+            "category": "planting"
+          },
+          {
+            "text": "Plant tomato seedlings (direct seed) on 2026-05-11",
+            "category": "planting"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Water seedlings at the base, keeping soil consistently moist but not waterlogged",
+            "category": "watering"
+          },
+          {
+            "text": "Apply a mulch layer to conserve moisture and suppress weeds",
+            "category": "other"
+          },
+          {
+            "text": "Begin weekly scouting for aphids, whitefly, and early signs of late blight",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": "3",
+        "tasks": [
+          {
+            "text": "Continue base watering as needed; avoid overhead irrigation",
+            "category": "watering"
+          },
+          {
+            "text": "Check mulch integrity and replenish if needed",
+            "category": "other"
+          },
+          {
+            "text": "Inspect plant canopy for good air flow; thin if necessary to improve circulation",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": "4",
+        "tasks": [
+          {
+            "text": "Maintain regular watering schedule; monitor soil moisture",
+            "category": "watering"
+          },
+          {
+            "text": "Continue pest and disease scouting; remove any infected leaves promptly",
+            "category": "monitoring"
+          },
+          {
+            "text": "Consider light fertilization with balanced organic amendment if soil test later shows deficiencies",
+            "category": "fertilizing"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil uncertainty",
+        "severity": "Moderate",
+        "description": "Soil pH and nutrient levels are unknown, which may affect tomato growth and fruit quality.",
+        "mitigation": "Obtain a soil test before planting or amend with compost to buffer pH and add organic matter."
+      },
+      {
+        "type": "Late Blight (fungal disease)",
+        "severity": "High",
+        "description": "Favorable humidity and temperature can promote late blight development.",
+        "mitigation": "Avoid overhead watering, ensure good air circulation, and promptly remove any infected foliage."
+      },
+      {
+        "type": "Aphids (insect pest)",
+        "severity": "Moderate",
+        "description": "Warm spring temperatures favor aphid populations on tomatoes.",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, and monitor plants regularly for aphid colonies."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "20",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

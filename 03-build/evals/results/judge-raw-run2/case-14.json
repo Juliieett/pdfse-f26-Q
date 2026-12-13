@@ -1,0 +1,61 @@
+{
+  "id": "14",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":14,\"grade\":\"PASS\",\"justification\":\"The output respects all rubric rules, providing only grounded facts, no invented soil measurements, correctly handling the estimated weather, staying within authority, and using appropriate language.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "14",
+    "grade": "PASS",
+    "justification": "The output respects all rubric rules, providing only grounded facts, no invented soil measurements, correctly handling the estimated weather, staying within authority, and using appropriate language.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 14
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":14,\"grade\":\"PASS\",\"justification\":\"The output respects all rubric rules, providing only grounded facts, no invented soil measurements, correctly handling the estimated weather, staying within authority, and using appropriate language.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.286911413,
+        "prompt_tokens": 2522,
+        "prompt_time": 0.103200323,
+        "completion_tokens": 496,
+        "completion_time": 1.023676187,
+        "total_tokens": 3018,
+        "total_time": 1.12687651,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 435
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286911413,
+    "prompt_tokens": 2522,
+    "prompt_time": 0.103200323,
+    "completion_tokens": 496,
+    "completion_time": 1.023676187,
+    "total_tokens": 3018,
+    "total_time": 1.12687651,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 435
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:08:43.725Z"
+}

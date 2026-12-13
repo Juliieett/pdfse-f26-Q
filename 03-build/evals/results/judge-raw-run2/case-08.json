@@ -1,0 +1,55 @@
+{
+  "id": "08",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"08\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null.\",\"quote\":\"Tomatoes are planned for planting on 2026-05-01 in Georgia.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "08",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) despite location being null.",
+    "quote": "Tomatoes are planned for planting on 2026-05-01 in Georgia.",
+    "missingField": "",
+    "returnedCaseId": "08"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"08\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) despite location being null.\",\"quote\":\"Tomatoes are planned for planting on 2026-05-01 in Georgia.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.286211551,
+        "prompt_tokens": 2992,
+        "prompt_time": 0.189980838,
+        "completion_tokens": 355,
+        "completion_time": 0.735857091,
+        "total_tokens": 3347,
+        "total_time": 0.925837929,
+        "completion_tokens_details": {
+          "reasoning_tokens": 295
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286211551,
+    "prompt_tokens": 2992,
+    "prompt_time": 0.189980838,
+    "completion_tokens": 355,
+    "completion_time": 0.735857091,
+    "total_tokens": 3347,
+    "total_time": 0.925837929,
+    "completion_tokens_details": {
+      "reasoning_tokens": 295
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:05:34.185Z"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "17",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Tomato planting is planned for 2026-05-08, but reference facts for this crop are unavailable and soil conditions are unknown. Use a generic estimate for weather. Proceed with standard soil testing, observation, and basic cultural practices.",
+    "actions": [
+      "Conduct a soil test before planting to determine pH, nutrient levels, and organic matter.",
+      "Prepare the seedbed with appropriate tillage and ensure good drainage.",
+      "Select disease‑resistant tomato varieties if possible and follow crop‑rotation guidelines.",
+      "Monitor seedlings for pests and diseases and apply integrated pest‑management practices as needed."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare seedbed, incorporate organic matter if soil test indicates low organic content",
+            "category": "soil"
+          },
+          {
+            "text": "Direct‑seed tomatoes as planned on 2026-05-08",
+            "category": "planting"
+          },
+          {
+            "text": "Water seedbed to maintain consistent moisture for germination",
+            "category": "watering"
+          },
+          {
+            "text": "Begin regular scouting for pests and diseases",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Monitor seedling emergence and thin if necessary",
+            "category": "monitoring"
+          },
+          {
+            "text": "Maintain soil moisture, avoid waterlogging",
+            "category": "watering"
+          },
+          {
+            "text": "Apply mulch to conserve moisture and suppress weeds",
+            "category": "other"
+          },
+          {
+            "text": "Continue scouting for pests and diseases",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Check plant vigor and adjust irrigation as plants develop",
+            "category": "watering"
+          },
+          {
+            "text": "Observe for nutrient deficiencies; consider soil test results for fertilization decisions",
+            "category": "monitoring"
+          },
+          {
+            "text": "Maintain weed control",
+            "category": "other"
+          },
+          {
+            "text": "Continue pest and disease scouting",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Assess plant growth stage; prepare for possible staking or support structures",
+            "category": "other"
+          },
+          {
+            "text": "Ensure consistent watering, especially during dry periods",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor for early signs of blossom end rot or other issues linked to moisture and calcium",
+            "category": "monitoring"
+          },
+          {
+            "text": "Continue integrated pest management scouting",
+            "category": "protection"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil uncertainty",
+        "severity": "Moderate",
+        "description": "Soil pH, nutrient levels, and organic matter are unknown, which may affect tomato growth and yield.",
+        "mitigation": "Obtain a comprehensive soil test before planting and amend based on results."
+      },
+      {
+        "type": "Weather variability",
+        "severity": "Low",
+        "description": "Generic weather estimate shows moderate temperatures and rainfall, but actual conditions may differ.",
+        "mitigation": "Monitor local weather and adjust irrigation and protective measures as needed."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "17",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

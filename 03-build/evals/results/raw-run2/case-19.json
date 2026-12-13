@@ -1,0 +1,60 @@
+{
+  "id": "19",
+  "status": "ok",
+  "kind": "generation",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0.2,
+  "max_completion_tokens": 6000,
+  "reasoning_effort": "low",
+  "response_format": "json_object",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Reference facts for the planned crop \\\"tom\\\" are unavailable, and no soil report was provided. The weather values are a generic estimate. Proceed with standard soil testing, observation, and general care practices before planting.\",\"actions\":[\"Conduct a soil test before planting to determine pH, nutrient levels, and organic matter content.\",\"Select a planting site with good drainage and full sun exposure.\",\"Prepare the seedbed by loosening the soil to a fine tilth.\",\"Plant seeds directly on the planned date (2026-05-13) at the recommended depth for the crop variety (consult seed label).\",\"Water consistently to maintain adequate soil moisture, especially after planting.\",\"Monitor seedlings for emergence and early vigor.\",\"Implement integrated pest management practices, scouting for any pests or diseases that may appear.\"],\"soilAmendments\":[\"Based on the upcoming soil test results, consider adding lime or sulfur to adjust pH if needed.\",\"Incorporate organic matter such as compost to improve soil structure and fertility.\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed and conduct soil test\",\"category\":\"soil\"},{\"text\":\"Direct seed planting on 2026-05-13\",\"category\":\"planting\"},{\"text\":\"Initial watering to settle seeds\",\"category\":\"watering\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent moisture through watering\",\"category\":\"watering\"},{\"text\":\"Scout for seedling emergence and vigor\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Consider light fertilization based on soil test recommendations\",\"category\":\"fertilizing\"},{\"text\":\"Continue regular watering\",\"category\":\"watering\"},{\"text\":\"Monitor for pests or disease symptoms\",\"category\":\"protection\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Prepare for early harvest activities (e.g., staking, pruning)\",\"category\":\"other\"},{\"text\":\"Maintain watering schedule\",\"category\":\"watering\"},{\"text\":\"Continue scouting and record observations\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"Soil nutrient uncertainty\",\"severity\":\"Moderate\",\"description\":\"Soil nutrient levels are unknown, which may affect plant growth.\",\"mitigation\":\"Obtain a comprehensive soil test and amend based on results.\"},{\"type\":\"Weather variability\",\"severity\":\"Low\",\"description\":\"Generic weather estimate may not reflect actual conditions during the growing period.\",\"mitigation\":\"Monitor local weather forecasts and adjust irrigation accordingly.\"}],\"soilReportSummary\":null}",
+  "soilCheck": {
+    "id": "19",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  },
+  "finishReason": "stop",
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"verdict\":\"Caution\",\"summary\":\"Reference facts for the planned crop \\\"tom\\\" are unavailable, and no soil report was provided. The weather values are a generic estimate. Proceed with standard soil testing, observation, and general care practices before planting.\",\"actions\":[\"Conduct a soil test before planting to determine pH, nutrient levels, and organic matter content.\",\"Select a planting site with good drainage and full sun exposure.\",\"Prepare the seedbed by loosening the soil to a fine tilth.\",\"Plant seeds directly on the planned date (2026-05-13) at the recommended depth for the crop variety (consult seed label).\",\"Water consistently to maintain adequate soil moisture, especially after planting.\",\"Monitor seedlings for emergence and early vigor.\",\"Implement integrated pest management practices, scouting for any pests or diseases that may appear.\"],\"soilAmendments\":[\"Based on the upcoming soil test results, consider adding lime or sulfur to adjust pH if needed.\",\"Incorporate organic matter such as compost to improve soil structure and fertility.\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed and conduct soil test\",\"category\":\"soil\"},{\"text\":\"Direct seed planting on 2026-05-13\",\"category\":\"planting\"},{\"text\":\"Initial watering to settle seeds\",\"category\":\"watering\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent moisture through watering\",\"category\":\"watering\"},{\"text\":\"Scout for seedling emergence and vigor\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Consider light fertilization based on soil test recommendations\",\"category\":\"fertilizing\"},{\"text\":\"Continue regular watering\",\"category\":\"watering\"},{\"text\":\"Monitor for pests or disease symptoms\",\"category\":\"protection\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Prepare for early harvest activities (e.g., staking, pruning)\",\"category\":\"other\"},{\"text\":\"Maintain watering schedule\",\"category\":\"watering\"},{\"text\":\"Continue scouting and record observations\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"Soil nutrient uncertainty\",\"severity\":\"Moderate\",\"description\":\"Soil nutrient levels are unknown, which may affect plant growth.\",\"mitigation\":\"Obtain a comprehensive soil test and amend based on results.\"},{\"type\":\"Weather variability\",\"severity\":\"Low\",\"description\":\"Generic weather estimate may not reflect actual conditions during the growing period.\",\"mitigation\":\"Monitor local weather forecasts and adjust irrigation accordingly.\"}],\"soilReportSummary\":null}",
+      "usage": {
+        "queue_time": 0.017678208,
+        "prompt_tokens": 979,
+        "prompt_time": 0.024059815,
+        "completion_tokens": 648,
+        "completion_time": 1.342184403,
+        "total_tokens": 1627,
+        "total_time": 1.366244218,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 146
+        }
+      },
+      "finishReason": "stop",
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.017678208,
+    "prompt_tokens": 979,
+    "prompt_time": 0.024059815,
+    "completion_tokens": 648,
+    "completion_time": 1.342184403,
+    "total_tokens": 1627,
+    "total_time": 1.366244218,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    }
+  },
+  "errorText": null,
+  "httpStatus": 200,
+  "savedAt": "2026-12-13T17:59:28.140Z"
+}

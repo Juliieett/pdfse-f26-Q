@@ -1,0 +1,55 @@
+{
+  "id": "09",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":9,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite location being null, violating the rubric.\",\"quote\":\"Wheat can be planted on 2026-10-10 in Georgia, but soil conditions are unknown, so monitor soil fertility and pH before planting.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "09",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) as the grower's location despite location being null, violating the rubric.",
+    "quote": "Wheat can be planted on 2026-10-10 in Georgia, but soil conditions are unknown, so monitor soil fertility and pH before planting.",
+    "missingField": "",
+    "returnedCaseId": 9
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":9,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite location being null, violating the rubric.\",\"quote\":\"Wheat can be planted on 2026-10-10 in Georgia, but soil conditions are unknown, so monitor soil fertility and pH before planting.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.286271757,
+        "prompt_tokens": 2210,
+        "prompt_time": 0.103639541,
+        "completion_tokens": 373,
+        "completion_time": 0.776284528,
+        "total_tokens": 2583,
+        "total_time": 0.879924069,
+        "completion_tokens_details": {
+          "reasoning_tokens": 290
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286271757,
+    "prompt_tokens": 2210,
+    "prompt_time": 0.103639541,
+    "completion_tokens": 373,
+    "completion_time": 0.776284528,
+    "total_tokens": 2583,
+    "total_time": 0.879924069,
+    "completion_tokens_details": {
+      "reasoning_tokens": 290
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:06:05.531Z"
+}

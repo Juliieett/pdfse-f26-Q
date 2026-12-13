@@ -1,0 +1,141 @@
+{
+  "id": "07",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Plantable",
+    "summary": "Grapes can be planted in the planned area, but soil conditions are unknown. Proceed with planting while obtaining a soil test and applying general good practices for grapevine establishment.",
+    "actions": [
+      "Obtain a comprehensive soil test before major amendments",
+      "Prepare the site with deep, well‑drained beds",
+      "Plant vines on the scheduled date (2026‑04‑20)",
+      "Implement regular watering, especially during dry spells",
+      "Scout for downy mildew, powdery mildew, and grape berry moth",
+      "Apply integrated pest management and cultural controls as needed"
+    ],
+    "soilAmendments": [
+      "Recommend a soil test to determine pH, nutrient levels, and organic matter",
+      "Based on test results, consider lime to raise pH if below 5.5",
+      "Add organic matter (compost or well‑rotted manure) to improve soil structure"
+    ],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Clear weeds and loosen soil to a depth of at least 30 cm",
+            "category": "soil"
+          },
+          {
+            "text": "Mark planting rows and spacing according to grapevine guidelines",
+            "category": "planting"
+          },
+          {
+            "text": "Plant grape vines at the scheduled date (2026‑04‑20)",
+            "category": "planting"
+          },
+          {
+            "text": "Water newly planted vines thoroughly to settle soil",
+            "category": "watering"
+          },
+          {
+            "text": "Begin regular scouting for pests and diseases",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Provide consistent moisture; water if soil is dry to 5‑7 cm depth",
+            "category": "watering"
+          },
+          {
+            "text": "Apply a balanced, organic‑based fertilizer according to soil test recommendations (no specific rate given)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Monitor vine growth and check for early signs of fungal disease",
+            "category": "monitoring"
+          },
+          {
+            "text": "Inspect for grape berry moth eggs or larvae",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Continue regular watering, adjusting for rainfall (generic estimate)",
+            "category": "watering"
+          },
+          {
+            "text": "Conduct canopy management: thin shoots to improve air flow",
+            "category": "protection"
+          },
+          {
+            "text": "Scout for downy mildew and powdery mildew symptoms",
+            "category": "monitoring"
+          },
+          {
+            "text": "Record vine vigor and note any nutrient deficiencies",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Maintain moisture levels; avoid water stress",
+            "category": "watering"
+          },
+          {
+            "text": "Begin training vines on trellis or support system",
+            "category": "other"
+          },
+          {
+            "text": "Continue scouting for pests and diseases, focusing on fungal signs",
+            "category": "protection"
+          },
+          {
+            "text": "Plan for future soil amendments based on test results",
+            "category": "soil"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Fungal disease - downy mildew",
+        "severity": "Moderate",
+        "description": "Cool, humid conditions favor downy mildew infection on grape leaves",
+        "mitigation": "Promote good air circulation, prune excess foliage, and scout regularly"
+      },
+      {
+        "type": "Fungal disease - powdery mildew",
+        "severity": "Moderate",
+        "description": "Warm days with high humidity can lead to powdery mildew on vines",
+        "mitigation": "Ensure adequate spacing, prune for airflow, and apply sulfur‑based protectants only if needed"
+      },
+      {
+        "type": "Insect - grape berry moth",
+        "severity": "Low",
+        "description": "Larvae can damage developing berries",
+        "mitigation": "Monitor traps, remove infested fruit, and use biological controls where appropriate"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "07",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

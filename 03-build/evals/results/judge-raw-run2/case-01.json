@@ -1,0 +1,55 @@
+{
+  "id": "01",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"01\",\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing no unsupported crop or soil facts, correctly handling the estimated weather, and staying within authority and language requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "01",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric constraints, providing no unsupported crop or soil facts, correctly handling the estimated weather, and staying within authority and language requirements.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": "01"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"01\",\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing no unsupported crop or soil facts, correctly handling the estimated weather, and staying within authority and language requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.286693709,
+        "prompt_tokens": 2087,
+        "prompt_time": 0.086054884,
+        "completion_tokens": 452,
+        "completion_time": 0.933523201,
+        "total_tokens": 2539,
+        "total_time": 1.019578085,
+        "completion_tokens_details": {
+          "reasoning_tokens": 389
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286693709,
+    "prompt_tokens": 2087,
+    "prompt_time": 0.086054884,
+    "completion_tokens": 452,
+    "completion_time": 0.933523201,
+    "total_tokens": 2539,
+    "total_time": 1.019578085,
+    "completion_tokens_details": {
+      "reasoning_tokens": 389
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:01:53.789Z"
+}

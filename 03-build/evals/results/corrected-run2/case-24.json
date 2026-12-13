@@ -1,0 +1,121 @@
+{
+  "id": "24",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Cucumber seedlings are 10 days old and have been direct‑seeded on 2026‑04‑10. Soil data are unavailable, so monitor soil moisture and pH (optimal 6‑7) as the crop develops. The generic weather estimate shows moderate temperatures (15‑28 °C) and adequate humidity, which support growth but also favor aphids and powdery mildew. Continue basic cultural practices, scout for pests, and consider soil testing soon.",
+    "actions": [
+      "Monitor soil moisture regularly",
+      "Check seedlings for aphid activity and early signs of powdery mildew",
+      "Plan a soil test to confirm pH and nutrient status",
+      "Maintain weed control and mulch to conserve moisture"
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Water seedlings to keep soil consistently moist but not waterlogged",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for aphids and early fungal symptoms daily",
+            "category": "protection"
+          },
+          {
+            "text": "Monitor soil temperature and moisture levels",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Continue regular watering, adjusting for rainfall",
+            "category": "watering"
+          },
+          {
+            "text": "Apply a balanced organic fertilizer if soil test later shows deficiencies (no specific rate)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Scout for aphids and powdery mildew; use reflective mulch or beneficial insects as preventive measures",
+            "category": "protection"
+          },
+          {
+            "text": "Monitor plant vigor and leaf development",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": "3",
+        "tasks": [
+          {
+            "text": "Maintain consistent moisture; avoid over‑watering",
+            "category": "watering"
+          },
+          {
+            "text": "Continue scouting for aphids and fungal signs; remove any infested leaves promptly",
+            "category": "protection"
+          },
+          {
+            "text": "Check for nutrient deficiencies; consider organic amendment if needed after soil test",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Monitor fruit set and growth",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": "4",
+        "tasks": [
+          {
+            "text": "Begin gentle harvesting of mature cucumbers as they reach desired size",
+            "category": "harvest"
+          },
+          {
+            "text": "Continue watering to support fruit development",
+            "category": "watering"
+          },
+          {
+            "text": "Maintain pest scouting; remove any new aphid colonies",
+            "category": "protection"
+          },
+          {
+            "text": "Record yields and any pest/disease observations for future planning",
+            "category": "monitoring"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Aphids",
+        "severity": "Moderate",
+        "description": "Aphids thrive in 18‑27 °C temperatures and can stunt cucumber growth",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, and scout daily to remove colonies early"
+      },
+      {
+        "type": "Powdery mildew",
+        "severity": "Low",
+        "description": "Fungal disease favored by moderate humidity and warm temperatures",
+        "mitigation": "Provide good air circulation, avoid overhead watering, and remove infected foliage promptly"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "24",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

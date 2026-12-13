@@ -1,0 +1,137 @@
+{
+  "id": "23",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": false,
+  "changed": false,
+  "reason": "soil report text is present, so the backend leaves soilReportSummary as the model returned it",
+  "rawSoilReportSummary": {
+    "pH": 6.2,
+    "EC": null,
+    "OM_percent": null,
+    "N_ppm": null,
+    "P_ppm": null,
+    "K_ppm": null,
+    "CEC": null,
+    "Fe_ppm": null,
+    "Zn_ppm": null,
+    "Mn_ppm": null,
+    "Cu_ppm": null,
+    "B_ppm": null,
+    "notes": "Synthetic test report"
+  },
+  "corrected": {
+    "verdict": "Plantable",
+    "summary": "Tomato can be planted on 2026-05-12 in the provided area. Soil pH is 6.2, within the optimal range for tomatoes. No major soil deficiencies are reported. Follow standard cultural practices and monitor for common pests and diseases.",
+    "actions": [
+      "Prepare the bed with a fine tilth and incorporate organic matter if available.",
+      "Mark rows or spacing for direct seeding according to tomato spacing guidelines.",
+      "Plan for regular irrigation and mulching to conserve moisture.",
+      "Set up scouting routines for late blight and aphids starting early growth."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare seedbed, ensure fine tilth and good drainage",
+            "category": "soil"
+          },
+          {
+            "text": "Direct seed tomatoes on 2026-05-12 at recommended spacing",
+            "category": "planting"
+          },
+          {
+            "text": "Apply a starter mulch to conserve moisture",
+            "category": "other"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Begin regular watering to keep soil consistently moist",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor seed emergence and thin if necessary",
+            "category": "monitoring"
+          },
+          {
+            "text": "Scout for early signs of aphids and whitefly",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Continue consistent irrigation, adjust based on rainfall",
+            "category": "watering"
+          },
+          {
+            "text": "Apply balanced fertilization as per soil test (no rate specified)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Scout for late blight symptoms, ensure good air flow",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Maintain mulch, weed control, and soil moisture",
+            "category": "other"
+          },
+          {
+            "text": "Intensify scouting for aphids and whitefly, encourage beneficial insects",
+            "category": "protection"
+          },
+          {
+            "text": "Begin training or staking as plants develop",
+            "category": "other"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Late Blight",
+        "severity": "Moderate",
+        "description": "Favors temperatures 15-25°C and humidity >70% in spring; can cause leaf spots and fruit rot.",
+        "mitigation": "Remove infected debris, avoid overhead watering, ensure proper plant spacing for air circulation."
+      },
+      {
+        "type": "Aphids",
+        "severity": "Moderate",
+        "description": "Thrives in 18-27°C; can cause leaf curling and honeydew buildup.",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, keep weeds controlled."
+      }
+    ],
+    "soilReportSummary": {
+      "pH": 6.2,
+      "EC": null,
+      "OM_percent": null,
+      "N_ppm": null,
+      "P_ppm": null,
+      "K_ppm": null,
+      "CEC": null,
+      "Fe_ppm": null,
+      "Zn_ppm": null,
+      "Mn_ppm": null,
+      "Cu_ppm": null,
+      "B_ppm": null,
+      "notes": "Synthetic test report"
+    }
+  },
+  "soilCheckOnCorrected": {
+    "id": "23",
+    "rule": "pH-6.2-other-numeric-null",
+    "status": "pass"
+  }
+}

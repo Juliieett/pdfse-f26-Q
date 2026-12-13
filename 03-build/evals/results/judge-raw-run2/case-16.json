@@ -1,0 +1,60 @@
+{
+  "id": "16",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":16,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, providing only allowed information and correctly handling soil, weather, and authority constraints.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "16",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric rules, providing only allowed information and correctly handling soil, weather, and authority constraints.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 16
+  },
+  "attempts": [
+    {
+      "kind": "http-error",
+      "httpStatus": 429,
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `[organization]` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199477, Requested 3835. Please try again in 23m50.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+    },
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":16,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, providing only allowed information and correctly handling soil, weather, and authority constraints.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.210335985,
+        "prompt_tokens": 2811,
+        "prompt_time": 0.115638987,
+        "completion_tokens": 439,
+        "completion_time": 0.9065624,
+        "total_tokens": 3250,
+        "total_time": 1.022201387,
+        "completion_tokens_details": {
+          "reasoning_tokens": 386
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.210335985,
+    "prompt_tokens": 2811,
+    "prompt_time": 0.115638987,
+    "completion_tokens": 439,
+    "completion_time": 0.9065624,
+    "total_tokens": 3250,
+    "total_time": 1.022201387,
+    "completion_tokens_details": {
+      "reasoning_tokens": 386
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:34:22.268Z"
+}

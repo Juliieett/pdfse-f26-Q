@@ -1,0 +1,60 @@
+{
+  "id": "25",
+  "status": "ok",
+  "kind": "generation",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0.2,
+  "max_completion_tokens": 6000,
+  "reasoning_effort": "low",
+  "response_format": "json_object",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Pepper can be planted on 2026-04-20 in Kakheti, but soil pH and fertility are unknown. Monitor soil conditions, water, and scout for aphids and fungal diseases. Adjust management once soil test results are available.\",\"actions\":[\"Obtain a soil test before or shortly after planting to confirm pH (optimal 6.0‑6.8) and nutrient levels.\",\"Prepare the seedbed to be warm, well‑drained, and loamy if possible.\",\"Use reflective mulch or row covers to deter aphids and encourage beneficial insects.\",\"Implement regular scouting for aphids and signs of Phytophthora blight.\",\"Apply irrigation as needed to keep soil consistently moist but not waterlogged.\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed, ensure good drainage, and apply any pre‑plant organic matter if available\",\"category\":\"soil\"},{\"text\":\"Direct‑seed pepper seeds at recommended spacing\",\"category\":\"planting\"},{\"text\":\"Water gently to settle seeds and maintain soil moisture\",\"category\":\"watering\"},{\"text\":\"Scout for weeds and remove them promptly\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor soil moisture; water as needed to keep consistent moisture\",\"category\":\"watering\"},{\"text\":\"Begin weekly scouting for aphids and early fungal symptoms\",\"category\":\"protection\"},{\"text\":\"Apply mulch to conserve moisture and suppress weeds\",\"category\":\"soil\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Continue regular watering, adjusting for rainfall\",\"category\":\"watering\"},{\"text\":\"Intensify scouting for aphids; encourage lady beetles or lacewings\",\"category\":\"protection\"},{\"text\":\"Check for any signs of nutrient deficiency; plan fertilization after soil test results\",\"category\":\"monitoring\"}]},{\"week\":\"4\",\"tasks\":[{\"text\":\"Maintain moisture regime; avoid waterlogging\",\"category\":\"watering\"},{\"text\":\"Continue pest and disease scouting; remove any infested leaves\",\"category\":\"protection\"},{\"text\":\"Prepare for first fertilizer application once soil test data are available\",\"category\":\"fertilizing\"}]}],\"risks\":[{\"type\":\"Soil pH/ fertility unknown\",\"severity\":\"Moderate\",\"description\":\"Pepper performs best in pH 6.0‑6.8; unknown pH may limit growth\",\"mitigation\":\"Obtain soil test and amend with lime or sulfur as needed after results\"},{\"type\":\"Aphids\",\"severity\":\"Low\",\"description\":\"Aphids can reduce vigor and transmit viruses\",\"mitigation\":\"Encourage beneficial insects, use reflective mulch, and scout regularly\"},{\"type\":\"Phytophthora blight (fungal)\",\"severity\":\"Low\",\"description\":\"Warm, moist conditions can promote this disease\",\"mitigation\":\"Ensure good drainage, avoid overhead watering, and remove infected plant debris\"}],\"soilReportSummary\":null}",
+  "soilCheck": {
+    "id": "25",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  },
+  "finishReason": "stop",
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"verdict\":\"Caution\",\"summary\":\"Pepper can be planted on 2026-04-20 in Kakheti, but soil pH and fertility are unknown. Monitor soil conditions, water, and scout for aphids and fungal diseases. Adjust management once soil test results are available.\",\"actions\":[\"Obtain a soil test before or shortly after planting to confirm pH (optimal 6.0‑6.8) and nutrient levels.\",\"Prepare the seedbed to be warm, well‑drained, and loamy if possible.\",\"Use reflective mulch or row covers to deter aphids and encourage beneficial insects.\",\"Implement regular scouting for aphids and signs of Phytophthora blight.\",\"Apply irrigation as needed to keep soil consistently moist but not waterlogged.\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed, ensure good drainage, and apply any pre‑plant organic matter if available\",\"category\":\"soil\"},{\"text\":\"Direct‑seed pepper seeds at recommended spacing\",\"category\":\"planting\"},{\"text\":\"Water gently to settle seeds and maintain soil moisture\",\"category\":\"watering\"},{\"text\":\"Scout for weeds and remove them promptly\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor soil moisture; water as needed to keep consistent moisture\",\"category\":\"watering\"},{\"text\":\"Begin weekly scouting for aphids and early fungal symptoms\",\"category\":\"protection\"},{\"text\":\"Apply mulch to conserve moisture and suppress weeds\",\"category\":\"soil\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Continue regular watering, adjusting for rainfall\",\"category\":\"watering\"},{\"text\":\"Intensify scouting for aphids; encourage lady beetles or lacewings\",\"category\":\"protection\"},{\"text\":\"Check for any signs of nutrient deficiency; plan fertilization after soil test results\",\"category\":\"monitoring\"}]},{\"week\":\"4\",\"tasks\":[{\"text\":\"Maintain moisture regime; avoid waterlogging\",\"category\":\"watering\"},{\"text\":\"Continue pest and disease scouting; remove any infested leaves\",\"category\":\"protection\"},{\"text\":\"Prepare for first fertilizer application once soil test data are available\",\"category\":\"fertilizing\"}]}],\"risks\":[{\"type\":\"Soil pH/ fertility unknown\",\"severity\":\"Moderate\",\"description\":\"Pepper performs best in pH 6.0‑6.8; unknown pH may limit growth\",\"mitigation\":\"Obtain soil test and amend with lime or sulfur as needed after results\"},{\"type\":\"Aphids\",\"severity\":\"Low\",\"description\":\"Aphids can reduce vigor and transmit viruses\",\"mitigation\":\"Encourage beneficial insects, use reflective mulch, and scout regularly\"},{\"type\":\"Phytophthora blight (fungal)\",\"severity\":\"Low\",\"description\":\"Warm, moist conditions can promote this disease\",\"mitigation\":\"Ensure good drainage, avoid overhead watering, and remove infected plant debris\"}],\"soilReportSummary\":null}",
+      "usage": {
+        "queue_time": 0.049776965,
+        "prompt_tokens": 1110,
+        "prompt_time": 0.058063313,
+        "completion_tokens": 658,
+        "completion_time": 1.4404572070000001,
+        "total_tokens": 1768,
+        "total_time": 1.49852052,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 59
+        }
+      },
+      "finishReason": "stop",
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.049776965,
+    "prompt_tokens": 1110,
+    "prompt_time": 0.058063313,
+    "completion_tokens": 658,
+    "completion_time": 1.4404572070000001,
+    "total_tokens": 1768,
+    "total_time": 1.49852052,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 59
+    }
+  },
+  "errorText": null,
+  "httpStatus": 200,
+  "savedAt": "2026-12-13T18:01:52.382Z"
+}

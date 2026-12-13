@@ -1,0 +1,129 @@
+{
+  "id": "13",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": false,
+  "changed": false,
+  "reason": "soil report text is present, so the backend leaves soilReportSummary as the model returned it",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Pepper is planned for direct seeding on 2026-05-05 in Georgia. Soil data is unavailable, so pH and fertility need verification before planting. The generic weather estimate shows moderate temperatures (15‑28 °C) and adequate moisture, suitable for pepper establishment. Monitor for fungal diseases and aphids, especially in warm, humid conditions.",
+    "actions": [
+      "Verify soil pH and nutrient levels before planting; adjust with lime or sulfur if needed to reach the optimal 6.0‑6.8 range.",
+      "Prepare a well‑drained seedbed, incorporate organic matter if soil texture is heavy, and ensure good seed‑to‑soil contact.",
+      "Use certified pepper seed and follow recommended spacing for direct seeding.",
+      "Implement integrated pest management: encourage beneficial insects, use reflective mulch, and keep the area weed‑free to reduce aphid pressure.",
+      "Establish a regular watering schedule to keep soil consistently moist but not waterlogged during seed germination.",
+      "Scout regularly for signs of Phytophthora blight and aphids; apply cultural controls promptly."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Test soil pH and nutrient levels; amend to reach 6.0‑6.8 if necessary",
+            "category": "soil"
+          },
+          {
+            "text": "Prepare seedbed, incorporate organic matter if needed, and ensure good drainage",
+            "category": "soil"
+          },
+          {
+            "text": "Direct‑seed pepper seeds at recommended depth and spacing",
+            "category": "planting"
+          },
+          {
+            "text": "Water lightly to maintain moisture for germination",
+            "category": "watering"
+          },
+          {
+            "text": "Set up reflective mulch or row covers to deter aphids",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Monitor seed emergence; keep soil evenly moist",
+            "category": "monitoring"
+          },
+          {
+            "text": "Begin regular watering schedule as seedlings develop",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for aphids and early signs of fungal disease",
+            "category": "protection"
+          },
+          {
+            "text": "Apply light side‑dressing of organic matter if seedlings appear nutrient‑limited",
+            "category": "fertilizing"
+          }
+        ]
+      },
+      {
+        "week": "3",
+        "tasks": [
+          {
+            "text": "Continue consistent watering; avoid water splash on foliage",
+            "category": "watering"
+          },
+          {
+            "text": "Inspect plants for aphid colonies and fungal lesions; remove affected foliage if needed",
+            "category": "protection"
+          },
+          {
+            "text": "Monitor growth and consider supplemental organic mulch to retain moisture",
+            "category": "soil"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Maintain watering schedule; begin preparing for any future fertilizer applications based on soil test results",
+            "category": "watering"
+          },
+          {
+            "text": "Continue scouting for pests and diseases; implement biological controls as needed",
+            "category": "protection"
+          },
+          {
+            "text": "Evaluate plant vigor and plan for crop rotation after harvest",
+            "category": "other"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil pH uncertainty",
+        "severity": "High",
+        "description": "Pepper performs best at pH 6.0‑6.8; unknown pH may limit nutrient availability",
+        "mitigation": "Conduct a soil test before planting and amend with lime or sulfur to reach the optimal range"
+      },
+      {
+        "type": "Fungal disease (Phytophthora blight)",
+        "severity": "Moderate",
+        "description": "Warm, moist conditions can favor this disease",
+        "mitigation": "Ensure good drainage, avoid over‑watering, and use disease‑free seed"
+      },
+      {
+        "type": "Aphids",
+        "severity": "Moderate",
+        "description": "Aphids thrive in 18‑27 °C temperatures and can transmit viruses",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, and keep weeds controlled"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "13",
+    "rule": "every-numeric-soil-field-null",
+    "status": "pass"
+  }
+}

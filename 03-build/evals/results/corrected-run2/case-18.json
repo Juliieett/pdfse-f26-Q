@@ -1,0 +1,205 @@
+{
+  "id": "18",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "პომიდორის დასაწყისის დასტური დაგეგმილია 2026-05-09, თუმცა მიწის pH‑ის და nutrient‑ის მონაცემები უცნობია, ამიტომ საჭიროა მიწის შემოწმება დასაწყისში. generic estimate-ის მიხედვით, ამ პერიოდში ტემპერატურა 15‑28°C, სილამაზე 78%, წვიმა 45 მმ, რაც ხელს უწყობს ფუნგალური დაავადებების, მაგალითად Late Blight‑ის, განვითარებას. ასევე, 18‑27°C შუალედში, აჰიფის აქტივობა შეიძლება გაიზარდოს.",
+    "actions": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "მიწის pH‑ის შემოწმება და საჭირო შემთხვევაში ქიმიური ან ორგანული შეკეთება",
+            "category": "soil"
+          },
+          {
+            "text": "პომიდორების დესამა ან ბეჭდვა, 30‑45 სმ მანძილზე",
+            "category": "planting"
+          },
+          {
+            "text": "წყლის მიწოდება, avoiding over‑watering, especially in evenings",
+            "category": "watering"
+          },
+          {
+            "text": "პომიდორების ადგილობრივი შემოწმება ფუნგალური დაავადებების ნიშნებზე",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "მიწის სენქტურება, mulch‑ის დასმა, რათა მიწის ცხელობა შენარჩუნდეს",
+            "category": "soil"
+          },
+          {
+            "text": "ნაწილობრივ წყლის მიწოდება, avoiding water splash on leaves",
+            "category": "watering"
+          },
+          {
+            "text": "ფუნგალური დაავადებების (Late Blight) შემოწმება, საჭირო შემთხვევაში პრევენციის ზომების მიღება",
+            "category": "protection"
+          },
+          {
+            "text": "ჰორნვორკის (aphids) შემოწმება, საჭირო შემთხვევაში ბენეფიციული ნათესვების პრომოცია",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "მიწის შემოწმება ნატურალურ ფერმენტაციაზე, mulch‑ის მდგომარეობის შეფასება",
+            "category": "soil"
+          },
+          {
+            "text": "ტენდენციის მიხედვით წყლის მიწოდება, avoiding water stress",
+            "category": "watering"
+          },
+          {
+            "text": "ფუნგალური დაავადებების შემოწმება, საჭირო შემთხვევაში ფუნგიციდის პრევენციის (non‑chemical) ზომები, მაგალითად ბიო‑კონტროლერი",
+            "category": "protection"
+          },
+          {
+            "text": "ჰორნვორკის (aphids) შემოწმება, საჭირო შემთხვევაში ქიმიური არომატიზაციის გარეშე, მაგალითად სეპარატორიული მეკვეთა",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "მიწის ფერმენტაციის გაუმჯობესება, საჭირო შემთხვევაში კომპოსტის დამატება",
+            "category": "soil"
+          },
+          {
+            "text": "ტენდენციის მიხედვით წყლის მიწოდება, avoiding over‑watering near fruit set",
+            "category": "watering"
+          },
+          {
+            "text": "ფუნგიკური დაავადებების (Late Blight) საბოლოო შემოწმება, საჭირო შემთხვევაში ბიო‑კონტროლერის გამოყენება",
+            "category": "protection"
+          },
+          {
+            "text": "პომიდორების ფლორისტიკური შემოწმება, მოსალოდნელი მოსაწყენი დრო",
+            "category": "monitoring"
+          }
+        ]
+      }
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "მიწის pH‑ის შემოწმება",
+            "category": "soil"
+          },
+          {
+            "text": "პომიდორების დესამა",
+            "category": "planting"
+          },
+          {
+            "text": "წყლის მიწოდება",
+            "category": "watering"
+          },
+          {
+            "text": "მოწინავე ფუნგალური დაავადებების შემოწმება",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "მიწის mulch‑ის დასმა",
+            "category": "soil"
+          },
+          {
+            "text": "წყლის მიწოდება, avoiding splash",
+            "category": "watering"
+          },
+          {
+            "text": "Late Blight-ის პრევენციის შემოწმება",
+            "category": "protection"
+          },
+          {
+            "text": "Aphids-ის შემოწმება",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "მიწის შემოწმება mulch‑ის მდგომარეობაზე",
+            "category": "soil"
+          },
+          {
+            "text": "წყლის მიწოდება",
+            "category": "watering"
+          },
+          {
+            "text": "ფუნგიკური პრევენციის ბიო‑მეთოდებით",
+            "category": "protection"
+          },
+          {
+            "text": "Aphids-ის შემოწმება",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "კომპოსტით მიწის გაუმჯობესება",
+            "category": "soil"
+          },
+          {
+            "text": "წყლის მიწოდება",
+            "category": "watering"
+          },
+          {
+            "text": "Late Blight-ის ბიო‑კონტროლერი გამოყენება",
+            "category": "protection"
+          },
+          {
+            "text": "ფლორისტიკური შემოწმება",
+            "category": "monitoring"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "fungal disease",
+        "severity": "High",
+        "description": "Late Blight thrives in 15‑25°C temperature and >70% humidity, which matches the generic estimate for this period.",
+        "mitigation": "Remove infected debris, avoid overhead watering, ensure good air circulation, use resistant varieties if available, and monitor regularly."
+      },
+      {
+        "type": "insect pest",
+        "severity": "Moderate",
+        "description": "Aphids are active in 18‑27°C temperatures during spring, matching the generic estimate.",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, and remove weeds that host aphids."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "18",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

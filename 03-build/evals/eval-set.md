@@ -11,7 +11,7 @@ Reference implementation: Nergi `crop-recommendation`, commit `76ebfe7`. `prompt
 - **Output:** JSON with `verdict` (`Plantable`, `Caution`, or `Not recommended`), `summary`, `actions`, `soilAmendments`, `calendar` (weeks 1 to 4), `risks`, and `soilReportSummary` or null. The function then adds `usedFields`, `planStartDate`, and `weatherIsEstimate`. The model does not choose that boolean.
 - **Approved by:** The grower, on Add Crop, by tapping Save. Until that tap, `user_crops` is not written. Start over discards the plan. The model cannot save the crop or schedule a spray.
 
-**The number from our readout that should move if it works:** Pending confirmation from Juli. `03-build/analytics/break-readout.md` is not in the team repo. No baseline is filled in here.
+**The number from our readout that should move if it works:** `recommendation_shown`, the north star event for a grower receiving a crop recommendation. The newer `origin/main` copy of `03-build/analytics/break-readout.md` records PostHog `recommendation_shown` as 7 on 2026-12-13, counted from the public dashboard trend with the team filter on. The same readout records 4 outside-person `recommendation_shown` events and 4 outside-person `crop_saved` events. It does not state a separate quality baseline for the recommendation text. No baseline is invented here.
 
 **Version zero lives at:** `03-build/evals/prompt-v0.md`.
 
@@ -140,6 +140,6 @@ These observations are formatting, and they do not fail an output by themselves:
 
 ## The DECISIONS.md line
 
-Not added to `DECISIONS.md`. Juli owns that file. The readout number is still pending.
+Not added to `DECISIONS.md`. Juli owns that file. The readout number used here is `recommendation_shown`, recorded in `03-build/analytics/break-readout.md`.
 
-`Wk8 · AI feature: crop-recommendation returns a suitability verdict and a four-week plan for a grower, to move [readout number pending from Juli]; the grower approves every output by tapping Save on Add Crop · evidence: 03-build/analytics/break-readout.md (file not in the repo yet), Nergi supabase/functions/crop-recommendation/index.ts at 76ebfe7 · owner: DJ`
+`Wk8 · AI feature: crop-recommendation returns a suitability verdict and a four-week plan for a grower, to move recommendation_shown; the grower approves every output by tapping Save on Add Crop · evidence: 03-build/analytics/break-readout.md, Nergi supabase/functions/crop-recommendation/index.ts at 76ebfe7 · owner: DJ`

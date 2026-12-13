@@ -1,0 +1,114 @@
+{
+  "id": "09",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Wheat can be planted on 2026-10-10 in Georgia, but soil conditions are unknown, so monitor soil fertility and pH before planting. Use the generic weather estimate for planning irrigation and pest scouting.",
+    "actions": [
+      "Check soil pH and nutrient levels before planting; consider a soil test if possible",
+      "Prepare seedbed with adequate drainage",
+      "Select certified wheat seed and follow recommended seeding rate",
+      "Implement integrated pest management (IPM) for rust, smut, and wheat midge",
+      "Monitor moisture and adjust irrigation based on generic weather estimate"
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Perform a soil test to determine pH and nutrient status",
+            "category": "soil"
+          },
+          {
+            "text": "Prepare seedbed and ensure good drainage",
+            "category": "soil"
+          },
+          {
+            "text": "Direct seed wheat at recommended depth",
+            "category": "planting"
+          },
+          {
+            "text": "Apply pre‑emergence mulch or cover if needed for moisture retention",
+            "category": "other"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Monitor soil moisture; irrigate if soil is dry, using generic weather estimate",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for early signs of fungal diseases (rust, smut)",
+            "category": "protection"
+          },
+          {
+            "text": "Scout for wheat midge activity",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Continue moisture monitoring and irrigation as needed",
+            "category": "watering"
+          },
+          {
+            "text": "Apply foliar fungicide only if disease thresholds are reached, following local label and professional advice",
+            "category": "protection"
+          },
+          {
+            "text": "Implement cultural controls for wheat midge (e.g., remove weeds)",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Assess plant vigor and continue regular irrigation",
+            "category": "watering"
+          },
+          {
+            "text": "Conduct final pest and disease scouting before heading stage",
+            "category": "monitoring"
+          },
+          {
+            "text": "Prepare for harvest planning in upcoming weeks",
+            "category": "other"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "fungal",
+        "severity": "Moderate",
+        "description": "Rust and smut can affect wheat during the growing season",
+        "mitigation": "Scout regularly, use resistant varieties if available, and apply fungicides only when thresholds are met per local recommendations"
+      },
+      {
+        "type": "insect",
+        "severity": "Low",
+        "description": "Wheat midge may cause damage to heads",
+        "mitigation": "Monitor adult activity, use cultural controls, and consider timely insecticide applications only after professional consultation"
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "09",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

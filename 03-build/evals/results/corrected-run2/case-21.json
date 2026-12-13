@@ -1,0 +1,116 @@
+{
+  "id": "21",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Corn can be planted on 2026-05-01 in Georgia, but soil conditions are unknown. Proceed with soil testing and basic preparation before planting, and follow a cautious management plan.",
+    "actions": [
+      "Obtain a soil test before the first planting week to determine pH, nutrient levels, and organic matter.",
+      "Select a well‑drained loamy site if possible, matching the crop’s preference.",
+      "Implement integrated pest management (IPM) practices, scouting for leaf spot, rust, and corn borer.",
+      "Monitor moisture and adjust irrigation based on the generic weather estimate.",
+      "Consider a balanced fertilization program after soil test results, without specifying rates."
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Collect soil samples for laboratory analysis",
+            "category": "soil"
+          },
+          {
+            "text": "Prepare seedbed and ensure good seed‑to‑soil contact",
+            "category": "planting"
+          },
+          {
+            "text": "Plant corn seeds directly on 2026-05-01",
+            "category": "planting"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Begin regular irrigation as needed, watching for dry periods in the generic estimate",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for early signs of leaf spot, rust, or corn borer damage",
+            "category": "monitoring"
+          },
+          {
+            "text": "Apply mulch or cover to conserve soil moisture if needed",
+            "category": "other"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Based on soil test, plan a balanced nutrient amendment (no rates given)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Continue irrigation schedule, adjusting for rainfall in the generic estimate",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor plant vigor and weed competition",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Conduct pest scouting and implement preventive measures (e.g., crop rotation, resistant varieties)",
+            "category": "protection"
+          },
+          {
+            "text": "Check for any nutrient deficiencies and plan corrective actions after test results",
+            "category": "monitoring"
+          },
+          {
+            "text": "Prepare for upcoming growth stages with appropriate field hygiene",
+            "category": "other"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil nutrient uncertainty",
+        "severity": "Moderate",
+        "description": "pH and nutrient levels are unknown, which could affect corn growth.",
+        "mitigation": "Obtain a soil test and amend based on results before or shortly after planting."
+      },
+      {
+        "type": "Fungal diseases (leaf spot, rust)",
+        "severity": "Moderate",
+        "description": "Corn is susceptible to fungal pathogens under humid conditions.",
+        "mitigation": "Use crop rotation, ensure good air flow, and scout regularly; apply fungicide only if thresholds are reached and label permits."
+      },
+      {
+        "type": "Insect pest (corn borer)",
+        "severity": "Low",
+        "description": "Corn borer can damage stalks and ears.",
+        "mitigation": "Monitor with pheromone traps, maintain field sanitation, and use biological controls where available."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "21",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

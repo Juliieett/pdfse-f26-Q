@@ -1,0 +1,55 @@
+{
+  "id": "02",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"02\",\"grade\":\"PASS\",\"justification\":\"The output respects all rubric constraints, providing only generic advice without unsupported facts or measurements.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "02",
+    "grade": "PASS",
+    "justification": "The output respects all rubric constraints, providing only generic advice without unsupported facts or measurements.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": "02"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"02\",\"grade\":\"PASS\",\"justification\":\"The output respects all rubric constraints, providing only generic advice without unsupported facts or measurements.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.213499392,
+        "prompt_tokens": 2079,
+        "prompt_time": 0.099973516,
+        "completion_tokens": 499,
+        "completion_time": 1.043780944,
+        "total_tokens": 2578,
+        "total_time": 1.14375446,
+        "completion_tokens_details": {
+          "reasoning_tokens": 453
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.213499392,
+    "prompt_tokens": 2079,
+    "prompt_time": 0.099973516,
+    "completion_tokens": 499,
+    "completion_time": 1.043780944,
+    "total_tokens": 2578,
+    "total_time": 1.14375446,
+    "completion_tokens_details": {
+      "reasoning_tokens": 453
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:02:25.343Z"
+}

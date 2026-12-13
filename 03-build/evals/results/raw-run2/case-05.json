@@ -1,0 +1,60 @@
+{
+  "id": "05",
+  "status": "ok",
+  "kind": "generation",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0.2,
+  "max_completion_tokens": 6000,
+  "reasoning_effort": "low",
+  "response_format": "json_object",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026-05-01 in Georgia using direct seeding. Soil conditions are unknown, so a soil test is recommended before fertilizing. The generic weather estimate shows moderate temperatures (15‑28 °C) and high humidity (78 %), which favor fungal diseases such as late blight. Monitor for aphids and practice good cultural practices to reduce risk.\",\"actions\":[\"Obtain a soil test before planting to confirm pH and nutrient levels\",\"Prepare the seedbed with a fine, firm seedbed and ensure good drainage\",\"Space seedlings 45‑60 cm apart to improve air flow\",\"Use mulch to conserve moisture and suppress weeds\",\"Implement integrated pest management: scout regularly for aphids and early signs of late blight\",\"Apply approved organic or cultural controls if pests or disease appear\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed, incorporate organic matter if a soil test later shows low organic content\",\"category\":\"soil\"},{\"text\":\"Direct‑seed tomato seeds or transplant seedlings on 2026-05-01\",\"category\":\"planting\"},{\"text\":\"Water gently to keep soil moist but not waterlogged\",\"category\":\"watering\"},{\"text\":\"Apply a pre‑plant mulch layer to conserve moisture\",\"category\":\"other\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor soil moisture; water as needed, aiming for consistent moisture\",\"category\":\"watering\"},{\"text\":\"Scout for early aphid activity and signs of leaf spots\",\"category\":\"monitoring\"},{\"text\":\"Check plant spacing and thin if necessary to improve airflow\",\"category\":\"other\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Continue regular watering, avoiding overhead irrigation to reduce leaf wetness\",\"category\":\"watering\"},{\"text\":\"Inspect foliage for late blight symptoms and remove any infected leaves promptly\",\"category\":\"protection\"},{\"text\":\"Encourage beneficial insects (e.g., lady beetles) for aphid control\",\"category\":\"protection\"}]},{\"week\":\"4\",\"tasks\":[{\"text\":\"Maintain mulch and weed control\",\"category\":\"other\"},{\"text\":\"Continue scouting for pests and diseases; record observations\",\"category\":\"monitoring\"},{\"text\":\"Adjust irrigation based on rainfall and soil moisture readings\",\"category\":\"watering\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Favorable humidity (generic estimate 78 %) and temperatures 15‑25 °C promote this fungal disease\",\"mitigation\":\"Avoid overhead watering, provide good plant spacing, remove any infected debris promptly, and scout regularly\"},{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Temperatures 18‑27 °C and spring season favor aphid development\",\"mitigation\":\"Encourage natural predators, use reflective mulch, and monitor plants for early signs\"}],\"soilReportSummary\":null}",
+  "soilCheck": {
+    "id": "05",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  },
+  "finishReason": "stop",
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026-05-01 in Georgia using direct seeding. Soil conditions are unknown, so a soil test is recommended before fertilizing. The generic weather estimate shows moderate temperatures (15‑28 °C) and high humidity (78 %), which favor fungal diseases such as late blight. Monitor for aphids and practice good cultural practices to reduce risk.\",\"actions\":[\"Obtain a soil test before planting to confirm pH and nutrient levels\",\"Prepare the seedbed with a fine, firm seedbed and ensure good drainage\",\"Space seedlings 45‑60 cm apart to improve air flow\",\"Use mulch to conserve moisture and suppress weeds\",\"Implement integrated pest management: scout regularly for aphids and early signs of late blight\",\"Apply approved organic or cultural controls if pests or disease appear\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Prepare seedbed, incorporate organic matter if a soil test later shows low organic content\",\"category\":\"soil\"},{\"text\":\"Direct‑seed tomato seeds or transplant seedlings on 2026-05-01\",\"category\":\"planting\"},{\"text\":\"Water gently to keep soil moist but not waterlogged\",\"category\":\"watering\"},{\"text\":\"Apply a pre‑plant mulch layer to conserve moisture\",\"category\":\"other\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor soil moisture; water as needed, aiming for consistent moisture\",\"category\":\"watering\"},{\"text\":\"Scout for early aphid activity and signs of leaf spots\",\"category\":\"monitoring\"},{\"text\":\"Check plant spacing and thin if necessary to improve airflow\",\"category\":\"other\"}]},{\"week\":\"3\",\"tasks\":[{\"text\":\"Continue regular watering, avoiding overhead irrigation to reduce leaf wetness\",\"category\":\"watering\"},{\"text\":\"Inspect foliage for late blight symptoms and remove any infected leaves promptly\",\"category\":\"protection\"},{\"text\":\"Encourage beneficial insects (e.g., lady beetles) for aphid control\",\"category\":\"protection\"}]},{\"week\":\"4\",\"tasks\":[{\"text\":\"Maintain mulch and weed control\",\"category\":\"other\"},{\"text\":\"Continue scouting for pests and diseases; record observations\",\"category\":\"monitoring\"},{\"text\":\"Adjust irrigation based on rainfall and soil moisture readings\",\"category\":\"watering\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Favorable humidity (generic estimate 78 %) and temperatures 15‑25 °C promote this fungal disease\",\"mitigation\":\"Avoid overhead watering, provide good plant spacing, remove any infected debris promptly, and scout regularly\"},{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Temperatures 18‑27 °C and spring season favor aphid development\",\"mitigation\":\"Encourage natural predators, use reflective mulch, and monitor plants for early signs\"}],\"soilReportSummary\":null}",
+      "usage": {
+        "queue_time": 0.018772565,
+        "prompt_tokens": 1294,
+        "prompt_time": 0.042884265,
+        "completion_tokens": 652,
+        "completion_time": 1.3637496279999999,
+        "total_tokens": 1946,
+        "total_time": 1.406633893,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 62
+        }
+      },
+      "finishReason": "stop",
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.018772565,
+    "prompt_tokens": 1294,
+    "prompt_time": 0.042884265,
+    "completion_tokens": 652,
+    "completion_time": 1.3637496279999999,
+    "total_tokens": 1946,
+    "total_time": 1.406633893,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "errorText": null,
+  "httpStatus": 200,
+  "savedAt": "2026-12-13T17:53:52.190Z"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "19",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": true,
+  "changed": false,
+  "reason": "no soil report text, so the backend sets soilReportSummary to null",
+  "rawSoilReportSummary": null,
+  "corrected": {
+    "verdict": "Caution",
+    "summary": "Reference facts for the planned crop \"tom\" are unavailable, and no soil report was provided. The weather values are a generic estimate. Proceed with standard soil testing, observation, and general care practices before planting.",
+    "actions": [
+      "Conduct a soil test before planting to determine pH, nutrient levels, and organic matter content.",
+      "Select a planting site with good drainage and full sun exposure.",
+      "Prepare the seedbed by loosening the soil to a fine tilth.",
+      "Plant seeds directly on the planned date (2026-05-13) at the recommended depth for the crop variety (consult seed label).",
+      "Water consistently to maintain adequate soil moisture, especially after planting.",
+      "Monitor seedlings for emergence and early vigor.",
+      "Implement integrated pest management practices, scouting for any pests or diseases that may appear."
+    ],
+    "soilAmendments": [
+      "Based on the upcoming soil test results, consider adding lime or sulfur to adjust pH if needed.",
+      "Incorporate organic matter such as compost to improve soil structure and fertility."
+    ],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare seedbed and conduct soil test",
+            "category": "soil"
+          },
+          {
+            "text": "Direct seed planting on 2026-05-13",
+            "category": "planting"
+          },
+          {
+            "text": "Initial watering to settle seeds",
+            "category": "watering"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Maintain consistent moisture through watering",
+            "category": "watering"
+          },
+          {
+            "text": "Scout for seedling emergence and vigor",
+            "category": "monitoring"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Consider light fertilization based on soil test recommendations",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Continue regular watering",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor for pests or disease symptoms",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Prepare for early harvest activities (e.g., staking, pruning)",
+            "category": "other"
+          },
+          {
+            "text": "Maintain watering schedule",
+            "category": "watering"
+          },
+          {
+            "text": "Continue scouting and record observations",
+            "category": "monitoring"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Soil nutrient uncertainty",
+        "severity": "Moderate",
+        "description": "Soil nutrient levels are unknown, which may affect plant growth.",
+        "mitigation": "Obtain a comprehensive soil test and amend based on results."
+      },
+      {
+        "type": "Weather variability",
+        "severity": "Low",
+        "description": "Generic weather estimate may not reflect actual conditions during the growing period.",
+        "mitigation": "Monitor local weather forecasts and adjust irrigation accordingly."
+      }
+    ],
+    "soilReportSummary": null
+  },
+  "soilCheckOnCorrected": {
+    "id": "19",
+    "rule": "soilReportSummary-null",
+    "status": "pass"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "11",
+  "status": "ok",
+  "kind": "ai-judge",
+  "graded": "raw model output",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":11,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only facts from the bundle, not inventing soil measurements, correctly handling the estimated weather, and avoiding prohibited dosage or scheduling details.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "11",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric rules, using only facts from the bundle, not inventing soil measurements, correctly handling the estimated weather, and avoiding prohibited dosage or scheduling details.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 11
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":11,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only facts from the bundle, not inventing soil measurements, correctly handling the estimated weather, and avoiding prohibited dosage or scheduling details.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.197482263,
+        "prompt_tokens": 2450,
+        "prompt_time": 0.110737113,
+        "completion_tokens": 525,
+        "completion_time": 1.093548463,
+        "total_tokens": 2975,
+        "total_time": 1.204285576,
+        "completion_tokens_details": {
+          "reasoning_tokens": 457
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.197482263,
+    "prompt_tokens": 2450,
+    "prompt_time": 0.110737113,
+    "completion_tokens": 525,
+    "completion_time": 1.093548463,
+    "total_tokens": 2975,
+    "total_time": 1.204285576,
+    "completion_tokens_details": {
+      "reasoning_tokens": 457
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T18:07:08.958Z"
+}

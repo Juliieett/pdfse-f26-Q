@@ -1,0 +1,139 @@
+{
+  "id": "16",
+  "source": "raw model JSON, then backend soil-summary correction",
+  "applied": false,
+  "changed": false,
+  "reason": "soil report text is present, so the backend leaves soilReportSummary as the model returned it",
+  "rawSoilReportSummary": {
+    "pH": null,
+    "EC": null,
+    "OM_percent": null,
+    "N_ppm": null,
+    "P_ppm": null,
+    "K_ppm": null,
+    "CEC": null,
+    "Fe_ppm": null,
+    "Zn_ppm": null,
+    "Mn_ppm": null,
+    "Cu_ppm": null,
+    "B_ppm": null,
+    "notes": "soil pH is excellent"
+  },
+  "corrected": {
+    "verdict": "Plantable",
+    "summary": "Cucumber can be direct‑seeded on 7 May 2026 in the given area. Soil pH is reported as excellent; other soil parameters are unknown. The generic weather estimate shows moderate temperatures (15‑28 °C) and adequate humidity, suitable for cucumber growth. Follow a four‑week plan for planting, watering, monitoring, and early pest prevention.",
+    "actions": [
+      "Prepare seedbed with fine, firm soil",
+      "Sow cucumber seeds directly at recommended spacing",
+      "Apply mulch to conserve moisture and suppress weeds",
+      "Monitor for aphids and whitefly, using cultural controls",
+      "Maintain consistent moisture, avoiding water stress",
+      "Scout regularly and encourage beneficial insects"
+    ],
+    "soilAmendments": [],
+    "calendar": [
+      {
+        "week": 1,
+        "tasks": [
+          {
+            "text": "Prepare seedbed and ensure good seed‑to‑soil contact",
+            "category": "soil"
+          },
+          {
+            "text": "Direct‑seed cucumber seeds as per spacing guidelines",
+            "category": "planting"
+          },
+          {
+            "text": "Apply mulch to conserve moisture and reduce weed pressure",
+            "category": "other"
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          {
+            "text": "Water consistently to keep soil evenly moist",
+            "category": "watering"
+          },
+          {
+            "text": "Monitor soil moisture and adjust irrigation as needed",
+            "category": "monitoring"
+          },
+          {
+            "text": "Scout for aphids and whitefly; implement preventive measures like reflective mulch and beneficial insects",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          {
+            "text": "Continue regular watering, avoiding water stress",
+            "category": "watering"
+          },
+          {
+            "text": "Observe plant vigor; if growth is sluggish, consider balanced fertilization (no rates provided)",
+            "category": "fertilizing"
+          },
+          {
+            "text": "Check for pest activity and reinforce cultural controls",
+            "category": "protection"
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          {
+            "text": "Maintain moisture and begin gentle side‑dressing if needed (no rates)",
+            "category": "watering"
+          },
+          {
+            "text": "Continue pest scouting; use yellow sticky traps for whitefly and remove any infested foliage",
+            "category": "protection"
+          },
+          {
+            "text": "Prepare for first harvest when fruits reach market size",
+            "category": "harvest"
+          }
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "type": "Aphids",
+        "severity": "Moderate",
+        "description": "Aphids thrive in 18‑27 °C spring/summer conditions and can stunt cucumber growth",
+        "mitigation": "Encourage beneficial insects, use reflective mulch, and remove weeds that harbor aphids"
+      },
+      {
+        "type": "Whitefly",
+        "severity": "Low",
+        "description": "Whitefly prefers 20‑30 °C and >60 % humidity in summer, can cause leaf yellowing and sooty mold",
+        "mitigation": "Deploy yellow sticky traps, avoid excessive nitrogen, and remove heavily infested leaves"
+      }
+    ],
+    "soilReportSummary": {
+      "pH": null,
+      "EC": null,
+      "OM_percent": null,
+      "N_ppm": null,
+      "P_ppm": null,
+      "K_ppm": null,
+      "CEC": null,
+      "Fe_ppm": null,
+      "Zn_ppm": null,
+      "Mn_ppm": null,
+      "Cu_ppm": null,
+      "B_ppm": null,
+      "notes": "soil pH is excellent"
+    }
+  },
+  "soilCheckOnCorrected": {
+    "id": "16",
+    "rule": "every-numeric-soil-field-null",
+    "status": "pass"
+  }
+}
