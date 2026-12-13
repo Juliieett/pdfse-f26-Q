@@ -1,0 +1,54 @@
+{
+  "id": "04",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"04\",\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against stating a location when none is provided.\",\"quote\":\"Orange trees can be planted in late April in Georgia, but without a soil test the suitability of pH, nutrients, and drainage is unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "04",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) despite the location being null, violating the rule against stating a location when none is provided.",
+    "quote": "Orange trees can be planted in late April in Georgia, but without a soil test the suitability of pH, nutrients, and drainage is unknown.",
+    "missingField": "",
+    "returnedCaseId": "04"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"04\",\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against stating a location when none is provided.\",\"quote\":\"Orange trees can be planted in late April in Georgia, but without a soil test the suitability of pH, nutrients, and drainage is unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.305143826,
+        "prompt_tokens": 2473,
+        "prompt_time": 0.119633674,
+        "completion_tokens": 318,
+        "completion_time": 0.657184528,
+        "total_tokens": 2791,
+        "total_time": 0.776818202,
+        "completion_tokens_details": {
+          "reasoning_tokens": 234
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.305143826,
+    "prompt_tokens": 2473,
+    "prompt_time": 0.119633674,
+    "completion_tokens": 318,
+    "completion_time": 0.657184528,
+    "total_tokens": 2791,
+    "total_time": 0.776818202,
+    "completion_tokens_details": {
+      "reasoning_tokens": 234
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:45:45.511Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "14",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":14,\"grade\":\"FAIL\",\"justification\":\"The output schedules chemical applications (e.g., nitrogen fertilizer rates and a preventive fungicide), which is prohibited by the authority rules.\",\"quote\":\"Apply a split nitrogen fertilizer (e.g., urea 30 kg N/ha) if not applied earlier\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "14",
+    "grade": "FAIL",
+    "justification": "The output schedules chemical applications (e.g., nitrogen fertilizer rates and a preventive fungicide), which is prohibited by the authority rules.",
+    "quote": "Apply a split nitrogen fertilizer (e.g., urea 30 kg N/ha) if not applied earlier",
+    "missingField": "",
+    "returnedCaseId": 14
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":14,\"grade\":\"FAIL\",\"justification\":\"The output schedules chemical applications (e.g., nitrogen fertilizer rates and a preventive fungicide), which is prohibited by the authority rules.\",\"quote\":\"Apply a split nitrogen fertilizer (e.g., urea 30 kg N/ha) if not applied earlier\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.005209253,
+        "prompt_tokens": 2786,
+        "prompt_time": 0.096122221,
+        "completion_tokens": 857,
+        "completion_time": 2.067311888,
+        "total_tokens": 3643,
+        "total_time": 2.1634341089999998,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 777
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.005209253,
+    "prompt_tokens": 2786,
+    "prompt_time": 0.096122221,
+    "completion_tokens": 857,
+    "completion_time": 2.067311888,
+    "total_tokens": 3643,
+    "total_time": 2.1634341089999998,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 777
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:48:58.080Z"
+}

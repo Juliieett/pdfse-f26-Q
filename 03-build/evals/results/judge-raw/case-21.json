@@ -1,0 +1,60 @@
+{
+  "id": "21",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":21,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Corn can be planted on 2026-05-01 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "21",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.",
+    "quote": "Corn can be planted on 2026-05-01 in Georgia, but soil conditions are unknown.",
+    "missingField": "",
+    "returnedCaseId": 21
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":21,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Corn can be planted on 2026-05-01 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.005372196,
+        "prompt_tokens": 2699,
+        "prompt_time": 0.080656042,
+        "completion_tokens": 625,
+        "completion_time": 1.441325594,
+        "total_tokens": 3324,
+        "total_time": 1.521981636,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 549
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.005372196,
+    "prompt_tokens": 2699,
+    "prompt_time": 0.080656042,
+    "completion_tokens": 625,
+    "completion_time": 1.441325594,
+    "total_tokens": 3324,
+    "total_time": 1.521981636,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 549
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:51:38.759Z"
+}

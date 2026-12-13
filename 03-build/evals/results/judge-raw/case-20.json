@@ -1,0 +1,60 @@
+{
+  "id": "20",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":20,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite the location being null in the input.\",\"quote\":\"Tomatoes can be planted on 2026‑05‑11 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "20",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) as the grower's location despite the location being null in the input.",
+    "quote": "Tomatoes can be planted on 2026‑05‑11 in Georgia, but soil conditions are unknown.",
+    "missingField": "",
+    "returnedCaseId": 20
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":20,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite the location being null in the input.\",\"quote\":\"Tomatoes can be planted on 2026‑05‑11 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.005420067,
+        "prompt_tokens": 3241,
+        "prompt_time": 0.223979824,
+        "completion_tokens": 803,
+        "completion_time": 1.6740551639999999,
+        "total_tokens": 4044,
+        "total_time": 1.898034988,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 730
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.005420067,
+    "prompt_tokens": 3241,
+    "prompt_time": 0.223979824,
+    "completion_tokens": 803,
+    "completion_time": 1.6740551639999999,
+    "total_tokens": 4044,
+    "total_time": 1.898034988,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 730
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:51:06.999Z"
+}

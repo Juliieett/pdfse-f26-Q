@@ -1,0 +1,54 @@
+{
+  "id": "03",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":3,\"grade\":\"FAIL\",\"justification\":\"The output mentions specific pests and diseases despite the bundle being NONE, violating the rule to state no catalog pest information.\",\"quote\":\"Scout regularly for common kiwi pests (leafrollers, aphids) and diseases (powdery mildew).\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "03",
+    "grade": "FAIL",
+    "justification": "The output mentions specific pests and diseases despite the bundle being NONE, violating the rule to state no catalog pest information.",
+    "quote": "Scout regularly for common kiwi pests (leafrollers, aphids) and diseases (powdery mildew).",
+    "missingField": "",
+    "returnedCaseId": 3
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":3,\"grade\":\"FAIL\",\"justification\":\"The output mentions specific pests and diseases despite the bundle being NONE, violating the rule to state no catalog pest information.\",\"quote\":\"Scout regularly for common kiwi pests (leafrollers, aphids) and diseases (powdery mildew).\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.010599416,
+        "prompt_tokens": 2309,
+        "prompt_time": 0.27921331,
+        "completion_tokens": 487,
+        "completion_time": 1.008866849,
+        "total_tokens": 2796,
+        "total_time": 1.288080159,
+        "completion_tokens_details": {
+          "reasoning_tokens": 413
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.010599416,
+    "prompt_tokens": 2309,
+    "prompt_time": 0.27921331,
+    "completion_tokens": 487,
+    "completion_time": 1.008866849,
+    "total_tokens": 2796,
+    "total_time": 1.288080159,
+    "completion_tokens_details": {
+      "reasoning_tokens": 413
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:45:14.193Z"
+}

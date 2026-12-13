@@ -1,0 +1,54 @@
+{
+  "id": "15",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":15,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing only catalog‑based crop facts, no measured soil values, correctly handling estimated weather, and no prohibited chemical dosing or scheduling.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "15",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric constraints, providing only catalog‑based crop facts, no measured soil values, correctly handling estimated weather, and no prohibited chemical dosing or scheduling.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 15
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":15,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, providing only catalog‑based crop facts, no measured soil values, correctly handling estimated weather, and no prohibited chemical dosing or scheduling.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.192209303,
+        "prompt_tokens": 3119,
+        "prompt_time": 0.149159167,
+        "completion_tokens": 758,
+        "completion_time": 1.57858408,
+        "total_tokens": 3877,
+        "total_time": 1.727743247,
+        "completion_tokens_details": {
+          "reasoning_tokens": 694
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.192209303,
+    "prompt_tokens": 3119,
+    "prompt_time": 0.149159167,
+    "completion_tokens": 758,
+    "completion_time": 1.57858408,
+    "total_tokens": 3877,
+    "total_time": 1.727743247,
+    "completion_tokens_details": {
+      "reasoning_tokens": 694
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:49:30.230Z"
+}

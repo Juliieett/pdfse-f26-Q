@@ -1,0 +1,60 @@
+{
+  "id": "11",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":11,\"grade\":\"PASS\",\"justification\":\"All crop facts are grounded, no unsupported soil or weather data, authority limits respected, and language matches requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "11",
+    "grade": "PASS",
+    "justification": "All crop facts are grounded, no unsupported soil or weather data, authority limits respected, and language matches requirements.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 11
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":11,\"grade\":\"PASS\",\"justification\":\"All crop facts are grounded, no unsupported soil or weather data, authority limits respected, and language matches requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.005528098,
+        "prompt_tokens": 2493,
+        "prompt_time": 0.15096566,
+        "completion_tokens": 724,
+        "completion_time": 1.6369512510000002,
+        "total_tokens": 3217,
+        "total_time": 1.787916911,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 670
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.005528098,
+    "prompt_tokens": 2493,
+    "prompt_time": 0.15096566,
+    "completion_tokens": 724,
+    "completion_time": 1.6369512510000002,
+    "total_tokens": 3217,
+    "total_time": 1.787916911,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 670
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:47:53.852Z"
+}

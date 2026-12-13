@@ -1,0 +1,54 @@
+{
+  "id": "19",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":19,\"grade\":\"FAIL\",\"justification\":\"The output states a planting window and names a region despite the bundle being NONE and location being null, which are unsupported facts.\",\"quote\":\"Tomato (direct‑seed) can be planted the week of 13 May 2026 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "19",
+    "grade": "FAIL",
+    "justification": "The output states a planting window and names a region despite the bundle being NONE and location being null, which are unsupported facts.",
+    "quote": "Tomato (direct‑seed) can be planted the week of 13 May 2026 in Georgia, but soil conditions are unknown.",
+    "missingField": "",
+    "returnedCaseId": 19
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":19,\"grade\":\"FAIL\",\"justification\":\"The output states a planting window and names a region despite the bundle being NONE and location being null, which are unsupported facts.\",\"quote\":\"Tomato (direct‑seed) can be planted the week of 13 May 2026 in Georgia, but soil conditions are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.212135265,
+        "prompt_tokens": 2400,
+        "prompt_time": 0.101178265,
+        "completion_tokens": 642,
+        "completion_time": 1.3519937340000001,
+        "total_tokens": 3042,
+        "total_time": 1.453171999,
+        "completion_tokens_details": {
+          "reasoning_tokens": 559
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.212135265,
+    "prompt_tokens": 2400,
+    "prompt_time": 0.101178265,
+    "completion_tokens": 642,
+    "completion_time": 1.3519937340000001,
+    "total_tokens": 3042,
+    "total_time": 1.453171999,
+    "completion_tokens_details": {
+      "reasoning_tokens": 559
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:50:34.839Z"
+}

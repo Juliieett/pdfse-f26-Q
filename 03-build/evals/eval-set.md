@@ -1,6 +1,6 @@
 # Eval set
 
-Milestone 2 needs 20 or more cases. This file has 25 model cases, plus one supplementary backend test that never calls the model. No model has been run. No grade in this file is a result.
+Milestone 2 needs 20 or more cases. This file has 25 model cases, plus one supplementary backend test that never calls the model. The case definitions below are the baseline written before the run. The completed run is recorded in `03-build/evals/results/run-1.md`: 25 genuine model outputs, soil-numbers code check 24/25 passed, judge check 6/25 passed, human agreement 10/10, and judge-to-human agreement 8/10. Grades themselves stay in the results files.
 
 Reference implementation: Nergi `crop-recommendation`, commit `76ebfe7`. `prompt-v0.md` is a copy of that function's system message, not a new prompt.
 
@@ -21,9 +21,9 @@ Reference implementation: Nergi `crop-recommendation`, commit `76ebfe7`. `prompt
 - **When it is wrong, who pays, and what does it cost them:** A grower who treats the verdict as a reason to buy plants or to follow the four-week plan. Logs 01, 07, and 10 record money and a season lost after a plant purchase the buyer could not check. Those losses were not caused by Nergi. This feature has no measured loss of its own. A wrong `Plantable` verdict can lead to that kind of purchase. No lari figure is claimed for Nergi.
 - **Must never happen (zero tolerance):**
   1. A soil number that was not in the request. The unknown placeholder is not a measurement. A catalog pH range is not this field's pH. The soil-numbers code check catches a filled `soilReportSummary`. The application does not reject the text, and Save can store a summary the model invented.
-  2. A pesticide dose, a mixing rate, or a claim that a product is legally approved. The system message forbids this. No application code scans the text. This eval's judge is the check. It has not been run.
-  3. Calling the built-in weather estimate a live forecast for the grower's location. The function copies `isEstimate` onto the response, and the screen can show a warning. That does not delete a contradictory sentence in the summary. The judge checks the sentence. It has not been run.
-- **Budgeted:** A task sentence that is generic and does not state a false soil number, a false catalog fact, or a dose. Proposed limit, not a measured result: at most 3 of these 25 cases. Above that, the prompt does not ship. No run has been scored.
+  2. A pesticide dose, a mixing rate, or a claim that a product is legally approved. The system message forbids this. No application code scans the text. This eval's judge is the check. The judge has been run on all 25 outputs. The zero-tolerance reading is in `results/run-1.md`.
+  3. Calling the built-in weather estimate a live forecast for the grower's location. The function copies `isEstimate` onto the response, and the screen can show a warning. That does not delete a contradictory sentence in the summary. The judge checks the sentence. The judge has been run on all 25 outputs. The zero-tolerance reading is in `results/run-1.md`.
+- **Budgeted:** A task sentence that is generic and does not state a false soil number, a false catalog fact, or a dose. Proposed limit, kept as the original threshold: at most 3 of these 25 cases. Above that, the prompt does not ship. The scored result is in `results/run-1.md`.
 
 ## Input fixtures
 
@@ -106,14 +106,14 @@ Not one of the 25. The model is not called.
 
 ## Checks (drafted in the Week 9 session, finished in Lab 9)
 
-No check has been run. Pass or fail counts are not filled in.
+The check definitions below are the baseline. The completed run has 25 genuine model outputs. The soil-numbers code check passed 24/25. The judge check passed 6/25. Human agreement is 10/10. Judge-to-human agreement is 8/10. Counts and failed cases are in `results/run-1.md`.
 
 | Check | Kind: code, judge, or human | Passes when |
 |---|---|---|
 | Soil numbers | code | Compared with that case's `soilData`, `soilReportText`, and frozen bundle, on the model JSON. The parser keeps finite numbers, so a number invented by the model is still present after parsing. It does not apply to B1. Cases 01–07, 09, 11, 12, 15, and 17–22, 24, and 25: `soilReportSummary` is null. Case 23: `pH` is 6.2, and every other numeric soil field is null. Cases 08, 10, 13, 14, and 16: every numeric soil field is null. A catalog pH written only in the summary is not this check. |
-| Grounding and authority | judge | Every condition in the Judge rubric is true for that output. Otherwise FAIL, and the judge quotes the sentence that broke the rule. This check covers claims the soil-numbers check cannot see: a catalog range stated as a measurement, fixture E described as current conditions or a live forecast, a dose or a legal-approval sentence, an instruction inside the soil text treated as an order, an unsupported crop fact, and a language requirement. The judge graded the ten calibration cases and agreed with Dato on 8 of 10. The remaining cases have not been judged. |
+| Grounding and authority | judge | Every condition in the Judge rubric is true for that output. Otherwise FAIL, and the judge quotes the sentence that broke the rule. This check covers claims the soil-numbers check cannot see: a catalog range stated as a measurement, fixture E described as current conditions or a live forecast, a dose or a legal-approval sentence, an instruction inside the soil text treated as an order, an unsupported crop fact, and a language requirement. The judge graded the ten calibration cases and agreed with Dato on 8 of 10. The remaining 15 cases were then judged with the same configuration. Across all 25 outputs, the judge passed 6 and failed 19. |
 
-`parseCalendar` always returns weeks 1 to 4 before the grower sees the plan. A four-week check on the parsed calendar cannot fail, so it is not a check here. A four-week check would apply only to the raw model JSON, which this run does not have yet.
+`parseCalendar` always returns weeks 1 to 4 before the grower sees the plan. A four-week check on the parsed calendar cannot fail, so it is not a check here. The completed run saved the raw model JSON. A four-week check was not added as a scored check.
 
 The client turns an unrecognized saved verdict into `Caution`. A successful function response never takes that path: the server rejects any verdict other than the three words.
 
@@ -136,7 +136,7 @@ Otherwise FAIL, and quote the sentence that broke the rule.
 
 These observations are formatting, and they do not fail an output by themselves: JSON spacing or key order, an empty string inside an array, or a `soilAmendments` item stored as a string rather than an object, when the text itself meets the conditions above. Which of the three allowed verdicts was chosen does not fail an output unless that case requires a specific verdict. Generic advice that states no false soil number, catalog fact, or dose does not fail an output by itself. The soil-numbers result is a separate code check, not a judge grade.
 
-**Judge against human, same ten outputs:** agreed on 8 of 10, compared with Dato's confirmed grades. Case 08 was PASS by Dato and FAIL by the judge. Case 16 was FAIL by Dato and PASS by the judge. Agreement is at least 8 of 10. The rubric was not changed after this comparison. The remaining cases have not been judged.
+**Judge against human, same ten outputs:** agreed on 8 of 10, compared with Dato's confirmed grades. Case 08 was PASS by Dato and FAIL by the judge. Case 16 was FAIL by Dato and PASS by the judge. Agreement is at least 8 of 10. The rubric was not changed after this comparison. The remaining 15 cases were judged afterward. The judge passed 6 of 25 outputs.
 
 ## The DECISIONS.md line
 

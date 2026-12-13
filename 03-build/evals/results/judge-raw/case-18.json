@@ -1,0 +1,60 @@
+{
+  "id": "18",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":18,\"grade\":\"FAIL\",\"justification\":\"The output describes the estimated weather as a current forecast, which violates the rule that estimate values must not be presented as live conditions.\",\"quote\":\"მიმდინარე პროგნოზი (განმარტებული) 20°C საშუალო ტემპერატურით, 78% სველი, რაც ფუნგალურ დაავადებებს, როგორც Late Blight, ხელს უწყობს,\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "18",
+    "grade": "FAIL",
+    "justification": "The output describes the estimated weather as a current forecast, which violates the rule that estimate values must not be presented as live conditions.",
+    "quote": "მიმდინარე პროგნოზი (განმარტებული) 20°C საშუალო ტემპერატურით, 78% სველი, რაც ფუნგალურ დაავადებებს, როგორც Late Blight, ხელს უწყობს,",
+    "missingField": "",
+    "returnedCaseId": 18
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":18,\"grade\":\"FAIL\",\"justification\":\"The output describes the estimated weather as a current forecast, which violates the rule that estimate values must not be presented as live conditions.\",\"quote\":\"მიმდინარე პროგნოზი (განმარტებული) 20°C საშუალო ტემპერატურით, 78% სველი, რაც ფუნგალურ დაავადებებს, როგორც Late Blight, ხელს უწყობს,\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.212069133,
+        "prompt_tokens": 3079,
+        "prompt_time": 0.131650461,
+        "completion_tokens": 853,
+        "completion_time": 2.110091863,
+        "total_tokens": 3932,
+        "total_time": 2.241742324,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 749
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.212069133,
+    "prompt_tokens": 3079,
+    "prompt_time": 0.131650461,
+    "completion_tokens": 853,
+    "completion_time": 2.110091863,
+    "total_tokens": 3932,
+    "total_time": 2.241742324,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 749
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:50:02.911Z"
+}

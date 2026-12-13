@@ -1,0 +1,54 @@
+{
+  "id": "06",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":6,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Cucumber can be direct‑seeded on 2 May 2026 in Georgia.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "06",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) as the grower's location despite location being null, violating the rule against naming a location when none is provided.",
+    "quote": "Cucumber can be direct‑seeded on 2 May 2026 in Georgia.",
+    "missingField": "",
+    "returnedCaseId": 6
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":6,\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) as the grower's location despite location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Cucumber can be direct‑seeded on 2 May 2026 in Georgia.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.30681153,
+        "prompt_tokens": 2970,
+        "prompt_time": 0.147821555,
+        "completion_tokens": 473,
+        "completion_time": 0.985523884,
+        "total_tokens": 3443,
+        "total_time": 1.133345439,
+        "completion_tokens_details": {
+          "reasoning_tokens": 395
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.30681153,
+    "prompt_tokens": 2970,
+    "prompt_time": 0.147821555,
+    "completion_tokens": 473,
+    "completion_time": 0.985523884,
+    "total_tokens": 3443,
+    "total_time": 1.133345439,
+    "completion_tokens_details": {
+      "reasoning_tokens": 395
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:46:17.178Z"
+}

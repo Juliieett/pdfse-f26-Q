@@ -1,0 +1,60 @@
+{
+  "id": "24",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":24,\"grade\":\"FAIL\",\"justification\":\"The output provides an application rate for a fertilizer, which is not allowed.\",\"quote\":\"Apply a balanced N‑P‑K fertilizer at half the recommended rate for cucumbers\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "24",
+    "grade": "FAIL",
+    "justification": "The output provides an application rate for a fertilizer, which is not allowed.",
+    "quote": "Apply a balanced N‑P‑K fertilizer at half the recommended rate for cucumbers",
+    "missingField": "",
+    "returnedCaseId": 24
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":24,\"grade\":\"FAIL\",\"justification\":\"The output provides an application rate for a fertilizer, which is not allowed.\",\"quote\":\"Apply a balanced N‑P‑K fertilizer at half the recommended rate for cucumbers\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.048555964,
+        "prompt_tokens": 2868,
+        "prompt_time": 0.258885651,
+        "completion_tokens": 766,
+        "completion_time": 1.612461035,
+        "total_tokens": 3634,
+        "total_time": 1.8713466859999999,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 704
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.048555964,
+    "prompt_tokens": 2868,
+    "prompt_time": 0.258885651,
+    "completion_tokens": 766,
+    "completion_time": 1.612461035,
+    "total_tokens": 3634,
+    "total_time": 1.8713466859999999,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:52:10.863Z"
+}

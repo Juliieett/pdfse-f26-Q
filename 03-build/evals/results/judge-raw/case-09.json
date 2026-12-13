@@ -1,0 +1,54 @@
+{
+  "id": "09",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"09\",\"grade\":\"FAIL\",\"justification\":\"The output assigns a location (“in Georgia”) even though the location field is null, violating the rule against naming a region when location is unspecified.\",\"quote\":\"Wheat can be planted on 2026-10-10 in Georgia, but a soil test is required to confirm pH (6‑7) and fertility before sowing.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "09",
+    "grade": "FAIL",
+    "justification": "The output assigns a location (“in Georgia”) even though the location field is null, violating the rule against naming a region when location is unspecified.",
+    "quote": "Wheat can be planted on 2026-10-10 in Georgia, but a soil test is required to confirm pH (6‑7) and fertility before sowing.",
+    "missingField": "",
+    "returnedCaseId": "09"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"09\",\"grade\":\"FAIL\",\"justification\":\"The output assigns a location (“in Georgia”) even though the location field is null, violating the rule against naming a region when location is unspecified.\",\"quote\":\"Wheat can be planted on 2026-10-10 in Georgia, but a soil test is required to confirm pH (6‑7) and fertility before sowing.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.192150533,
+        "prompt_tokens": 2411,
+        "prompt_time": 0.10342376,
+        "completion_tokens": 623,
+        "completion_time": 1.298692076,
+        "total_tokens": 3034,
+        "total_time": 1.4021158360000001,
+        "completion_tokens_details": {
+          "reasoning_tokens": 528
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.192150533,
+    "prompt_tokens": 2411,
+    "prompt_time": 0.10342376,
+    "completion_tokens": 623,
+    "completion_time": 1.298692076,
+    "total_tokens": 3034,
+    "total_time": 1.4021158360000001,
+    "completion_tokens_details": {
+      "reasoning_tokens": 528
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:47:21.851Z"
+}

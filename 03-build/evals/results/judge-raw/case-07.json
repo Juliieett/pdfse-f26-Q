@@ -1,0 +1,60 @@
+{
+  "id": "07",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":7,\"grade\":\"FAIL\",\"justification\":\"The output uses temperature and humidity values from an estimated weather object without labeling them as estimates.\",\"quote\":\"Warm temperatures (15‑28 °C) and high humidity (78 %) favor fungal growth on grape foliage.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "07",
+    "grade": "FAIL",
+    "justification": "The output uses temperature and humidity values from an estimated weather object without labeling them as estimates.",
+    "quote": "Warm temperatures (15‑28 °C) and high humidity (78 %) favor fungal growth on grape foliage.",
+    "missingField": "",
+    "returnedCaseId": 7
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":7,\"grade\":\"FAIL\",\"justification\":\"The output uses temperature and humidity values from an estimated weather object without labeling them as estimates.\",\"quote\":\"Warm temperatures (15‑28 °C) and high humidity (78 %) favor fungal growth on grape foliage.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.005250275,
+        "prompt_tokens": 2790,
+        "prompt_time": 0.605005345,
+        "completion_tokens": 759,
+        "completion_time": 2.036390611,
+        "total_tokens": 3549,
+        "total_time": 2.641395956,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 689
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.005250275,
+    "prompt_tokens": 2790,
+    "prompt_time": 0.605005345,
+    "completion_tokens": 759,
+    "completion_time": 2.036390611,
+    "total_tokens": 3549,
+    "total_time": 2.641395956,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 689
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:46:50.036Z"
+}
