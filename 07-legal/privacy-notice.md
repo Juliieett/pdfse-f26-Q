@@ -1,70 +1,43 @@
-# Privacy Notice
-*Last updated: December 13, 2026*
+# Privacy notice
+*Last updated: 2026-12-13*
 
 ## What we hold
 
 | What we hold | Why | Where it lives | Who can see it | How long |
 |---|---|---|---|---|
-| `users.id` | Identify each account | PostgreSQL database | Backend administrators | Until account deletion |
-| `users.email` | Account identification and communication | PostgreSQL database | Authorized team members | Until account deletion |
-| `users.password_hash` | Authenticate users securely | PostgreSQL database | Backend authentication service; not visible to team members in plain text | Until account deletion |
-| `guidance_requests.id` | Identify a crop-guidance request | PostgreSQL database | Backend service | Until account deletion |
-| `guidance_requests.user_id` | Associate requests with their user | PostgreSQL database | Backend service, authorized administrators | Until account deletion |
-| `guidance_requests.question_text` | Process and answer the user's crop question | PostgreSQL database | User, authorized team members, AI provider when processing | Until account deletion |
-| `guidance_requests.crop` | Provide crop-specific context | PostgreSQL database | User, authorized team members | Until account deletion |
-| `guidance_requests.location_text` | Provide optional local context when the user supplies it | PostgreSQL database | User, authorized team members, AI provider when processing | Until account deletion |
-| `guidance_answers.answer_text` | Display generated guidance and retain the conversation | PostgreSQL database | User, authorized team members | Until account deletion |
-| `guidance_answers.created_at` | Track when guidance was generated | PostgreSQL database | Backend service, authorized administrators | Until account deletion |
-| `guidance_requested.user_id` | Measure which users request guidance | PostHog | Authorized analytics team members | 12 months |
-| `guidance_requested.crop` | Understand which crops users ask about | PostHog | Authorized analytics team members | 12 months |
-| `guidance_answered.user_id` | Measure AI-feature usage | PostHog | Authorized analytics team members | 12 months |
-| `guidance_answered.success` | Measure whether an answer was generated successfully | PostHog | Authorized analytics team members | 12 months |
-| `guidance_answered.latency_ms` | Measure response time | PostHog | Authorized analytics team members | 12 months |
+| Email, password hash, account ID (`auth.users`) | To sign you in | Supabase | Team members with database access (passwords are not readable) | Until you ask us to delete it |
+| `profiles.id`, `name`, `created_at`, `updated_at` | Your account profile | Supabase | You and team members with database access | Same |
+| `profiles.location_lat`, `location_lon`, `location_region`, `location_consent_given` | Local weather and advice | Supabase | Same | Same |
+| `profiles.soil_report_data`, `soil_report_date`, `soil_report_location` | Summary of your latest soil report, kept when you save a crop | Supabase | Same | Same |
+| `user_crops`: `id`, `user_id`, `crop_name`, `variety`, `status`, `planting_date`, `planned_date`, `area_value`, `area_unit`, `planting_method`, `field_name`, `notes`, `suitability_verdict`, `recommendations`, timestamps, and any other crop field details | To save your crops and advice | Supabase | Same | Same |
+| `chemical_applications`: `id`, `user_id`, `crop_id`, `chemical_name`, `application_date`, `reason`, `created_at` | Your chemical log | Supabase | Same | Same |
+| Events `signup_completed`, `location_saved`, `recommendation_requested`, `recommendation_shown`, `recommendation_failed`, `crop_saved`, with account ID, `crop_name`, `status`, `language`, `has_soil_report`, `has_location`, `verdict`, `duration_ms` | To see whether the product works | PostHog (US) | Team members with PostHog access; a public dashboard shows totals only | Until deleted or PostHog's retention ends |
+| Page address, browser, device, approximate location from IP, page speed | Collected automatically by PostHog | PostHog (US) | Team members with PostHog access | Same |
 
-### What our AI feature sends outside the product
+**What leaves our product**
+- **Groq (AI provider):** crop details (including any chemical name and date you enter), weather, your saved location and coordinates, and the text of an uploaded soil report. We do not add your name or email, but a soil report may contain them.
+- **WeatherAPI:** your coordinates or the place you search for.
+- **OCR.space (only if enabled):** a photo of a soil report that could not be read in your browser.
+- **Vercel** hosts the site and may keep server logs.
 
-When a user submits a crop-guidance question, the backend sends the question and the local crop context relevant to the request to the AI provider.
-
-Before sending the information, we remove account email addresses and internal user identifiers. We send only the text necessary to generate or verify the requested guidance.
-
-The provider processes the supplied text to generate a response. We do not intentionally send passwords or payment information.
-
-### How to ask us to delete your data
-
-Users can request deletion by emailing [**privacy@example.com**](mailto:privacy@example.com) with the subject line "Data Deletion Request".
-
-The team will verify the request and delete the user's account, questions, answers, and associated analytics records where deletion is supported.
-
-We aim to complete deletion requests within 30 days. Backups and third-party retention may require additional time.
+**How to ask us to delete your data:** email nergi.support@gmail.com. A team member deletes the account, which also removes the profile, crops and chemical log, and removes your analytics records.
 
 ## The consent line
 
-The exact sentence on our page:
+- Signup form, under the Sign Up button: "We store your name and email for your account, and record how you use the app under an internal ID (PostHog)."
+- Add Crop page, under the recommendation button: "Crop details, weather, any soil report text and your selected location are sent to Groq (an AI service) to generate this recommendation."
 
-> "I agree to the processing of my crop questions and locally relevant information to provide AI-powered crop guidance. My data may be processed by third-party AI and analytics providers as described in our Privacy Notice."
-
-Location: On the guidance submission page, directly below the send button and before a question is submitted.
-
-Live page: [https://nergi-mu.vercel.app/](https://nergi-mu.vercel.app/)
-
-Status: The live page link is recorded. A team member must verify on the deployed page that the exact consent sentence appears before submission and add a screenshot if required.
+Live at https://nergi-mu.vercel.app/
 
 ## What we checked
 
-We reviewed the two busiest expected flows:
-
-- **Flow 1:** User registration and login.
-- **Flow 2:** Crop question submission and AI guidance generation.
+Flows: signup and sign-in, and requesting a crop recommendation.
 
 | Question | What could happen | Why it is possible today | What we did, or "known gap" |
 |---|---|---|---|
-| Who could pretend to be someone else? | A person could access another user's account with stolen credentials. | Authentication depends on email and password. | Passwords are stored as hashes. Known gap: multi-factor authentication is not implemented. |
-| What could be changed that should not be? | A user could try to alter another user's guidance request or answer. | Incorrect endpoint authorization could allow unauthorized changes. | Known gap: ownership checks must be verified for every request and answer operation. |
-| What could someone do and then deny? | A user could deny submitting a question or receiving guidance. | Activity records may not provide a complete audit trail. | We plan to record timestamped PostHog events. Known gap: a complete audit log is not implemented. |
-| What could the wrong person see? | A person could read another user's questions or generated answers. | Incorrect authorization or overly broad database access could expose them. | Known gap: access controls and least-privilege database roles require verification. |
-| What could be made unavailable? | Excessive guidance requests or large provider payloads could overload the service. | AI requests consume provider capacity and processing time. | Known gap: rate limiting, payload limits, and abuse monitoring require implementation. |
-| Who could do more than they are meant to? | A team member could access guidance data that is not required for their role. | Development accounts may have broader database access than required. | Known gap: role-based access and least-privilege permissions need review. |
-
-### Our commitment
-
-We collect information only for operating and improving Nergi. We aim to limit access to authorized team members, avoid unsupported crop claims, and communicate clearly about third-party processing.
+| Who could pretend to be someone else? | Someone with a stolen password uses the account | Email and password only | Supabase hashes passwords. Known gap: no multi-factor sign-in |
+| What could be changed that should not be? | One user edits another's records | A wrong database rule | Row-level security limits users to their own rows |
+| What could someone do and then deny? | A user denies requesting advice | No full audit log | Events and saved crops have timestamps. Known gap |
+| What could the wrong person see? | Another user's location or crops | A wrong database rule, or too much team access | Row-level security. Known gap: team access is not limited by role |
+| What could be made unavailable? | Many requests use up the AI limit | No per-user limit | Known gap: requests have failed today |
+| Who could do more than they are meant to? | Text in a soil report tries to instruct the AI | Report text is sent to the model | The prompt says to treat it as data only. Our evaluation tested this |
