@@ -9,8 +9,8 @@
 | `profiles.id`, `name`, `created_at`, `updated_at` | Your account profile | Supabase | You and team members with database access | Same |
 | `profiles.location_lat`, `location_lon`, `location_region`, `location_consent_given` | Local weather and advice | Supabase | Same | Same |
 | `profiles.soil_report_data`, `soil_report_date`, `soil_report_location` | Summary of your latest soil report, kept when you save a crop | Supabase | Same | Same |
-| `user_crops`: `id`, `user_id`, `crop_name`, `variety`, `status`, `planting_date`, `planned_date`, `area_value`, `area_unit`, `planting_method`, `field_name`, `notes`, `suitability_verdict`, `recommendations`, timestamps, and any other crop field details | To save your crops and advice | Supabase | Same | Same |
-| `chemical_applications`: `id`, `user_id`, `crop_id`, `chemical_name`, `application_date`, `reason`, `created_at` | Your chemical log | Supabase | Same | Same |
+| `user_crops`: `id`, `user_id`, `crop_name`, `variety`, `status`, `planting_date`, `planned_date`, `area_value`, `area_unit`, `planting_method`, `seed_source`, `field_name`, `field_lat`, `field_lon`, `irrigation_method`, `notes`, `suitability_verdict`, `recommendations`, `created_at`, `updated_at` | To save your crops and advice | Supabase | Same | Same |
+| `chemical_applications`: `id`, `user_id`, `crop_id`, `chemical_name`, `application_date`, `amount`, `applicator_type`, `reason`, `is_approved`, `created_at` | Your chemical log | Supabase | Same | Same |
 | Events `signup_completed`, `location_saved`, `recommendation_requested`, `recommendation_shown`, `recommendation_failed`, `crop_saved`, with account ID, `crop_name`, `status`, `language`, `has_soil_report`, `has_location`, `verdict`, `duration_ms` | To see whether the product works | PostHog (US) | Team members with PostHog access; a public dashboard shows totals only | Until deleted or PostHog's retention ends |
 | Page address, browser, device, approximate location from IP, page speed | Collected automatically by PostHog | PostHog (US) | Team members with PostHog access | Same |
 
