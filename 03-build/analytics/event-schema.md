@@ -1,5 +1,14 @@
-# Event Schema
+# Event schema
 
-| Event | Property | Type | Meaning | Live |
-|---|---|---|---|---|
-| `answer_generated` | `success` | boolean | `true` when the AI provider returns an answer successfully; `false` when generation fails | no |
+North star event: `recommendation_shown` (a grower receives a crop recommendation).
+
+| Event | When it fires | Properties | Live |
+|---|---|---|---|
+| `signup_completed` | A new account is created | none | no |
+| `location_saved` | The user saves a location | none | no |
+| `recommendation_requested` | A valid form is submitted | `crop_name`, `status`, `language`, `has_soil_report` | no |
+| `recommendation_shown` | A recommendation appears | `crop_name`, `status`, `language`, `has_soil_report`, `verdict`, `has_location`, `duration_ms` | no |
+| `recommendation_failed` | The request fails | `crop_name`, `status`, `language`, `has_soil_report`, `duration_ms` | no |
+| `crop_saved` | The user saves the crop | `crop_name`, `verdict` | no |
+
+People are identified by their account ID only. No name, email, coordinates or soil report text is sent in these events. PostHog also collects standard details such as page address, browser and device.
