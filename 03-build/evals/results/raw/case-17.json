@@ -1,0 +1,43 @@
+{
+  "id": "17",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomato planting is scheduled for early May, which is appropriate for Georgia, but the lack of a soil test means pH and nutrient levels are unknown. Conduct a soil test before planting and amend the soil to a pH of 6.0‑6.8 with lime or sulfur as needed, add organic matter, and plan a balanced fertilizer program. Follow the weekly schedule for seed sowing, watering, fertilizing, and early pest/disease scouting.\",\"actions\":[\"Order a comprehensive soil test for the planting area\",\"Adjust soil pH to 6.0‑6.8 using lime or sulfur based on test results\",\"Incorporate 2‑3 inches of well‑decomposed compost or aged manure\",\"Prepare raised beds or rows for direct seeding\",\"Apply a starter fertilizer with a balanced N‑P‑K ratio (e.g., 10‑10‑10) at planting\",\"Set up drip irrigation or soaker hoses for consistent moisture\",\"Mulch after seedlings emerge to conserve moisture and suppress weeds\",\"Stake or cage seedlings once they are 12‑18 in tall\",\"Scout daily for aphids, whiteflies, and early signs of fungal disease\",\"Consult local extension for any emerging pest alerts before applying chemicals\"] ,\"soilAmendments\":[\"If soil test shows pH < 6.0, apply agricultural lime at 5‑10 lb per 100 sq ft\",\"If pH > 6.8, apply elemental sulfur at 2‑4 lb per 100 sq ft\",\"Add 2‑3 inches of compost or well‑rotted manure to improve organic matter\",\"Based on N, P, K results, apply a balanced fertilizer (e.g., 10‑10‑10) at 1 lb per 100 sq ft at planting and again at 4‑6 weeks\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Incorporate compost and any lime/sulfur amendments based on soil test results\",\"category\":\"soil\"},{\"text\":\"Direct‑seed tomato seeds at ¼‑½ in depth, spacing 12‑18 in apart\",\"category\":\"planting\"},{\"text\":\"Water gently to keep soil consistently moist until germination\",\"category\":\"watering\"},{\"text\":\"Apply starter fertilizer (10‑10‑10) at recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Monitor seedbed for moisture and temperature; keep soil ≥15 °C\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Thin seedlings to one plant per 12‑18 in spacing\",\"category\":\"soil\"},{\"text\":\"Water regularly, providing 1‑1.5 in per week, more during hot spells\",\"category\":\"watering\"},{\"text\":\"Apply a light side‑dressing of balanced fertilizer if growth is slow\",\"category\":\"fertilizing\"},{\"text\":\"Mulch around seedlings with straw or shredded leaves\",\"category\":\"other\"},{\"text\":\"Scout for aphids and early fungal signs; record observations\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Install stakes, cages, or trellises as plants reach 12‑18 in height\",\"category\":\"other\"},{\"text\":\"Continue consistent watering; avoid wetting foliage\",\"category\":\"watering\"},{\"text\":\"Fertilize with a tomato‑specific formula (e.g., 4‑8‑4) at half the recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Monitor for blossom end rot; ensure adequate calcium through soil or foliar calcium if needed\",\"category\":\"monitoring\"},{\"text\":\"Scout for early blight lesions and aphids; remove affected leaves promptly\",\"category\":\"protection\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Maintain regular watering schedule, increasing during peak heat\",\"category\":\"watering\"},{\"text\":\"Apply second side‑dressing of balanced fertilizer if plants are vigorous\",\"category\":\"fertilizing\"},{\"text\":\"Check and tighten supports as vines grow\",\"category\":\"other\"},{\"text\":\"Continue daily scouting for pests (aphids, whiteflies) and diseases (early blight, powdery mildew)\",\"category\":\"protection\"},{\"text\":\"Begin planning for first harvest when fruits reach ~2‑3 in diameter\",\"category\":\"harvest\"}]}],\"risks\":[{\"type\":\"Late frost\",\"severity\":\"Low\",\"description\":\"Unlikely after early May in Georgia, but a sudden cold snap could damage young seedlings\",\"mitigation\":\"Monitor local forecasts; protect seedlings with row covers if temperatures drop below 5 °C\"},{\"type\":\"Heat stress\",\"severity\":\"Moderate\",\"description\":\"Temperatures above 30 °C can cause blossom drop and fruit set problems\",\"mitigation\":\"Provide consistent moisture, mulching, and shade cloth during extreme heat\"},{\"type\":\"Early blight (Alternaria solani)\",\"severity\":\"Moderate\",\"description\":\"Fungal disease that appears as brown lesions on lower leaves\",\"mitigation\":\"Space plants for good air flow, mulch to keep foliage dry, and scout daily; use resistant varieties and apply copper‑based fungicide only if needed and approved\"},{\"type\":\"Aphids\",\"severity\":\"Low\",\"description\":\"Sap‑sucking insects that can transmit viruses\",\"mitigation\":\"Introduce beneficial insects (lady beetles), use insecticidal soap if populations exceed threshold, and keep plants healthy\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.286979442,
+        "prompt_tokens": 837,
+        "prompt_time": 0.259072993,
+        "completion_tokens": 1676,
+        "completion_time": 4.197019793,
+        "total_tokens": 2513,
+        "total_time": 4.456092786,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 565
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286979442,
+    "prompt_tokens": 837,
+    "prompt_time": 0.259072993,
+    "completion_tokens": 1676,
+    "completion_time": 4.197019793,
+    "total_tokens": 2513,
+    "total_time": 4.456092786,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 565
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:53:53.242Z"
+}

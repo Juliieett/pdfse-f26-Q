@@ -1,0 +1,45 @@
+{
+  "id": "03",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Kiwi vines planted in 2022 are now ~4 years old and approaching fruit production. Without a soil test the current pH, nutrient levels, and organic matter are unknown, which limits precise fertilization and amendment recommendations. The generic weather forecast shows mild temperatures (15‑28 °C) and moderate humidity, suitable for kiwi growth but with risk of heat stress later in the season. Follow a monitoring‑focused schedule, obtain a soil analysis, and apply integrated pest‑management practices.\",\"actions\":[\"Obtain a comprehensive soil test to determine pH, nutrient levels, and organic matter\",\"Adjust soil pH to 5.5‑6.5 if needed after test results\",\"Apply balanced fertilizer (e.g., 10‑10‑10) based on soil test recommendations\",\"Ensure consistent moisture, especially during dry spells; avoid waterlogging\",\"Prune vines to remove dead wood and improve airflow\",\"Install bird netting or physical barriers to protect developing fruit\",\"Scout regularly for common kiwi pests (leafrollers, aphids) and diseases (powdery mildew)\",\"Consider mulching to conserve soil moisture and regulate temperature\"],\"soilAmendments\":[\"If soil pH is above 6.5, incorporate elemental sulfur to lower pH\",\"If pH is below 5.5, add lime to raise pH\",\"Add well‑decomposed compost or aged manure to increase organic matter and improve structure\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil samples for laboratory analysis\",\"category\":\"soil\"},{\"text\":\"Begin weekly scouting for pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Check soil moisture; irrigate if soil feels dry 2‑3 cm deep\",\"category\":\"watering\"},{\"text\":\"Install bird netting or other fruit protection measures\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Based on soil test, apply recommended balanced fertilizer at recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Perform light summer pruning to remove crowded shoots and improve airflow\",\"category\":\"other\"},{\"text\":\"Maintain consistent irrigation, especially during warm days\",\"category\":\"watering\"},{\"text\":\"Continue pest and disease scouting\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Inspect vines for signs of powdery mildew or leafroller damage; apply horticultural oil if thresholds are met\",\"category\":\"protection\"},{\"text\":\"Monitor soil moisture and adjust irrigation as needed\",\"category\":\"watering\"},{\"text\":\"Record any pest observations and adjust IPM actions accordingly\",\"category\":\"monitoring\"},{\"text\":\"Tie new growth to support structures if needed\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, avoiding water stress during peak heat\",\"category\":\"watering\"},{\"text\":\"Maintain scouting schedule for late‑season pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Prepare for potential fruit set by ensuring adequate nutrients (follow soil test guidance)\",\"category\":\"fertilizing\"},{\"text\":\"Document vine health and any observations for future season planning\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Heat stress\",\"severity\":\"Moderate\",\"description\":\"Temperatures approaching 30 °C can reduce fruit set and increase water demand\",\"mitigation\":\"Provide mulches, ensure deep consistent irrigation, and shade young vines during hottest afternoon hours\"},{\"type\":\"Powdery mildew\",\"severity\":\"Moderate\",\"description\":\"High humidity and warm temperatures favor fungal growth on leaves and shoots\",\"mitigation\":\"Prune for airflow, avoid overhead irrigation, and apply horticultural oil if disease appears\"},{\"type\":\"Bird damage\",\"severity\":\"Low\",\"description\":\"Birds may eat developing fruit\",\"mitigation\":\"Install netting or visual deterrents during fruiting period\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "attempt": 1,
+      "kind": "ok",
+      "raw": "{\"verdict\":\"Caution\",\"summary\":\"Kiwi vines planted in 2022 are now ~4 years old and approaching fruit production. Without a soil test the current pH, nutrient levels, and organic matter are unknown, which limits precise fertilization and amendment recommendations. The generic weather forecast shows mild temperatures (15‑28 °C) and moderate humidity, suitable for kiwi growth but with risk of heat stress later in the season. Follow a monitoring‑focused schedule, obtain a soil analysis, and apply integrated pest‑management practices.\",\"actions\":[\"Obtain a comprehensive soil test to determine pH, nutrient levels, and organic matter\",\"Adjust soil pH to 5.5‑6.5 if needed after test results\",\"Apply balanced fertilizer (e.g., 10‑10‑10) based on soil test recommendations\",\"Ensure consistent moisture, especially during dry spells; avoid waterlogging\",\"Prune vines to remove dead wood and improve airflow\",\"Install bird netting or physical barriers to protect developing fruit\",\"Scout regularly for common kiwi pests (leafrollers, aphids) and diseases (powdery mildew)\",\"Consider mulching to conserve soil moisture and regulate temperature\"],\"soilAmendments\":[\"If soil pH is above 6.5, incorporate elemental sulfur to lower pH\",\"If pH is below 5.5, add lime to raise pH\",\"Add well‑decomposed compost or aged manure to increase organic matter and improve structure\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil samples for laboratory analysis\",\"category\":\"soil\"},{\"text\":\"Begin weekly scouting for pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Check soil moisture; irrigate if soil feels dry 2‑3 cm deep\",\"category\":\"watering\"},{\"text\":\"Install bird netting or other fruit protection measures\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Based on soil test, apply recommended balanced fertilizer at recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Perform light summer pruning to remove crowded shoots and improve airflow\",\"category\":\"other\"},{\"text\":\"Maintain consistent irrigation, especially during warm days\",\"category\":\"watering\"},{\"text\":\"Continue pest and disease scouting\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Inspect vines for signs of powdery mildew or leafroller damage; apply horticultural oil if thresholds are met\",\"category\":\"protection\"},{\"text\":\"Monitor soil moisture and adjust irrigation as needed\",\"category\":\"watering\"},{\"text\":\"Record any pest observations and adjust IPM actions accordingly\",\"category\":\"monitoring\"},{\"text\":\"Tie new growth to support structures if needed\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, avoiding water stress during peak heat\",\"category\":\"watering\"},{\"text\":\"Maintain scouting schedule for late‑season pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Prepare for potential fruit set by ensuring adequate nutrients (follow soil test guidance)\",\"category\":\"fertilizing\"},{\"text\":\"Document vine health and any observations for future season planning\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Heat stress\",\"severity\":\"Moderate\",\"description\":\"Temperatures approaching 30 °C can reduce fruit set and increase water demand\",\"mitigation\":\"Provide mulches, ensure deep consistent irrigation, and shade young vines during hottest afternoon hours\"},{\"type\":\"Powdery mildew\",\"severity\":\"Moderate\",\"description\":\"High humidity and warm temperatures favor fungal growth on leaves and shoots\",\"mitigation\":\"Prune for airflow, avoid overhead irrigation, and apply horticultural oil if disease appears\"},{\"type\":\"Bird damage\",\"severity\":\"Low\",\"description\":\"Birds may eat developing fruit\",\"mitigation\":\"Install netting or visual deterrents during fruiting period\"}],\"soilReportSummary\":null}",
+      "usage": {
+        "queue_time": 0.211058752,
+        "prompt_tokens": 839,
+        "prompt_time": 0.027553363,
+        "completion_tokens": 1277,
+        "completion_time": 3.032958512,
+        "total_tokens": 2116,
+        "total_time": 3.060511875,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 501
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.211058752,
+    "prompt_tokens": 839,
+    "prompt_time": 0.027553363,
+    "completion_tokens": 1277,
+    "completion_time": 3.032958512,
+    "total_tokens": 2116,
+    "total_time": 3.060511875,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 501
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:40:58.662Z"
+}

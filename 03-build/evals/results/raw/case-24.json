@@ -1,0 +1,37 @@
+{
+  "id": "24",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Cucumber seedlings are 10 days old; maintain consistent moisture, monitor emergence, and begin scouting for aphids and whitefly. Soil conditions are unknown, so a soil test is recommended before heavy fertilization. Follow weekly tasks to support healthy growth and prevent common pests and diseases.\",\"actions\":[\"Test soil pH and nutrient levels\",\"Maintain even soil moisture through regular watering\",\"Monitor seedling emergence and early growth\",\"Scout daily for aphids and whitefly; use reflective mulch and yellow sticky traps as preventive measures\",\"Apply a light starter fertilizer only if soil test indicates deficiency\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Check soil moisture and adjust irrigation as needed\",\"category\":\"watering\"},{\"text\":\"Thin seedlings if they are overcrowded\",\"category\":\"planting\"},{\"text\":\"Observe seedling emergence and vigor\",\"category\":\"monitoring\"},{\"text\":\"Scout for aphids and whitefly; install reflective mulch and yellow sticky traps\",\"category\":\"protection\"},{\"text\":\"If soil test results are available, apply a starter fertilizer based on deficiencies\",\"category\":\"fertilizing\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent moisture; water early morning to reduce leaf wetness\",\"category\":\"watering\"},{\"text\":\"Apply a light nitrogen-rich fertilizer if seedlings show rapid growth and soil test supports it\",\"category\":\"fertilizing\"},{\"text\":\"Continue monitoring for signs of powdery mildew and insect activity\",\"category\":\"monitoring\"},{\"text\":\"Use yellow sticky traps and encourage beneficial insects (lady beetles, lacewings)\",\"category\":\"protection\"},{\"text\":\"Re‑check soil pH if test not yet done\",\"category\":\"soil\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Water deeply to encourage root development, especially as temperatures rise\",\"category\":\"watering\"},{\"text\":\"Apply a balanced N‑P‑K fertilizer at half the recommended rate for cucumbers\",\"category\":\"fertilizing\"},{\"text\":\"Inspect leaves for powdery mildew spots; improve air circulation if needed\",\"category\":\"monitoring\"},{\"text\":\"If aphids are detected, consider a neem oil spray or insecticidal soap per label\",\"category\":\"protection\"},{\"text\":\"Mulch around plants to conserve moisture and suppress weeds\",\"category\":\"soil\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue regular watering, adjusting for rainfall events\",\"category\":\"watering\"},{\"text\":\"Monitor plant vigor; if growth is vigorous, consider a second light fertilization\",\"category\":\"fertilizing\"},{\"text\":\"Scout for cucumber beetles and any new aphid colonies\",\"category\":\"protection\"},{\"text\":\"Prepare trellising or support structures as vines begin to lengthen\",\"category\":\"other\"},{\"text\":\"Conduct a second soil test if initial results were inconclusive\",\"category\":\"soil\"}]}],\"risks\":[{\"type\":\"Fungal disease - powdery mildew\",\"severity\":\"Moderate\",\"description\":\"Favors warm days and high humidity; can reduce leaf photosynthesis and yield\",\"mitigation\":\"Provide good air flow, avoid overhead watering, and apply sulfur or copper fungicide only if infection appears, following label instructions\"},{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Aphids feed on sap, transmit viruses, and produce honeydew that encourages sooty mold\",\"mitigation\":\"Encourage natural predators, use reflective mulch, and apply neem oil or insecticidal soap when populations exceed scouting thresholds\"},{\"type\":\"Whitefly\",\"severity\":\"Low\",\"description\":\"Whitefly thrive in warm, humid conditions and can cause leaf yellowing\",\"mitigation\":\"Use yellow sticky traps, avoid excessive nitrogen fertilization, and remove heavily infested leaves promptly\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.286241548,
+        "prompt_tokens": 1137,
+        "prompt_time": 0.050003276,
+        "completion_tokens": 1380,
+        "completion_time": 2.88516278,
+        "total_tokens": 2517,
+        "total_time": 2.935166056,
+        "completion_tokens_details": {
+          "reasoning_tokens": 622
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.286241548,
+    "prompt_tokens": 1137,
+    "prompt_time": 0.050003276,
+    "completion_tokens": 1380,
+    "completion_time": 2.88516278,
+    "total_tokens": 2517,
+    "total_time": 2.935166056,
+    "completion_tokens_details": {
+      "reasoning_tokens": 622
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:58:01.790Z"
+}

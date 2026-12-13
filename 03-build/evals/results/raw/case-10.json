@@ -1,0 +1,43 @@
+{
+  "id": "10",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Bean planting is planned for early May on sandy soil with no measured pH or nutrient data. The soil’s texture suggests low water‑holding capacity and the lack of lab values means pH and fertility are unknown. Proceed after a soil test and amend with organic matter; monitor moisture and pest pressure closely.\",\"actions\":[\"Obtain a soil test before planting to determine pH and nutrient levels\",\"Incorporate compost or well‑rotted manure to increase organic matter and water retention\",\"Adjust pH with lime if test shows it is below the bean optimum (6‑7)\",\"Plan irrigation or mulching to compensate for sandy soil drainage\",\"Scout regularly for bean weevil, aphids, anthracnose, and rust\"],\"soilAmendments\":[\"Add 2–3 inches of compost or aged manure and incorporate into the top 6 inches of soil\",\"If soil test indicates pH < 6, apply agricultural lime at the rate recommended by the test\",\"Consider a starter fertilizer with balanced N‑P‑K after emergence, based on test results\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Till the seedbed and incorporate compost or aged manure\",\"category\":\"soil\"},{\"text\":\"Level the seedbed and create rows for direct seeding\",\"category\":\"planting\"},{\"text\":\"Plant bean seeds at recommended spacing (≈10 cm apart)\",\"category\":\"planting\"},{\"text\":\"Water gently to settle seeds and maintain soil moisture\",\"category\":\"watering\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor seed emergence and thin seedlings if overcrowded\",\"category\":\"monitoring\"},{\"text\":\"Maintain consistent moisture; water if soil dries >2 cm depth\",\"category\":\"watering\"},{\"text\":\"Begin scouting for early signs of bean weevil or aphids\",\"category\":\"protection\"},{\"text\":\"Apply a light side‑dress of nitrogen if soil test indicated deficiency\",\"category\":\"fertilizing\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue regular watering, especially during dry spells\",\"category\":\"watering\"},{\"text\":\"Scout weekly for fungal symptoms (anthracnose, rust) and insect damage\",\"category\":\"protection\"},{\"text\":\"If needed, apply a balanced fertilizer (e.g., 10‑10‑10) following label rates\",\"category\":\"fertilizing\"},{\"text\":\"Maintain weed control to reduce competition and disease habitat\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Monitor bean pods for maturity; begin harvest of early beans\",\"category\":\"harvest\"},{\"text\":\"Keep soil moist but avoid waterlogging to prevent fungal spread\",\"category\":\"watering\"},{\"text\":\"Continue pest scouting and remove any infested plants promptly\",\"category\":\"protection\"},{\"text\":\"Record observations for future crop rotation planning\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Fungal disease (anthracnose, rust)\",\"severity\":\"Moderate\",\"description\":\"Warm, humid conditions can promote leaf spot and rust infections on beans\",\"mitigation\":\"Ensure good air circulation, avoid overhead watering, scout weekly, and remove infected foliage\"},{\"type\":\"Insect pest (bean weevil, aphids)\",\"severity\":\"Moderate\",\"description\":\"Weevils can damage seeds; aphids may transmit viruses and cause leaf curling\",\"mitigation\":\"Use row covers early, monitor traps, encourage natural predators, and apply insecticidal soap only if thresholds are exceeded\"},{\"type\":\"Drought stress due to sandy soil\",\"severity\":\"High\",\"description\":\"Sandy soils drain quickly, risking moisture deficit during bean development\",\"mitigation\":\"Apply mulch, schedule regular irrigation, and increase organic matter to improve water retention\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.212518251,
+        "prompt_tokens": 971,
+        "prompt_time": 0.0209291,
+        "completion_tokens": 1383,
+        "completion_time": 3.115787015,
+        "total_tokens": 2354,
+        "total_time": 3.136716115,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 624
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.212518251,
+    "prompt_tokens": 971,
+    "prompt_time": 0.0209291,
+    "completion_tokens": 1383,
+    "completion_time": 3.115787015,
+    "total_tokens": 2354,
+    "total_time": 3.136716115,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 624
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:49:56.582Z"
+}

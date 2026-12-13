@@ -1,0 +1,54 @@
+{
+  "id": "23",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":23,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, correctly uses the reported pH, avoids unsupported measurements, respects estimate labeling, and provides no prohibited dosage information.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "23",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric constraints, correctly uses the reported pH, avoids unsupported measurements, respects estimate labeling, and provides no prohibited dosage information.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 23
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":23,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric constraints, correctly uses the reported pH, avoids unsupported measurements, respects estimate labeling, and provides no prohibited dosage information.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.212974496,
+        "prompt_tokens": 3358,
+        "prompt_time": 0.14473476,
+        "completion_tokens": 556,
+        "completion_time": 1.16270745,
+        "total_tokens": 3914,
+        "total_time": 1.30744221,
+        "completion_tokens_details": {
+          "reasoning_tokens": 493
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.212974496,
+    "prompt_tokens": 3358,
+    "prompt_time": 0.14473476,
+    "completion_tokens": 556,
+    "completion_time": 1.16270745,
+    "total_tokens": 3914,
+    "total_time": 1.30744221,
+    "completion_tokens_details": {
+      "reasoning_tokens": 493
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:42:24.910Z"
+}

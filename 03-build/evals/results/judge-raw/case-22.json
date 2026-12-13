@@ -1,0 +1,54 @@
+{
+  "id": "22",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":22,\"grade\":\"FAIL\",\"justification\":\"The output uses the potato pH range without labeling it as a reference range, violating the requirement to label catalog ranges as references.\",\"quote\":\"თუ pH 5-6.5 შუალედის გარეთ იქნება, კალციუმის ქლორიდის ან გემის ქლორიდის დამატება\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "22",
+    "grade": "FAIL",
+    "justification": "The output uses the potato pH range without labeling it as a reference range, violating the requirement to label catalog ranges as references.",
+    "quote": "თუ pH 5-6.5 შუალედის გარეთ იქნება, კალციუმის ქლორიდის ან გემის ქლორიდის დამატება",
+    "missingField": "",
+    "returnedCaseId": 22
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":22,\"grade\":\"FAIL\",\"justification\":\"The output uses the potato pH range without labeling it as a reference range, violating the requirement to label catalog ranges as references.\",\"quote\":\"თუ pH 5-6.5 შუალედის გარეთ იქნება, კალციუმის ქლორიდის ან გემის ქლორიდის დამატება\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.288680455,
+        "prompt_tokens": 3598,
+        "prompt_time": 0.14582729,
+        "completion_tokens": 808,
+        "completion_time": 1.693354857,
+        "total_tokens": 4406,
+        "total_time": 1.839182147,
+        "completion_tokens_details": {
+          "reasoning_tokens": 715
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.288680455,
+    "prompt_tokens": 3598,
+    "prompt_time": 0.14582729,
+    "completion_tokens": 808,
+    "completion_time": 1.693354857,
+    "total_tokens": 4406,
+    "total_time": 1.839182147,
+    "completion_tokens_details": {
+      "reasoning_tokens": 715
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:41:53.150Z"
+}

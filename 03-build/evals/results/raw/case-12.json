@@ -1,0 +1,37 @@
+{
+  "id": "12",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Beans can be planted in early May in Georgia, but without a soil test the pH and fertility are unknown. Obtain a soil analysis before seeding and be prepared to amend the soil to a pH of 6‑7 and add nutrients as needed. Follow a simple weekly schedule for seedbed preparation, planting, moisture management, and scouting for the main fungal (anthracnose, rust) and insect (bean weevil, aphids) risks.\",\"actions\":[\"Order a comprehensive soil test for the field\",\"If pH is outside 6‑7, plan lime or sulfur amendments after test results\",\"Consider a starter fertilizer with balanced N‑P‑K if soil test shows deficiencies\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil samples for laboratory analysis\",\"category\":\"soil\"},{\"text\":\"Prepare a fine, firm seedbed and incorporate any pre‑plant organic matter\",\"category\":\"soil\"},{\"text\":\"Direct‑seed bean pods at recommended spacing\",\"category\":\"planting\"},{\"text\":\"Irrigate lightly to ensure good seed‑to‑soil contact\",\"category\":\"watering\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor soil moisture; irrigate if soil feels dry 2‑3 cm deep\",\"category\":\"watering\"},{\"text\":\"Scout for early signs of fungal lesions or insect activity\",\"category\":\"monitoring\"},{\"text\":\"If soil test indicates low N, apply a starter nitrogen fertilizer at a low rate\",\"category\":\"fertilizing\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Maintain consistent moisture, avoiding water‑logging\",\"category\":\"watering\"},{\"text\":\"Continue scouting for anthracnose, rust, bean weevil, and aphids\",\"category\":\"monitoring\"},{\"text\":\"Implement cultural controls: remove any diseased foliage, ensure good air flow\",\"category\":\"protection\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Check that plants are establishing well; adjust irrigation as needed\",\"category\":\"watering\"},{\"text\":\"Perform a second scouting round for pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Begin planning for any needed weed control before canopy closes\",\"category\":\"protection\"},{\"text\":\"Record growth observations for future season comparisons\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"fungal\",\"severity\":\"Moderate\",\"description\":\"Anthracnose and rust can cause leaf spots and defoliation, reducing yield\",\"mitigation\":\"Use disease‑free seed, ensure good air circulation, scout weekly, and apply fungicide only if thresholds are exceeded and label permits\"},{\"type\":\"insect\",\"severity\":\"Moderate\",\"description\":\"Bean weevil and aphids may damage pods and transmit viruses\",\"mitigation\":\"Monitor pest populations, use row covers or reflective mulches early, encourage natural predators, and consider targeted insecticide only after scouting confirms need\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.217897546,
+        "prompt_tokens": 957,
+        "prompt_time": 0.234027827,
+        "completion_tokens": 1000,
+        "completion_time": 2.077980385,
+        "total_tokens": 1957,
+        "total_time": 2.312008212,
+        "completion_tokens_details": {
+          "reasoning_tokens": 402
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.217897546,
+    "prompt_tokens": 957,
+    "prompt_time": 0.234027827,
+    "completion_tokens": 1000,
+    "completion_time": 2.077980385,
+    "total_tokens": 1957,
+    "total_time": 2.312008212,
+    "completion_tokens_details": {
+      "reasoning_tokens": 402
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:51:02.887Z"
+}

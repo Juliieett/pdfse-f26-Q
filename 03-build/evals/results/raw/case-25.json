@@ -1,0 +1,37 @@
+{
+  "id": "25",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Pepper can be planted on 2026-04-20 in Kakheti as it falls within the regional planting window (04-15 to 05-31). Soil data are unavailable, so monitor soil fertility and pH after planting and amend as needed. Maintain moderate moisture, scout for aphids and Phytophthora blight, and use integrated pest management practices.\",\"actions\":[\"Prepare a well‑drained seedbed\",\"Sow pepper seeds directly at 0.5 cm depth\",\"Water lightly to keep soil moist but not waterlogged\",\"Apply mulch to conserve moisture and suppress weeds\",\"Scout daily for aphids and early signs of fungal disease\",\"Implement beneficial‑insect habitats and reflective mulch for aphid control\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Clear the area of weeds and debris\",\"category\":\"soil\"},{\"text\":\"Loosen soil to a fine seedbed\",\"category\":\"soil\"},{\"text\":\"Sow pepper seeds directly, spacing 30 cm apart\",\"category\":\"planting\"},{\"text\":\"Water gently to settle seeds\",\"category\":\"watering\"},{\"text\":\"Apply a thin layer of straw mulch\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Check soil moisture daily; water as needed to keep consistent moisture\",\"category\":\"watering\"},{\"text\":\"Begin light side‑dressing with a balanced fertilizer if soil fertility is uncertain\",\"category\":\"fertilizing\"},{\"text\":\"Scout for aphids and any leaf lesions\",\"category\":\"monitoring\"},{\"text\":\"Remove any weeds that could harbor pests\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Maintain regular watering, avoiding water splash on foliage\",\"category\":\"watering\"},{\"text\":\"Apply mulch reinforcement to retain moisture\",\"category\":\"protection\"},{\"text\":\"Inspect plants for aphid colonies; introduce lady beetles or use reflective mulch as needed\",\"category\":\"protection\"},{\"text\":\"Monitor for early signs of Phytophthora blight (wilting, brown lesions)\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Continue consistent moisture management\",\"category\":\"watering\"},{\"text\":\"If growth is vigorous, apply a second light fertilization\",\"category\":\"fertilizing\"},{\"text\":\"Conduct thorough pest scouting; implement biological controls for aphids if populations increase\",\"category\":\"protection\"},{\"text\":\"Prepare for possible transplanting of seedlings if spacing is too dense\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Fungal disease (Phytophthora blight)\",\"severity\":\"Moderate\",\"description\":\"Caused by water‑splashed spores; symptoms include leaf wilting and brown lesions.\",\"mitigation\":\"Ensure good drainage, avoid overhead watering, use mulch, and remove infected foliage promptly.\"},{\"type\":\"Aphids (insect)\",\"severity\":\"High\",\"description\":\"Aphids feed on sap, causing curled leaves and stunted growth; they excrete honeydew that can lead to sooty mold.\",\"mitigation\":\"Encourage beneficial insects (lady beetles, lacewings), use reflective mulch, and remove weeds that host aphids; apply insecticidal soap only if thresholds are exceeded.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.048607543,
+        "prompt_tokens": 1076,
+        "prompt_time": 0.044256883,
+        "completion_tokens": 1180,
+        "completion_time": 2.469950923,
+        "total_tokens": 2256,
+        "total_time": 2.514207806,
+        "completion_tokens_details": {
+          "reasoning_tokens": 510
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.048607543,
+    "prompt_tokens": 1076,
+    "prompt_time": 0.044256883,
+    "completion_tokens": 1180,
+    "completion_time": 2.469950923,
+    "total_tokens": 2256,
+    "total_time": 2.514207806,
+    "completion_tokens_details": {
+      "reasoning_tokens": 510
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:58:34.526Z"
+}

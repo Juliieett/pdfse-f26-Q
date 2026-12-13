@@ -1,0 +1,37 @@
+{
+  "id": "15",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Tomatoes can be planted on 2026‑05‑06, but soil conditions are unknown. Conduct a soil test before planting, amend pH if needed, and follow integrated pest management for late blight, aphids, and whitefly. Use the weekly schedule for preparation, planting, watering, fertilizing, and scouting.\",\"actions\":[\"Obtain a soil test and adjust pH to 6‑6.8 if necessary\",\"Incorporate well‑decomposed compost or aged manure to improve organic matter and drainage\",\"Space plants 45‑60 cm apart and provide stakes or cages\",\"Use mulch to conserve moisture and reduce soil splash\",\"Avoid overhead irrigation; water at soil level\",\"Monitor regularly for signs of late blight, aphids, and whitefly\",\"Encourage beneficial insects and maintain weed control\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil sample for pH and nutrient analysis\",\"category\":\"soil\"},{\"text\":\"Prepare seedbed, incorporate compost, and ensure good drainage\",\"category\":\"soil\"},{\"text\":\"Direct‑seed tomatoes according to spacing guidelines\",\"category\":\"planting\"},{\"text\":\"Water gently to keep seedbed moist but not waterlogged\",\"category\":\"watering\"},{\"text\":\"Scout for early pest or disease symptoms\",\"category\":\"monitoring\"},{\"text\":\"Implement disease prevention: space plants, avoid overhead watering\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent moisture; water at soil level early morning\",\"category\":\"watering\"},{\"text\":\"Apply a balanced starter fertilizer (e.g., 10‑10‑10) at recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Inspect foliage for blight lesions, aphid colonies, or whitefly activity\",\"category\":\"monitoring\"},{\"text\":\"Use reflective mulch or row covers to deter aphids\",\"category\":\"protection\"},{\"text\":\"Mulch around plants to conserve moisture and suppress weeds\",\"category\":\"other\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue regular watering, adjusting for rainfall\",\"category\":\"watering\"},{\"text\":\"Side‑dress with compost or a low‑nitrogen fertilizer if growth slows\",\"category\":\"fertilizing\"},{\"text\":\"Check for late blight spots and insect presence; remove any infected leaves\",\"category\":\"monitoring\"},{\"text\":\"Place yellow sticky traps for whitefly monitoring\",\"category\":\"protection\"},{\"text\":\"Install or adjust stakes/cages for plant support\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Water as needed; avoid wetting foliage\",\"category\":\"watering\"},{\"text\":\"Monitor fruit set and continue scouting for pests and diseases\",\"category\":\"monitoring\"},{\"text\":\"Maintain good air circulation; prune lower leaves if canopy is dense\",\"category\":\"protection\"},{\"text\":\"Prepare for future harvest by planning harvest schedule and post‑harvest handling\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Late Blight\",\"severity\":\"High\",\"description\":\"Favors 15‑25 °C temperatures and >70 % humidity, which matches the current estimate\",\"mitigation\":\"Use resistant varieties if available, ensure proper spacing, avoid overhead watering, remove any infected plant material promptly\"},{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Thrives in 18‑27 °C; early spring conditions are suitable\",\"mitigation\":\"Encourage lady beetles and lacewings, use reflective mulch, monitor and remove infested leaves\"},{\"type\":\"Whitefly\",\"severity\":\"Low\",\"description\":\"Prefers 20‑30 °C and >60 % humidity; risk increases later in summer\",\"mitigation\":\"Deploy yellow sticky traps, avoid excessive nitrogen fertilization, remove heavily infested foliage\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 1.703336044,
+        "prompt_tokens": 1248,
+        "prompt_time": 0.219713596,
+        "completion_tokens": 1192,
+        "completion_time": 2.544336884,
+        "total_tokens": 2440,
+        "total_time": 2.76405048,
+        "completion_tokens_details": {
+          "reasoning_tokens": 418
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 1.703336044,
+    "prompt_tokens": 1248,
+    "prompt_time": 0.219713596,
+    "completion_tokens": 1192,
+    "completion_time": 2.544336884,
+    "total_tokens": 2440,
+    "total_time": 2.76405048,
+    "completion_tokens_details": {
+      "reasoning_tokens": 418
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:52:44.906Z"
+}

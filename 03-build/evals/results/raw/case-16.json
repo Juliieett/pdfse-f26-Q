@@ -1,0 +1,37 @@
+{
+  "id": "16",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Plantable\",\"summary\":\"Cucumber can be direct‑seeded on 7 May 2026 in the planned 100 m² area. Soil pH is reported as excellent, and the upcoming weather (estimated 20 °C, 78 % humidity) is suitable. Follow the four‑week schedule for seedbed preparation, planting, moisture management, light fertilization, and regular scouting for aphids, whiteflies, and powdery mildew.\",\"actions\":[\"Prepare a fine, firm seedbed before 7 May\",\"Sow cucumber seeds directly at 1‑2 cm depth\",\"Keep soil consistently moist until emergence\",\"Apply a starter fertilizer with balanced N‑P‑K after seedlings have 2 true leaves\",\"Monitor daily for aphids, whiteflies, and signs of powdery mildew\",\"Use reflective mulch or row covers to deter aphids and whiteflies\",\"Encourage beneficial insects such as lady beetles\",\"Avoid excessive nitrogen to reduce whitefly risk\"],\"soilAmendments\":[],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Clear weeds and till soil to a fine seedbed\",\"category\":\"soil\"},{\"text\":\"Test soil moisture and adjust irrigation as needed\",\"category\":\"watering\"},{\"text\":\"Direct‑seed cucumber seeds at 1‑2 cm depth\",\"category\":\"planting\"},{\"text\":\"Water lightly after seeding to maintain moisture\",\"category\":\"watering\"},{\"text\":\"Scout for early pest activity (aphids, whiteflies)\",\"category\":\"monitoring\"},{\"text\":\"Apply reflective mulch around rows to deter aphids\",\"category\":\"protection\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain consistent soil moisture; water in the morning\",\"category\":\"watering\"},{\"text\":\"Apply a light nitrogen‑rich starter fertilizer (e.g., 10‑10‑10) at recommended rate\",\"category\":\"fertilizing\"},{\"text\":\"Inspect leaves for aphid colonies and whitefly presence\",\"category\":\"monitoring\"},{\"text\":\"Deploy yellow sticky traps for whiteflies\",\"category\":\"protection\"},{\"text\":\"Remove any infested leaves promptly\",\"category\":\"protection\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue regular watering, avoiding waterlogged conditions\",\"category\":\"watering\"},{\"text\":\"Apply a balanced fertilizer (e.g., 5‑10‑10) if growth is vigorous\",\"category\":\"fertilizing\"},{\"text\":\"Check for powdery mildew signs on leaf undersides\",\"category\":\"monitoring\"},{\"text\":\"Increase air circulation; space rows adequately\",\"category\":\"protection\"},{\"text\":\"Encourage beneficial insects by planting companion flowers nearby\",\"category\":\"protection\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Water as needed, especially during dry spells\",\"category\":\"watering\"},{\"text\":\"Monitor plant vigor and pest pressure daily\",\"category\":\"monitoring\"},{\"text\":\"Maintain sticky traps and remove any new aphid colonies\",\"category\":\"protection\"},{\"text\":\"Begin scouting for fruit set and early harvest readiness\",\"category\":\"harvest\"}]}],\"risks\":[{\"type\":\"Aphids\",\"severity\":\"Moderate\",\"description\":\"Aphids thrive in 18‑27 °C and can transmit viruses; humidity is high this season.\",\"mitigation\":\"Use reflective mulch, encourage lady beetles, and remove infested foliage promptly.\"},{\"type\":\"Whitefly\",\"severity\":\"Moderate\",\"description\":\"Whiteflies favor 20‑30 °C and >60 % humidity; can cause sooty mold.\",\"mitigation\":\"Install yellow sticky traps, avoid excess nitrogen, and keep foliage dry.\"},{\"type\":\"Powdery Mildew\",\"severity\":\"Low\",\"description\":\"Fungal disease favored by moderate humidity and warm temps.\",\"mitigation\":\"Ensure good air flow, avoid overhead watering, and remove infected leaves.\"}],\"soilReportSummary\":{\"pH\":null,\"EC\":null,\"OM_percent\":null,\"N_ppm\":null,\"P_ppm\":null,\"K_ppm\":null,\"CEC\":null,\"Fe_ppm\":null,\"Zn_ppm\":null,\"Mn_ppm\":null,\"Cu_ppm\":null,\"B_ppm\":null,\"notes\":\"The soil pH is excellent.\"}}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.288553628,
+        "prompt_tokens": 1151,
+        "prompt_time": 0.051564815,
+        "completion_tokens": 1358,
+        "completion_time": 2.842869796,
+        "total_tokens": 2509,
+        "total_time": 2.894434611,
+        "completion_tokens_details": {
+          "reasoning_tokens": 509
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.288553628,
+    "prompt_tokens": 1151,
+    "prompt_time": 0.051564815,
+    "completion_tokens": 1358,
+    "completion_time": 2.842869796,
+    "total_tokens": 2509,
+    "total_time": 2.894434611,
+    "completion_tokens_details": {
+      "reasoning_tokens": 509
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:53:18.285Z"
+}

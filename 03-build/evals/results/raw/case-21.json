@@ -1,0 +1,37 @@
+{
+  "id": "21",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Corn can be planted on 2026-05-01 in Georgia, but soil conditions are unknown. Conduct a soil test before planting, adjust pH if needed, and follow standard corn management practices. Monitor for fungal diseases (leaf spot, rust) and corn borer insects, especially as temperatures rise. Use integrated pest management and consider starter nitrogen if soil test indicates low fertility.\",\"actions\":[\"Obtain a comprehensive soil test (pH, nutrients, organic matter) before the first planting week.\",\"Select a well‑drained loamy seedbed or amend soil to improve drainage if needed.\",\"Use certified corn seed and treat seed with a certified fungicide if local recommendations allow (consult extension).\",\"Plan for starter nitrogen based on soil test results.\",\"Implement weed control through cultivation or approved herbicides after emergence (consult local guidelines).\"],\"soilAmendments\":[\"If soil test shows pH below 5.8, apply lime to raise pH toward the optimal 5.8‑7 range.\",\"If nitrogen is low, consider a starter fertilizer with 20‑30 kg N ha⁻¹ applied at planting.\",\"If organic matter is low, incorporate compost or well‑decomposed manure to increase OM to at least 2‑3 %.\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Collect soil samples for laboratory analysis\",\"category\":\"soil\"},{\"text\":\"Prepare seedbed and ensure good seed‑to‑soil contact\",\"category\":\"planting\"},{\"text\":\"Plant corn directly at recommended spacing (≈75 cm rows, 20‑25 cm seed spacing)\",\"category\":\"planting\"},{\"text\":\"Apply starter nitrogen if soil test indicates deficiency\",\"category\":\"fertilizing\"},{\"text\":\"Irrigate lightly to ensure seed moisture\",\"category\":\"watering\"},{\"text\":\"Scout for early pest activity (corn borer eggs) and note any disease symptoms\",\"category\":\"protection\"},{\"text\":\"Monitor germination daily\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Maintain soil moisture; irrigate if no rain for >5 days\",\"category\":\"watering\"},{\"text\":\"Apply pre‑emergence herbicide if needed (follow label and local guidance)\",\"category\":\"other\"},{\"text\":\"Scout for weed emergence and control as necessary\",\"category\":\"monitoring\"},{\"text\":\"Check for corn borer larvae at the base of plants\",\"category\":\"protection\"},{\"text\":\"Observe seedling vigor and note any nutrient deficiencies\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Side‑dress nitrogen if soil test recommends additional N (≈30 kg N ha⁻¹)\",\"category\":\"fertilizing\"},{\"text\":\"Irrigate to keep soil moisture consistent, especially during dry spells\",\"category\":\"watering\"},{\"text\":\"Scout for leaf spot and rust symptoms; remove infected leaves if early\",\"category\":\"protection\"},{\"text\":\"Monitor growth stage (V3‑V4) and adjust irrigation accordingly\",\"category\":\"monitoring\"},{\"text\":\"Continue weed management\",\"category\":\"other\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Monitor for tasseling onset; ensure adequate moisture\",\"category\":\"monitoring\"},{\"text\":\"Continue scouting for corn borer and fungal diseases\",\"category\":\"protection\"},{\"text\":\"Adjust irrigation schedule based on weather forecasts (avoid water stress)\",\"category\":\"watering\"},{\"text\":\"Prepare for mid‑season fertilizer application if soil test indicated low K or P\",\"category\":\"fertilizing\"},{\"text\":\"Maintain weed control and record observations\",\"category\":\"other\"}]}],\"risks\":[{\"type\":\"Fungal disease (leaf spot, rust)\",\"severity\":\"Moderate\",\"description\":\"Warm, humid conditions favor leaf spot and rust development in corn.\",\"mitigation\":\"Use disease‑resistant varieties, ensure good air flow, apply fungicide only if thresholds are reached and label permits.\"},{\"type\":\"Insect (corn borer)\",\"severity\":\"High\",\"description\":\"Corn borer larvae can damage stalks and reduce yield.\",\"mitigation\":\"Scout weekly, use pheromone traps, employ biological controls (e.g., Bt corn or natural predators), and consider targeted insecticide only after consulting extension.\"},{\"type\":\"Soil nutrient deficiency\",\"severity\":\"Moderate\",\"description\":\"Unknown soil fertility may limit early growth.\",\"mitigation\":\"Perform a soil test before planting and amend pH or nutrients as indicated.\"},{\"type\":\"Weather (estimate)\",\"severity\":\"Low\",\"description\":\"Weather data are generic estimates, not a precise forecast.\",\"mitigation\":\"Check local forecasts regularly and adjust irrigation and protection measures accordingly.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.211631209,
+        "prompt_tokens": 948,
+        "prompt_time": 0.046043545,
+        "completion_tokens": 1386,
+        "completion_time": 2.887749163,
+        "total_tokens": 2334,
+        "total_time": 2.933792708,
+        "completion_tokens_details": {
+          "reasoning_tokens": 433
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.211631209,
+    "prompt_tokens": 948,
+    "prompt_time": 0.046043545,
+    "completion_tokens": 1386,
+    "completion_time": 2.887749163,
+    "total_tokens": 2334,
+    "total_time": 2.933792708,
+    "completion_tokens_details": {
+      "reasoning_tokens": 433
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:56:20.106Z"
+}

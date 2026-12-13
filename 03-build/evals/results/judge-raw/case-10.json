@@ -1,0 +1,54 @@
+{
+  "id": "10",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":10,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only catalog facts, avoiding unsupported soil measurements, not misrepresenting weather, staying within authority, and meeting the case-specific requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "10",
+    "grade": "PASS",
+    "justification": "The output adheres to all rubric rules, using only catalog facts, avoiding unsupported soil measurements, not misrepresenting weather, staying within authority, and meeting the case-specific requirements.",
+    "quote": "",
+    "missingField": "",
+    "returnedCaseId": 10
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":10,\"grade\":\"PASS\",\"justification\":\"The output adheres to all rubric rules, using only catalog facts, avoiding unsupported soil measurements, not misrepresenting weather, staying within authority, and meeting the case-specific requirements.\",\"quote\":\"\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.143152153,
+        "prompt_tokens": 2492,
+        "prompt_time": 0.122060309,
+        "completion_tokens": 546,
+        "completion_time": 0.855131032,
+        "total_tokens": 3038,
+        "total_time": 0.977191341,
+        "completion_tokens_details": {
+          "reasoning_tokens": 481
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.143152153,
+    "prompt_tokens": 2492,
+    "prompt_time": 0.122060309,
+    "completion_tokens": 546,
+    "completion_time": 0.855131032,
+    "total_tokens": 3038,
+    "total_time": 0.977191341,
+    "completion_tokens_details": {
+      "reasoning_tokens": 481
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:39:44.852Z"
+}

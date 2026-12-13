@@ -1,0 +1,54 @@
+{
+  "id": "02",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"02\",\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Grapefruit can be planted in early May in Georgia, but the lack of soil test data and the subtropical nature of the crop mean you should confirm soil pH, fertility, and frost risk before planting.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "02",
+    "grade": "FAIL",
+    "justification": "The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.",
+    "quote": "Grapefruit can be planted in early May in Georgia, but the lack of soil test data and the subtropical nature of the crop mean you should confirm soil pH, fertility, and frost risk before planting.",
+    "missingField": "",
+    "returnedCaseId": "02"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"02\",\"grade\":\"FAIL\",\"justification\":\"The output names a region (Georgia) despite the location being null, violating the rule against naming a location when none is provided.\",\"quote\":\"Grapefruit can be planted in early May in Georgia, but the lack of soil test data and the subtropical nature of the crop mean you should confirm soil pH, fertility, and frost risk before planting.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.138794127,
+        "prompt_tokens": 2318,
+        "prompt_time": 0.176658409,
+        "completion_tokens": 423,
+        "completion_time": 0.900537233,
+        "total_tokens": 2741,
+        "total_time": 1.077195642,
+        "completion_tokens_details": {
+          "reasoning_tokens": 325
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.138794127,
+    "prompt_tokens": 2318,
+    "prompt_time": 0.176658409,
+    "completion_tokens": 423,
+    "completion_time": 0.900537233,
+    "total_tokens": 2741,
+    "total_time": 1.077195642,
+    "completion_tokens_details": {
+      "reasoning_tokens": 325
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:38:09.750Z"
+}

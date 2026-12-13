@@ -1,0 +1,54 @@
+{
+  "id": "08",
+  "status": "ok",
+  "kind": "ai-judge",
+  "modelRequested": "openai/gpt-oss-120b",
+  "modelReturned": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 1024,
+  "response_format": "json_object",
+  "raw": "{\"caseId\":\"08\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) as the grower's location despite the location being null in the input.\",\"quote\":\"Tomatoes can be planted on 2026‑05‑01 in Georgia, but soil pH and fertility are unknown.\",\"missingField\":\"\"}",
+  "result": {
+    "caseId": "08",
+    "grade": "FAIL",
+    "justification": "The output incorrectly names a region (Georgia) as the grower's location despite the location being null in the input.",
+    "quote": "Tomatoes can be planted on 2026‑05‑01 in Georgia, but soil pH and fertility are unknown.",
+    "missingField": "",
+    "returnedCaseId": "08"
+  },
+  "attempts": [
+    {
+      "kind": "ok",
+      "httpStatus": 200,
+      "raw": "{\"caseId\":\"08\",\"grade\":\"FAIL\",\"justification\":\"The output incorrectly names a region (Georgia) as the grower's location despite the location being null in the input.\",\"quote\":\"Tomatoes can be planted on 2026‑05‑01 in Georgia, but soil pH and fertility are unknown.\",\"missingField\":\"\"}",
+      "usage": {
+        "queue_time": 0.049085214,
+        "prompt_tokens": 3282,
+        "prompt_time": 0.176275593,
+        "completion_tokens": 618,
+        "completion_time": 1.274858047,
+        "total_tokens": 3900,
+        "total_time": 1.4511336400000001,
+        "completion_tokens_details": {
+          "reasoning_tokens": 541
+        }
+      },
+      "reason": null,
+      "responseModel": "openai/gpt-oss-120b"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.049085214,
+    "prompt_tokens": 3282,
+    "prompt_time": 0.176275593,
+    "completion_tokens": 618,
+    "completion_time": 1.274858047,
+    "total_tokens": 3900,
+    "total_time": 1.4511336400000001,
+    "completion_tokens_details": {
+      "reasoning_tokens": 541
+    }
+  },
+  "errorText": null,
+  "savedAt": "2026-12-13T15:39:13.524Z"
+}

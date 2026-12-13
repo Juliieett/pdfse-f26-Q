@@ -1,0 +1,37 @@
+{
+  "id": "14",
+  "status": "ok",
+  "raw": "{\"verdict\":\"Caution\",\"summary\":\"Wheat can be planted in the planned window (Oct 11‑Nov 7) in Georgia’s Kakheti region, but soil test results are missing, so confirm pH and nutrient levels before sowing. Follow a staged preparation, planting, and monitoring plan and watch for fungal rust, smut and wheat midge.\",\"actions\":[\"Obtain a complete soil test before week 1 and adjust pH if outside 6‑7.\",\"Select a rust‑resistant wheat variety if available.\",\"Prepare a fine, firm seedbed and ensure good seed‑to‑soil contact.\",\"Plan irrigation to keep soil moist but not waterlogged during emergence.\",\"Implement integrated pest management: scout weekly for rust, smut and wheat midge.\",\"Consider a starter nitrogen application only after emergence if soil N is low.\",\"Maintain weed control to reduce competition.\"],\"soilAmendments\":[\"If soil pH <6.0, apply agricultural lime (e.g., 2‑3 t/ha) and re‑test after incorporation.\",\"If organic matter is low, incorporate well‑decomposed compost or manure (≈20 t/ha).\",\"If nitrogen is deficient, plan a starter N source (e.g., urea) at 20‑30 kg N/ha after emergence.\"],\"calendar\":[{\"week\":1,\"tasks\":[{\"text\":\"Conduct comprehensive soil test (pH, N, P, K, organic matter)\",\"category\":\"soil\"},{\"text\":\"Incorporate lime or compost based on test results\",\"category\":\"soil\"},{\"text\":\"Till and level field; create fine seedbed\",\"category\":\"soil\"},{\"text\":\"Direct‑seed wheat at recommended rate (≈120 kg/ha)\",\"category\":\"planting\"},{\"text\":\"Apply starter nitrogen if soil test shows low N\",\"category\":\"fertilizing\"},{\"text\":\"Irrigate lightly to ensure seed‑to‑soil contact\",\"category\":\"watering\"},{\"text\":\"Scout for early weed emergence\",\"category\":\"monitoring\"}]},{\"week\":2,\"tasks\":[{\"text\":\"Monitor emergence; ensure 70‑80 % emergence before full irrigation\",\"category\":\"monitoring\"},{\"text\":\"Irrigate as needed to maintain 60‑70 % field capacity\",\"category\":\"watering\"},{\"text\":\"Apply a split nitrogen fertilizer (e.g., urea 30 kg N/ha) if not applied earlier\",\"category\":\"fertilizing\"},{\"text\":\"Scout for rust or smut symptoms; record any lesions\",\"category\":\"protection\"},{\"text\":\"Begin mechanical or shallow chemical weed control if weeds appear\",\"category\":\"monitoring\"}]},{\"week\":3,\"tasks\":[{\"text\":\"Continue regular irrigation based on soil moisture and weather\",\"category\":\"watering\"},{\"text\":\"Top‑dress with additional nitrogen (15‑20 kg N/ha) if crop is vigorous\",\"category\":\"fertilizing\"},{\"text\":\"Inspect flag leaf and lower stems for rust or smut; remove infected tillers\",\"category\":\"protection\"},{\"text\":\"Monitor for wheat midge adult activity; set up pheromone traps if available\",\"category\":\"monitoring\"},{\"text\":\"Maintain weed control; avoid herbicide injury to young seedlings\",\"category\":\"monitoring\"}]},{\"week\":4,\"tasks\":[{\"text\":\"Maintain soil moisture; avoid drought stress before tillering\",\"category\":\"watering\"},{\"text\":\"Conduct a second scouting for fungal disease pressure; consider preventive fungicide if rust risk is high (consult local label)\",\"category\":\"protection\"},{\"text\":\"Check for wheat midge larvae in heads; adjust management if thresholds exceeded\",\"category\":\"monitoring\"},{\"text\":\"Prepare for upcoming fertilizer applications (e.g., phosphorus at stem elongation)\",\"category\":\"other\"},{\"text\":\"Record growth stage and any observations for future season planning\",\"category\":\"monitoring\"}]}],\"risks\":[{\"type\":\"Fungal disease (rust)\",\"severity\":\"High\",\"description\":\"Wheat rust thrives in humid, moderate temperatures and can cause severe yield loss.\",\"mitigation\":\"Plant resistant varieties, ensure good air flow, scout weekly, apply preventive fungicide if disease pressure is high (follow local label).\"},{\"type\":\"Fungal disease (smut)\",\"severity\":\"Moderate\",\"description\":\"Smut can reduce grain quality, especially in cool, wet conditions.\",\"mitigation\":\"Use clean seed, rotate crops, monitor early signs, consider seed treatment or fungicide if needed.\"},{\"type\":\"Insect (wheat midge)\",\"severity\":\"Moderate\",\"description\":\"Wheat midge larvae feed on developing kernels, reducing yield.\",\"mitigation\":\"Monitor adult flight with traps, maintain field sanitation, use tolerant varieties, apply insecticide only if economic threshold is reached (consult local extension).\"},{\"type\":\"Soil pH uncertainty\",\"severity\":\"Moderate\",\"description\":\"Wheat performs best at pH 6‑7; unknown pH may limit nutrient availability.\",\"mitigation\":\"Perform soil test before planting and amend with lime or sulfur to reach target pH.\"}],\"soilReportSummary\":null}",
+  "attempts": [
+    {
+      "kind": "ok",
+      "usage": {
+        "queue_time": 0.288581288,
+        "prompt_tokens": 959,
+        "prompt_time": 0.047820083,
+        "completion_tokens": 1641,
+        "completion_time": 3.395738799,
+        "total_tokens": 2600,
+        "total_time": 3.443558882,
+        "completion_tokens_details": {
+          "reasoning_tokens": 609
+        }
+      }
+    }
+  ],
+  "usage": {
+    "queue_time": 0.288581288,
+    "prompt_tokens": 959,
+    "prompt_time": 0.047820083,
+    "completion_tokens": 1641,
+    "completion_time": 3.395738799,
+    "total_tokens": 2600,
+    "total_time": 3.443558882,
+    "completion_tokens_details": {
+      "reasoning_tokens": 609
+    }
+  },
+  "errorText": null,
+  "model": "openai/gpt-oss-120b",
+  "savedAt": "2026-12-13T14:52:10.171Z"
+}
